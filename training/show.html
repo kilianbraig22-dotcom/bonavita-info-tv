@@ -1744,7 +1744,7 @@ try{if(navigator.wakeLock)navigator.wakeLock.request('screen').catch(function(){
   var mo=n.getMonth()+1,dy=n.getDate(),se=(q.match(/[?&]season=(\w+)/)||[])[1];
   if(!se&&window.bvPv)se='au';
   var _a=new Date(n.getFullYear(),11,25),_w=_a.getDay()||7,_ad=new Date(n.getFullYear(),11,25-_w-21);
-  if(!se)se=(mo===11&&dy>=2)?(n>=_ad?'xm':'au'):(mo===12||(mo===1&&dy<=6))?'xm':'';
+  if(!se)se=(mo===11&&dy>=2)?(n>=_ad||(n.getFullYear()===2026&&dy>=28)?'xm':'au'):(mo===12||(mo===1&&dy<=6))?'xm':'';
   if(se!=='au'&&se!=='xm')return;
   de.classList.add(se);
   var stg=document.getElementById('stage');if(!stg)return;
