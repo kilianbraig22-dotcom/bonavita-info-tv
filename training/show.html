@@ -738,6 +738,10 @@ tr.today td.closed{color:var(--d1)}
 :root.xm[data-look="1"] img[src*="logo"],:root.xm[data-look="3"] img[src*="logo"]{filter:hue-rotate(142deg) saturate(1.1)}
 /* Weihnachten/Winter: Fortschrittsbalken als Zuckerstange, rot-weiß mit rundem Ende (statisch, TV-tauglich; farbige Folien behalten ihren Balken) */
 .xm .bar i{background:repeating-linear-gradient(135deg,#c8323c 0 14px,#f4efe3 14px 28px);border-radius:0 5px 5px 0}
+/* Weihnachten/Winter: Schritt-Kreise im Weg als Christbaumkugeln mit Glanzlicht und Aufhänger (statisch, ohne Blur) */
+.xm .step .nd{box-shadow:inset -8px -9px 0 rgba(0,0,0,.14)}
+.xm .step .nd::before{content:"";position:absolute;left:50%;top:-24px;width:34px;height:28px;margin-left:-17px;background:radial-gradient(circle at 17px 9px,transparent 4px,#e6edf3 5px,#e6edf3 8px,transparent 9px) no-repeat,linear-gradient(#f4f7fa,#9aa7b4) 6px 100%/22px 13px no-repeat}
+.xm .step .nd::after{content:"";position:absolute;left:17px;top:17px;width:24px;height:13px;border-radius:50%;background:rgba(255,255,255,.72);transform:rotate(-40deg)}
 .au .hwcount.on,.xm .hwcount.on{display:block}
 .sdbox{position:absolute;inset:0;z-index:4;pointer-events:none;overflow:hidden}
 .sdbox svg{display:block}
