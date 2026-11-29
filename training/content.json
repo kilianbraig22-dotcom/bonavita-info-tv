@@ -16,33 +16,34 @@
       "Ein ruhiger Sonntag und eine bewegte Woche."
     ],
     "1": [
-      "Neue Woche, neue Kraft.",
+      "Schwung holen für die ganze Woche.",
       "Der Start ist gemacht. Weiter so!",
       "Die Woche beginnt – Sie sind schon dabei."
     ],
     "2": [
-      "Schritt für Schritt zum Ziel.",
+      "Heute ein Stück stärker werden.",
       "Jede Einheit zählt.",
       "Regelmäßigkeit schlägt Perfektion."
     ],
     "3": [
-      "Mitte der Woche, volle Energie.",
+      "Eine Pause vom Sitzen tut gut.",
       "Heute schon bewegt? Dann los.",
       "Gut für Sie: Sie nehmen sich heute Zeit."
     ],
     "4": [
-      "Fast geschafft. Noch ein starker Tag.",
+      "Ihre Gesundheit hat heute einen Termin.",
       "Gönnen Sie sich heute eine gute Einheit.",
       "Noch ein Training, dann ist es fast Wochenende."
     ],
     "5": [
-      "Stark ins Wochenende.",
+      "Freitag ist ein guter Tag für Bewegung.",
       "Zeit für eine letzte Runde.",
       "Ein guter Abschluss der Woche."
     ],
     "6": [
       "Wer samstags trainiert, ist ein Vorbild.",
-      "Ein Wochenende mit Bewegung."
+      "Ein Wochenende mit Bewegung.",
+      "Ausgeschlafen und aktiv in den Samstag."
     ]
   },
   "fakten": [
@@ -79,7 +80,12 @@
     "Wer Treppen steigt, trainiert nebenbei Beine, Gesäß und Kreislauf.",
     "Ein kurzer Spaziergang bei Tageslicht unterstützt im Winter den Tag-Nacht-Rhythmus.",
     "Beim Krafttraining ist saubere Ausführung wichtiger als das Gewicht.",
-    "Pausen zwischen den Sätzen gehören zum Training: Sie helfen der Muskulatur, wieder Kraft aufzubauen."
+    "Pausen zwischen den Sätzen gehören zum Training: Sie helfen der Muskulatur, wieder Kraft aufzubauen.",
+    "Mit dem Alter nimmt die Muskelmasse ab. Regelmäßiges Krafttraining wirkt dem entgegen.",
+    "Gemüse, Hülsenfrüchte und Vollkornprodukte liefern Ballaststoffe, die gut sättigen.",
+    "Regelmäßige Schlafenszeiten helfen dem Körper, abends leichter zur Ruhe zu kommen.",
+    "Wer Lasten nah am Körper trägt, entlastet seinen Rücken.",
+    "Beim Krafttraining ruhig weiteratmen: bei der Anstrengung ausatmen, nicht die Luft anhalten."
   ],
   "aktionen": [
     {
@@ -96,7 +102,7 @@
       "bis": "2026-12-01",
       "kicker": "Türchen 1",
       "title": "Kalter Start? Erst aufwärmen!",
-      "text": "Im Winter sind Muskeln und Sehnen steifer. Fünf bis zehn Minuten locker aufwärmen senken das Verletzungsrisiko deutlich.",
+      "text": "Im Winter sind Muskeln und Sehnen steifer. Fünf bis zehn Minuten locker aufwärmen bereiten Ihren Körper gut auf das Training vor.",
       "sec": 14,
       "lime": false
     },
@@ -114,7 +120,7 @@
       "bis": "2026-12-03",
       "kicker": "Türchen 3",
       "title": "Licht tanken im Winter",
-      "text": "Wenig Sonne heißt wenig Vitamin D. Gehen Sie täglich ein paar Minuten raus und sprechen Sie bei Fragen mit Ihrem Arzt.",
+      "text": "Im Winter bildet die Haut bei uns kaum Vitamin D. Tageslicht tut trotzdem gut. Fragen zu Vitamin D klären Sie am besten mit Ihrem Arzt.",
       "sec": 14,
       "lime": false
     },
@@ -317,11 +323,13 @@
       "lime": true
     },
     {
-      "von": "2026-11-28",
-      "bis": "2026-11-28",
-      "kicker": "Advent",
-      "title": "Morgen ist der 1. Advent",
-      "text": "Wir wünschen Ihnen ein ruhiges, schönes Adventswochenende."
+      "von": "2026-12-05",
+      "bis": "2026-12-05",
+      "kicker": "2. Advent",
+      "title": "Morgen ist der 2. Advent",
+      "text": "Und Nikolaustag ist auch. Wir wünschen Ihnen ein ruhiges, schönes Adventswochenende.",
+      "sec": 12,
+      "lime": false
     },
     {
       "von": "2026-11-29",
