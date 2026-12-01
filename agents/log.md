@@ -16,3 +16,4 @@
 - 2026-11-29 Redakteur KW49: je 1 neuer Spruch Mo–Sa, 5 neue Fakten (jetzt 39), Folie "Morgen ist der 2. Advent" (5.12.), abgelaufene Folie vom 28.11. entfernt, Türchen 1 (ohne "deutlich weniger Verletzungen") und Türchen 3 (Vitamin D im Winter) sachlich korrigiert. Check grün. Hinweis: Im Weihnachts-Design (bis 6.1.) überdeckt der Festtagsgruß die Sprüche auf der Titelfolie.
 - 2026-11-30 Auf Kilians Wunsch: Türchen 1 neu als Advents-Begrüßung ("Das erste Türchen ist offen!"). Check grün.
 - 2026-11-30 Auf Kilians Wunsch: Türchen 21–24 auf 20–23 vorgerückt (Gutschein-Tipp entfällt), Datumsbezug in 20 ("Morgen ist der kürzeste Tag") und 22 ("Bald ist Heiligabend") angepasst, Türchen 24 neu ("Das letzte Türchen"). Check grün.
+- 2026-12-01 Saison-Vorbereiter: Neujahr/Winter 2027 fällig, 17 Bild-Prompts in agents/saison/winter-2027.md (noch keine Winter-Figuren vorhanden).
