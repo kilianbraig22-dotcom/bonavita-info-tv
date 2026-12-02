@@ -746,6 +746,9 @@ tr.today td.closed{color:var(--d1)}
 .xm .step .nd::after{content:"";position:absolute;left:17px;top:17px;width:24px;height:13px;border-radius:50%;background:rgba(255,255,255,.72);transform:rotate(-40deg)}
 /* Weihnachten/Winter: Teamfotos mit feinem Doppelrahmen in der Look-Farbe (statisch, ohne Blur; sitzt auf der Foto-Hülle, damit die Verwandlungen ihn nicht abschneiden) */
 .xm .big3 .skwrap,.xm .faces .skwrap{box-shadow:0 0 0 4px var(--ink),0 0 0 7px rgba(var(--lime-rgb),.85)}
+/* Weihnachten/Winter: Hausregeln-Karten mit gestepptem Geschenkband-Rand innen (statisch, ohne Blur; Test: ?season=xm&look=0 oder 1, Folie «Hausregeln») */
+.xm .rule{position:relative}
+.xm .rule::after{content:"";position:absolute;inset:16px;border:4px dashed rgba(0,0,0,.26);border-radius:30px;pointer-events:none}
 .au .hwcount.on,.xm .hwcount.on{display:block}
 .sdbox{position:absolute;inset:0;z-index:4;pointer-events:none;overflow:hidden}
 .sdbox svg{display:block}
