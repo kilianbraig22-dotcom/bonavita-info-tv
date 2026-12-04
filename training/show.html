@@ -844,7 +844,7 @@ tr.today td.closed{color:var(--d1)}
 .sddr{position:absolute;width:8px;height:12px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:rgba(215,238,255,.95);opacity:0;animation:sddrk 8s ease-in infinite}
 @keyframes sddrk{0%,10%{opacity:0;transform:translateY(0) scale(.3)}20%{opacity:1;transform:translateY(0) scale(1)}28%{transform:translateY(6px)}100%{opacity:0;transform:translateY(250px)}}
 .sdkg{position:absolute;top:54px;transform-origin:50% 0;animation:sdkgs 4.6s ease-in-out infinite alternate}
-@keyframes sdkgs{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+@keyframes sdkgs{from{transform:rotate(var(--kb,-8deg))}to{transform:rotate(var(--ka,8deg))}}
 .sdkg svg{display:block}
 .sdsnm{position:absolute;left:1792px;bottom:14px;width:118px;height:191px}
 .sdsnm .new{transform-box:fill-box;transform-origin:50% 100%;animation:sdpop 1s cubic-bezier(.3,1.5,.5,1) .6s both}
@@ -2018,14 +2018,15 @@ try{if(navigator.wakeLock)navigator.wakeLock.request('screen').catch(function(){
     xs.forEach(function(q,k){box.insertAdjacentHTML('beforeend','<i class="sddr" style="left:'+Math.round(q[0]-4)+'px;top:'+Math.round(q[1])+'px;animation-duration:'+(7+k*2.3).toFixed(1)+'s;animation-delay:'+(-k*2.7).toFixed(1)+'s"></i>')});
     // Christbaumkugeln, die pendeln
     if(!lt){var cols=[['#d62f3a','#8f1822'],['#e8c25a','#a07a1a'],['#3a7bd5','#1f4a8f'],['#cfd9e4','#8a9aae']],px=[500,760,1010,1180];
-    px.forEach(function(xx,k){var L=[46,84,58,96][k],c=cols[k];box.insertAdjacentHTML('beforeend','<div class="sdkg" style="left:'+(xx-30)+'px;animation-duration:'+(4+k*.7).toFixed(1)+'s;animation-delay:'+(-k*1.1).toFixed(1)+'s"><svg width="60" height="'+(L+66)+'" viewBox="0 0 60 '+(L+66)+'"><path d="M30 0V'+L+'" stroke="#d9d2b8" stroke-width="1.6"/><rect x="24" y="'+L+'" width="12" height="9" rx="2" fill="#e8c25a"/><circle cx="30" cy="'+(L+38)+'" r="29" fill="'+c[0]+'"/><path d="M12 '+(L+38)+'A18 18 0 0 1 30 '+(L+20)+'" stroke="#fff" stroke-width="3" fill="none" opacity=".55" stroke-linecap="round"/><path d="M6 '+(L+44)+'Q30 '+(L+58)+' 54 '+(L+44)+'" stroke="'+c[1]+'" stroke-width="3" fill="none" opacity=".55"/></svg></div>')})}
+    px.forEach(function(xx,k){var L=[46,84,58,96][k],c=cols[k];box.insertAdjacentHTML('beforeend','<div class="sdkg" style="left:'+(xx-30)+'px;animation-duration:calc('+(4+k*.7).toFixed(1)+'s / var(--kw,1));animation-delay:'+(-k*1.1).toFixed(1)+'s"><svg width="60" height="'+(L+66)+'" viewBox="0 0 60 '+(L+66)+'"><path d="M30 0V'+L+'" stroke="#d9d2b8" stroke-width="1.6"/><rect x="24" y="'+L+'" width="12" height="9" rx="2" fill="#e8c25a"/><circle cx="30" cy="'+(L+38)+'" r="29" fill="'+c[0]+'"/><path d="M12 '+(L+38)+'A18 18 0 0 1 30 '+(L+20)+'" stroke="#fff" stroke-width="3" fill="none" opacity=".55" stroke-linecap="round"/><path d="M6 '+(L+44)+'Q30 '+(L+58)+' 54 '+(L+44)+'" stroke="'+c[1]+'" stroke-width="3" fill="none" opacity=".55"/></svg></div>')})}
   })()}
   // Live-Wetter (Open-Meteo, Jestetten): Effekte passen sich dem aktuellen Wetter an
   var WX={k:'clear',wind:0,day:true},wxl=document.createElement('div');wxl.className='wxl';wxl.style.cssText='position:absolute;inset:0;pointer-events:none;overflow:hidden';box.appendChild(wxl);
   function wxKind(c,cl){if(c>=95)return'storm';if(c>=71&&c<=77||c===85||c===86)return'snow';if(c>=51&&c<=67||c>=80&&c<=82)return'rain';if(c===45||c===48)return'fog';if(c===3||cl>=85)return'cloud';if(c===0||c===1)return'clear';return'part'}
   var wxSig='',tvw=/Silk|AFT|Tizen|SMART-TV|Web0S|webOS/i.test(navigator.userAgent);
+  function wxKg(){var w=WX.wind||0,a=8,f=1,b=-8;if(WX.k==='storm'){a=30;f=2.6}else if(WX.k==='snow'){a=14+Math.min(w,40)*.2;f=1.7+Math.min(w,40)/50}else if(w>=20){a=10+Math.min(w,50)*.3;f=1.2+Math.min(w,50)/60}if(a>8)b=-a*.3;box.style.setProperty('--ka',a.toFixed(1)+'deg');box.style.setProperty('--kb',b.toFixed(1)+'deg');box.style.setProperty('--kw',f.toFixed(2))}
   function wxApply(){
-    var sg=WX.k+(WX.day?'d':'n');if(sg===wxSig)return;wxSig=sg;
+    wxKg();var sg=WX.k+(WX.day?'d':'n');if(sg===wxSig)return;wxSig=sg;
     wxl.innerHTML='';var k=WX.k,h='',j,c;
     if(k==='rain'||k==='storm'){c=Math.round((k==='storm'?110:70)*S*(tvw?.25:1));for(j=0;j<c;j++)h+='<i style="position:absolute;left:'+Math.round(R(-100,2000))+'px;top:0;width:2px;height:'+Math.round(R(36,70))+'px;background:linear-gradient(rgba(190,210,230,0),rgba(190,210,230,.65));transform:rotate(8deg);opacity:0;animation:aurain '+R(.7,1.1).toFixed(2)+'s linear '+R(0,1.2).toFixed(2)+'s infinite"></i>';if(!tvw)h+='<div style="position:absolute;inset:0;background:rgba(40,55,75,'+(k==='storm'?.28:.16)+')"></div>'}
     else if(k==='snow'){c=Math.round(60*S*(tvw?.4:1));for(j=0;j<c;j++)h+=flake(j%3===0?1:0)}
@@ -2039,6 +2040,7 @@ try{if(navigator.wakeLock)navigator.wakeLock.request('screen').catch(function(){
   function wxFetch(){try{var x=new XMLHttpRequest();x.open('GET','https://api.open-meteo.com/v1/forecast?latitude=47.65&longitude=8.57&current=weather_code,wind_speed_10m,cloud_cover,is_day,temperature_2m&wind_speed_unit=kmh&timezone=auto');x.timeout=8000;x.onload=function(){try{var d=JSON.parse(x.responseText).current;WX.k=wxKind(d.weather_code,d.cloud_cover);WX.wind=d.wind_speed_10m;WX.day=d.is_day===1;WX.t=d.temperature_2m;window.bvWx=WX;wxApply();if(window.bvFrost)window.bvFrost(WX.t<=0)}catch(e){}};x.send()}catch(e){}}
   var wq=location.search.match(/[?&]wx=(\w+)/);
   var tq=location.search.match(/[?&]temp=(-?\d+)/);if(tq&&window.bvFrost)window.bvFrost(+tq[1]<=0);
+  var wi=location.search.match(/[?&]wind=(\d+)/);if(wi)WX.wind=+wi[1];
   if(wq){WX.k=wq[1];window.bvWx=WX;wxApply()}else{wxFetch();setInterval(wxFetch,600000)}
   window.wxSet=function(k){WX.k=k;wxApply()};
   var wxOk={rain:{rays:1,fireflies:1,nuts:1},storm:{rays:1,fireflies:1,nuts:1,rain:1},snow:{rays:1,fireflies:1,nuts:1,rain:1,birds:1},fog:{rays:1,rain:1},cloud:{rays:1},part:{},clear:{rain:1}};
