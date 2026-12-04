@@ -792,8 +792,10 @@ tr.today td.closed{color:var(--d1)}
 @keyframes sdaw{0%{transform:translateX(-50px) skewX(-12deg);opacity:.55}100%{transform:translateX(50px) skewX(8deg);opacity:1}}
 .sdwish{position:absolute;left:260px;top:120px;width:1400px;text-align:center;font-size:46px;font-weight:700;color:#ffeeb0;text-shadow:0 3px 14px rgba(0,0,0,.85);opacity:0;animation:sdwi 7s ease-in-out both}
 @keyframes sdwi{0%,12%{opacity:0;transform:translateY(14px)}28%,78%{opacity:1;transform:none}100%{opacity:0}}
-.sdice{position:absolute;inset:0;width:1920px;height:1080px;opacity:.38}
-.sdice path{fill:none;stroke:#e3f3ff;stroke-width:2.6;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:sdicg 9s ease-out forwards}
+.sdice{position:absolute;inset:0;width:1920px;height:1080px;opacity:.6}
+.sdicep{position:absolute;inset:0;opacity:0;animation:sdicp 6s ease-out forwards;background:radial-gradient(circle at 0 0,rgba(225,240,255,.2),rgba(225,240,255,0) 420px),radial-gradient(circle at 100% 0,rgba(225,240,255,.2),rgba(225,240,255,0) 420px),radial-gradient(circle at 0 100%,rgba(225,240,255,.2),rgba(225,240,255,0) 420px),radial-gradient(circle at 100% 100%,rgba(225,240,255,.2),rgba(225,240,255,0) 420px)}
+@keyframes sdicp{to{opacity:1}}
+.sdice path{fill:none;stroke:#eaf6ff;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:sdicg 9s ease-out forwards}
 @keyframes sdicg{to{stroke-dashoffset:0}}
 .sdmoon{position:absolute;left:700px;top:30px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(255,246,214,.95) 0,rgba(255,240,200,.85) 32%,rgba(255,230,170,.25) 55%,rgba(255,230,170,0) 70%);opacity:0;animation:sdmn 12s ease-in-out both}
 @keyframes sdmn{0%{opacity:0}15%,80%{opacity:.95}100%{opacity:0}}
@@ -1861,13 +1863,26 @@ try{if(navigator.wakeLock)navigator.wakeLock.request('screen').catch(function(){
   // Eisblumen: wachsen an den Ecken, wenn es draussen friert (Open-Meteo, Test: ?temp=-5)
   if(se==='xm'){(function(){
     var fr=null;
-    function fern(x,y,a,l,d){if(l<14||d>(window.hwTV?3:4))return '';var x2=x+Math.cos(a)*l,y2=y+Math.sin(a)*l,t='M'+x.toFixed(0)+' '+y.toFixed(0)+'L'+x2.toFixed(0)+' '+y2.toFixed(0),k;for(k=1;k<=3;k++){var px=x+(x2-x)*k/4,py=y+(y2-y)*k/4;t+=fern(px,py,a+.9,l*.42,d+1)+fern(px,py,a-.9,l*.42,d+1)}return t}
+    var DM=window.hwTV?2:3;
+    function fern(x,y,a,l,d,P){
+      if(l<16||d>DM)return;
+      var c=(Math.random()-.5)*.35,x2=x+Math.cos(a+c)*l,y2=y+Math.sin(a+c)*l,mx=(x+x2)/2+Math.cos(a+1.57)*l*c*.6,my=(y+y2)/2+Math.sin(a+1.57)*l*c*.6;
+      P[d]+='M'+x.toFixed(0)+' '+y.toFixed(0)+'Q'+mx.toFixed(0)+' '+my.toFixed(0)+' '+x2.toFixed(0)+' '+y2.toFixed(0);
+      var N=d===0?7:d===1?5:3,k,sd=Math.random()<.5?1:-1;
+      for(k=1;k<=N;k++){
+        var f=k/(N+1),px=x+(x2-x)*f,py=y+(y2-y)*f,ln=l*(.5-.38*f)*R(.85,1.1);
+        fern(px,py,a+sd*R(.5,.8),ln,d+1,P);
+        if(k%2===0||d<2)fern(px,py,a-sd*R(.5,.8),ln*R(.7,.95),d+1,P);
+        sd=-sd;
+      }
+    }
     window.bvFrost=function(on){
       if(!on||lvl<1){if(fr&&fr.parentNode)fr.parentNode.removeChild(fr);fr=null;return}
       if(fr)return;
-      var o=[[0,0,.785],[1920,0,2.36],[0,1080,-.785],[1920,1080,-2.36]],h='',j;
-      for(j=0;j<o.length;j++){h+='<path pathLength="1" style="animation-delay:'+(j*.5).toFixed(1)+'s" d="'+fern(o[j][0],o[j][1],o[j][2]+R(-.15,.15),R(210,270),0)+'"/>'}
-      box.insertAdjacentHTML('afterbegin','<svg class="sdice" viewBox="0 0 1920 1080">'+h+'</svg>');fr=box.firstChild;
+      var cn=[[0,0,.785],[1920,0,2.36],[0,1080,-.785],[1920,1080,-2.36]],P=['','','',''],j,t,h='',W=[3,2.1,1.5,1];
+      for(j=0;j<cn.length;j++)for(t=-1;t<=1;t++)fern(cn[j][0],cn[j][1],cn[j][2]+t*.55+R(-.12,.12),R(250,330)*(t===0?1.2:.9),0,P);
+      for(j=0;j<P.length;j++)if(P[j])h+='<path pathLength="1" style="stroke-width:'+W[j]+'px;animation-delay:'+(j*1.2).toFixed(1)+'s" d="'+P[j]+'"/>';
+      fr=document.createElement('div');fr.style.display='contents';fr.innerHTML='<div class="sdicep"></div><svg class="sdice" viewBox="0 0 1920 1080">'+h+'</svg>';box.insertBefore(fr,box.firstChild);
     };
   })()}
   // Live-Wetter (Open-Meteo, Jestetten): Effekte passen sich dem aktuellen Wetter an
