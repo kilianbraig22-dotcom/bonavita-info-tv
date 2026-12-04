@@ -27,7 +27,7 @@ for a in c.get('aktionen', []):
     if len(a.get('text', '')) > 200: errs.append('Aktion Text zu lang')
     qz = a.get('quiz')
     if qz is not None:
-        if not 3 <= len(qz) <= 6: errs.append(f"Quiz {a.get('von')}: {len(qz)} Fragen (3-6 erlaubt, normal 5)")
+        if not 5 <= len(qz) <= 10: errs.append(f"Quiz {a.get('von')}: {len(qz)} Fragen (5-10 erlaubt, normal 8)")
         for q in qz:
             if len(q.get('f', '')) > 110: errs.append(f"Quiz Frage zu lang: {q.get('f','')[:40]}")
             if not 2 <= len(q.get('o', [])) <= 3 or any(len(x) > 40 for x in q.get('o', [])): errs.append(f"Quiz Optionen 2-3, je max 40 Zeichen: {q.get('f','')[:40]}")

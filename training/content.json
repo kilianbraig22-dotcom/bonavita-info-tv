@@ -532,8 +532,8 @@
       "bis": "2026-12-04",
       "kicker": "Quiz des Tages",
       "title": "Quiz des Tages",
-      "text": "Fünf Fragen, je 15 Sekunden Zeit.",
-      "sec": 114,
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 137,
       "lime": false,
       "quiz": [
         {
@@ -590,6 +590,39 @@
           ],
           "r": 1,
           "e": "Vitamin D entsteht in der Haut unter UV-Licht. Im Winter ist die Bildung gering, darum lohnt ein Blick auf die Ernährung."
+        },
+        {
+          "k": "Training",
+          "f": "Wie nennt man die Anzahl der Wiederholungen eines Durchgangs beim Krafttraining?",
+          "o": [
+            "Satz",
+            "Serie",
+            "Zyklus"
+          ],
+          "r": 0,
+          "e": "Ein Durchgang mit mehreren Wiederholungen heißt Satz. Mehrere Sätze ergeben zusammen die Übung."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches Getränk eignet sich am besten, um den Flüssigkeitsbedarf zu decken?",
+          "o": [
+            "Wasser",
+            "Fruchtsaft pur",
+            "Energydrink"
+          ],
+          "r": 0,
+          "e": "Wasser und ungesüßte Tees liefern Flüssigkeit ohne Zucker. Säfte und Energydrinks enthalten viel davon."
+        },
+        {
+          "k": "Medizin",
+          "f": "Was transportiert das Blut vor allem zu den Muskeln?",
+          "o": [
+            "Sauerstoff",
+            "Knochenmark",
+            "Gelenkschmiere"
+          ],
+          "r": 0,
+          "e": "Rote Blutkörperchen bringen Sauerstoff zu den Muskeln und nehmen Kohlendioxid mit zurück."
         }
       ]
     },
@@ -598,8 +631,8 @@
       "bis": "2026-12-05",
       "kicker": "Quiz des Tages",
       "title": "Quiz des Tages",
-      "text": "Fünf Fragen, je 15 Sekunden Zeit.",
-      "sec": 114,
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 137,
       "lime": false,
       "quiz": [
         {
@@ -656,6 +689,39 @@
           ],
           "r": 1,
           "e": "Das Herz pumpt pro Schlag mehr Blut, deshalb genügen im Ruhezustand weniger Schläge. Der Ruhepuls sinkt."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welche Lebensmittelgruppe liefert vor allem Ballaststoffe?",
+          "o": [
+            "Vollkornprodukte",
+            "Weißmehl",
+            "Butter"
+          ],
+          "r": 0,
+          "e": "Vollkorn, Gemüse und Hülsenfrüchte enthalten viele Ballaststoffe. Sie sättigen und unterstützen die Verdauung."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt das größte Gelenk des menschlichen Körpers?",
+          "o": [
+            "Kniegelenk",
+            "Ellenbogen",
+            "Handgelenk"
+          ],
+          "r": 0,
+          "e": "Das Kniegelenk ist das größte Gelenk des Körpers und trägt bei jedem Schritt viel Last."
+        },
+        {
+          "k": "Training",
+          "f": "Was bedeutet Beweglichkeit im Training?",
+          "o": [
+            "Spielraum der Gelenke",
+            "Schnelligkeit im Sprint",
+            "Ausdauer beim Laufen"
+          ],
+          "r": 0,
+          "e": "Beweglichkeit beschreibt, wie weit Gelenke bewegt werden können. Sie gehört neben Kraft, Ausdauer und Schnelligkeit zur Fitness."
         }
       ]
     }
