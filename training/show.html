@@ -778,6 +778,23 @@ tr.today td.closed{color:var(--d1)}
 .xm .tmx.go .tmfl{animation:tmfl 5.6s ease-out both}
 @keyframes tmon{0%,8%{opacity:0}20%,82%{opacity:1}94%,100%{opacity:0}}
 @keyframes tmfl{0%{opacity:0}8%{opacity:.5}20%{opacity:0}80%{opacity:0}88%{opacity:.4}100%{opacity:0}}
+.xm .tmx .tmglass{position:absolute;inset:0;pointer-events:none;opacity:0;border-radius:44px;box-shadow:inset 0 0 110px 14px rgba(170,215,255,.4),inset 0 0 0 5px rgba(255,255,255,.35);background:radial-gradient(ellipse 34% 22% at 24% 16%,rgba(255,255,255,.5),rgba(255,255,255,0))}
+.xm .tmx .tmbase{position:absolute;left:0;right:0;bottom:0;height:56px;opacity:0;pointer-events:none;background:linear-gradient(#8a5528,#4b2a12);border-top:4px solid #e8c25a;color:#f6d77a;font:700 26px/52px inherit;letter-spacing:.22em;text-transform:uppercase;text-align:center}
+.xm .tmx .tmsn{position:absolute;left:var(--x);top:var(--y);width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:0;pointer-events:none}
+.xm .tmx.go .tmglass,.xm .tmx.go .tmbase{animation:tmon 5.6s ease both}
+.xm .tmx.go .tmxs{animation:tmon 5.6s ease both,tmsh 5.6s ease-in-out both}
+.xm .tmx.go .tmsn{animation:tmsn 3.6s ease-out var(--dl) both}
+@keyframes tmsh{0%,17%{transform:none}20%{transform:translate(-9px,5px) scale(1.04)}23%{transform:translate(8px,-6px) scale(1.04)}26%{transform:translate(-6px,4px) scale(1.03)}29%{transform:translate(4px,-3px) scale(1.02)}33%,100%{transform:none}}
+@keyframes tmsn{0%{opacity:0;transform:translate(0,0)}10%{opacity:.95}65%{opacity:.8}100%{opacity:0;transform:translate(var(--dx),var(--dy))}}
+.sdau{position:absolute;left:0;top:0;width:1920px;height:640px;opacity:0;animation:sdaur 13s ease-in-out both}
+.sdau i{position:absolute;top:0;width:340px;height:600px;transform:skewX(-12deg);animation:sdaw 6s ease-in-out infinite alternate}
+@keyframes sdaur{0%{opacity:0}18%,78%{opacity:.8}100%{opacity:0}}
+@keyframes sdaw{0%{transform:translateX(-50px) skewX(-12deg);opacity:.55}100%{transform:translateX(50px) skewX(8deg);opacity:1}}
+.sdwish{position:absolute;left:260px;top:120px;width:1400px;text-align:center;font-size:46px;font-weight:700;color:#ffeeb0;text-shadow:0 3px 14px rgba(0,0,0,.85);opacity:0;animation:sdwi 7s ease-in-out both}
+@keyframes sdwi{0%,12%{opacity:0;transform:translateY(14px)}28%,78%{opacity:1;transform:none}100%{opacity:0}}
+.sdice{position:absolute;inset:0;width:1920px;height:1080px;opacity:.38}
+.sdice path{fill:none;stroke:#e3f3ff;stroke-width:2.6;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:sdicg 9s ease-out forwards}
+@keyframes sdicg{to{stroke-dashoffset:0}}
 .sdmoon{position:absolute;left:700px;top:30px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(255,246,214,.95) 0,rgba(255,240,200,.85) 32%,rgba(255,230,170,.25) 55%,rgba(255,230,170,0) 70%);opacity:0;animation:sdmn 12s ease-in-out both}
 @keyframes sdmn{0%{opacity:0}15%,80%{opacity:.95}100%{opacity:0}}
 .sdtr{position:absolute;left:0;width:8px;height:8px;border-radius:50%;background:#ffe9a0;box-shadow:0 0 10px 3px rgba(255,226,130,.7);opacity:0;animation:sdtrk 7s linear var(--dl) both}
@@ -1818,6 +1835,9 @@ try{if(navigator.wakeLock)navigator.wakeLock.request('screen').catch(function(){
     var SLEIGH='<g fill="none" stroke="#e8c25a" stroke-width="2" opacity=".75"><path d="M170 96Q300 84 380 94M170 104Q330 96 450 96"/></g>'+deer(250,102)+deer(350,98)+deer(450,94,1)+'<path d="M18 78C20 118 50 128 90 128L160 128C158 100 160 82 172 66L150 66C138 88 100 90 60 80Z" fill="#c0392b"/><path d="M10 142H168Q192 142 196 118" fill="none" stroke="#e8c25a" stroke-width="6" stroke-linecap="round"/><path d="M40 128V142M120 128V142" stroke="#e8c25a" stroke-width="5"/><path d="M30 80Q8 48 44 48Q66 58 62 84Z" fill="#8a5a2a"/><circle cx="100" cy="60" r="14" fill="#f2c9a0"/><path d="M84 56Q100 20 120 52Z" fill="#c0392b"/><circle cx="121" cy="50" r="5.5" fill="#fff"/><path d="M84 57H117" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M90 64Q100 92 112 64Z" fill="#fff"/><circle cx="560" cy="96" r="0" fill="none"/>';
     function fin(arr,ms){var d=document.createElement('div');d.innerHTML=arr;[].slice.call(d.children).forEach(function(k){box.appendChild(k);setTimeout(function(){if(k.parentNode)k.parentNode.removeChild(k)},ms)})}
     var X={
+    aurora:function(){var cs=['90,255,175','80,210,255','170,120,255','90,255,175','120,230,220'],h='',j;for(j=0;j<(lt?3:5);j++)h+='<i style="left:'+Math.round(180+j*340+R(-40,40))+'px;background:radial-gradient(ellipse 50% 50% at 50% 50%,rgba('+cs[j]+',.5),rgba('+cs[j]+',0));animation-delay:'+(-R(0,5)).toFixed(1)+'s;animation-duration:'+R(5,8).toFixed(1)+'s"></i>';el('<div class="sdau">'+h+'</div>',13500)},
+    wish:function(){FXS.star();el('<div class="sdwish">Wünschen Sie sich was – am besten Gesundheit.</div>',7200)},
+    frost:function(){if(window.bvFrost)window.bvFrost(true)},
       sleigh:function(){var sil=SLEIGH.replace(/#(?:6b4426|4a2e1a|c0392b|8a5a2a|f2c9a0|fff|c9a46a|e8c25a|2a1a0e)(?![0-9a-f])/g,'#0a1528').replace('stroke="#0a1528" stroke-width="2" opacity=".75"','stroke="#e8c25a" stroke-width="2" opacity=".75"');el('<div class="sdmoon"></div>',12500);el('<svg class="sdsl" viewBox="0 0 580 170" style="top:170px">'+sil+'</svg>',12500);for(var j=0;j<(lt?10:20);j++)el('<i class="sdtr" style="top:'+Math.round(R(250,360))+'px;--dl:'+(2+j*.28).toFixed(2)+'s"></i>',12500)},
       snowball:function(){var fl=Math.random()<.5,x0=fl?-80:2000,tx=Math.round(R(500,1400)),ty=Math.round(R(560,860));el('<div class="sdball" style="left:'+x0+'px;top:960px;--bx:'+(tx-x0)+'px;--by:'+(ty-960)+'px;'+(fl?'':'--tr:60px;')+'"></div>',1700);setTimeout(function(){var h='<i class="sdpuff" style="left:'+(tx-90)+'px;top:'+(ty-90)+'px"></i><i class="sdpuff b" style="left:'+(tx-60)+'px;top:'+(ty-70)+'px"></i>',j,a,d,z;for(j=0;j<(lt?10:20);j++){a=R(-3.3,0.2);d=R(60,190);z=Math.round(R(6,20));h+='<i class="sdsp" style="left:'+tx+'px;top:'+ty+'px;width:'+z+'px;height:'+z+'px;--dx:'+Math.round(Math.cos(a)*d)+'px;--dy:'+Math.round(Math.sin(a)*d*.6+R(40,120))+'px"></i>'}fin(h,1200)},1400)},
       candy:function(){var h='',j,s,n=lt?5:10;for(j=0;j<n;j++){s=Math.round(R(44,70));h+='<div class="sdcr" style="--x:'+Math.round(R(0,1860))+'px;--dx:'+Math.round(R(-200,200))+'px;--r:'+Math.round(R(-300,300))+'deg;--s:'+s+'px;--t:'+R(7,10).toFixed(1)+'s;--dl:'+R(0,5).toFixed(1)+'s;--o:.95;animation-iteration-count:1;animation-fill-mode:both">'+(j%2?STARB:CANE)+'</div>'}fin(h,16000)},
@@ -1838,6 +1858,18 @@ try{if(navigator.wakeLock)navigator.wakeLock.request('screen').catch(function(){
       box.insertAdjacentHTML('beforeend','<svg class="sdcand" viewBox="0 0 140 76"><ellipse cx="70" cy="66" rx="66" ry="10" fill="#1d6a45"/><circle cx="20" cy="64" r="3" fill="#d62f3a"/><circle cx="64" cy="70" r="3" fill="#d62f3a"/><circle cx="112" cy="64" r="3" fill="#d62f3a"/>'+cs2+'</svg>');
     }
   })()}
+  // Eisblumen: wachsen an den Ecken, wenn es draussen friert (Open-Meteo, Test: ?temp=-5)
+  if(se==='xm'){(function(){
+    var fr=null;
+    function fern(x,y,a,l,d){if(l<14||d>(window.hwTV?3:4))return '';var x2=x+Math.cos(a)*l,y2=y+Math.sin(a)*l,t='M'+x.toFixed(0)+' '+y.toFixed(0)+'L'+x2.toFixed(0)+' '+y2.toFixed(0),k;for(k=1;k<=3;k++){var px=x+(x2-x)*k/4,py=y+(y2-y)*k/4;t+=fern(px,py,a+.9,l*.42,d+1)+fern(px,py,a-.9,l*.42,d+1)}return t}
+    window.bvFrost=function(on){
+      if(!on||lvl<1){if(fr&&fr.parentNode)fr.parentNode.removeChild(fr);fr=null;return}
+      if(fr)return;
+      var o=[[0,0,.785],[1920,0,2.36],[0,1080,-.785],[1920,1080,-2.36]],h='',j;
+      for(j=0;j<o.length;j++){h+='<path pathLength="1" style="animation-delay:'+(j*.5).toFixed(1)+'s" d="'+fern(o[j][0],o[j][1],o[j][2]+R(-.15,.15),R(210,270),0)+'"/>'}
+      box.insertAdjacentHTML('afterbegin','<svg class="sdice" viewBox="0 0 1920 1080">'+h+'</svg>');fr=box.firstChild;
+    };
+  })()}
   // Live-Wetter (Open-Meteo, Jestetten): Effekte passen sich dem aktuellen Wetter an
   var WX={k:'clear',wind:0,day:true},wxl=document.createElement('div');wxl.className='wxl';wxl.style.cssText='position:absolute;inset:0;pointer-events:none;overflow:hidden';box.appendChild(wxl);
   function wxKind(c,cl){if(c>=95)return'storm';if(c>=71&&c<=77||c===85||c===86)return'snow';if(c>=51&&c<=67||c>=80&&c<=82)return'rain';if(c===45||c===48)return'fog';if(c===3||cl>=85)return'cloud';if(c===0||c===1)return'clear';return'part'}
@@ -1854,14 +1886,15 @@ try{if(navigator.wakeLock)navigator.wakeLock.request('screen').catch(function(){
     else if(!WX.day){h='<div style="position:absolute;inset:0;background:rgba(10,15,40,.22)"></div>'}
     wxl.innerHTML=h;
   }
-  function wxFetch(){try{var x=new XMLHttpRequest();x.open('GET','https://api.open-meteo.com/v1/forecast?latitude=47.65&longitude=8.57&current=weather_code,wind_speed_10m,cloud_cover,is_day&wind_speed_unit=kmh&timezone=auto');x.timeout=8000;x.onload=function(){try{var d=JSON.parse(x.responseText).current;WX.k=wxKind(d.weather_code,d.cloud_cover);WX.wind=d.wind_speed_10m;WX.day=d.is_day===1;window.bvWx=WX;wxApply()}catch(e){}};x.send()}catch(e){}}
+  function wxFetch(){try{var x=new XMLHttpRequest();x.open('GET','https://api.open-meteo.com/v1/forecast?latitude=47.65&longitude=8.57&current=weather_code,wind_speed_10m,cloud_cover,is_day,temperature_2m&wind_speed_unit=kmh&timezone=auto');x.timeout=8000;x.onload=function(){try{var d=JSON.parse(x.responseText).current;WX.k=wxKind(d.weather_code,d.cloud_cover);WX.wind=d.wind_speed_10m;WX.day=d.is_day===1;WX.t=d.temperature_2m;window.bvWx=WX;wxApply();if(window.bvFrost)window.bvFrost(WX.t<=0)}catch(e){}};x.send()}catch(e){}}
   var wq=location.search.match(/[?&]wx=(\w+)/);
+  var tq=location.search.match(/[?&]temp=(-?\d+)/);if(tq&&window.bvFrost)window.bvFrost(+tq[1]<=0);
   if(wq){WX.k=wq[1];window.bvWx=WX;wxApply()}else{wxFetch();setInterval(wxFetch,600000)}
   window.wxSet=function(k){WX.k=k;wxApply()};
   var wxOk={rain:{rays:1,fireflies:1,nuts:1},storm:{rays:1,fireflies:1,nuts:1,rain:1},snow:{rays:1,fireflies:1,nuts:1,rain:1,birds:1},fog:{rays:1,rain:1},cloud:{rays:1},part:{},clear:{rain:1}};
   if(se==='au')FXS.rain=FXS.rain||function(){};
-  var onlyDay={firework:(mo===12&&dy===31)||(mo===1&&dy===1),kings:mo===1&&(dy===5||dy===6),mandarin:mo===12&&(dy===5||dy===6)},names=Object.keys(FXS).filter(function(k){return !(k in onlyDay)||onlyDay[k]}),lastN='';if(se==='xm'&&mo===12&&(dy===24||dy===25))names.push('sleigh','sleigh','embers');
-  if(!window.hwManual)(function loop(){setTimeout(function(){if(!window.hwBusy){var pool=names.filter(function(n){return !(wxOk[WX.k]&&wxOk[WX.k][n])});if(WX.wind>25&&se==='au')pool.push('gust','gust');if(!pool.length)pool=names;if(WX.k==='storm'&&!wxl.querySelector('.bolt')){var bo=document.createElement('div');bo.className='bolt';bo.style.cssText='position:absolute;inset:0;background:#fff;opacity:0;animation:aubolt .6s ease-out';wxl.appendChild(bo);setTimeout(function(){if(bo.parentNode)bo.parentNode.removeChild(bo)},700)}var k=pool[Math.floor(Math.random()*pool.length)],g=0;while(k===lastN&&g++<8&&pool.length>1)k=pool[Math.floor(Math.random()*pool.length)];lastN=k;try{FXS[k]()}catch(e){}}loop()},R(18000,32000))})();
+  var onlyDay={aurora:false,wish:false,frost:false,firework:(mo===12&&dy===31)||(mo===1&&dy===1),kings:mo===1&&(dy===5||dy===6),mandarin:mo===12&&(dy===5||dy===6)},names=Object.keys(FXS).filter(function(k){return !(k in onlyDay)||onlyDay[k]}),lastN='';if(se==='xm'&&mo===12&&(dy===24||dy===25))names.push('sleigh','sleigh','embers');
+  if(!window.hwManual)(function loop(){setTimeout(function(){if(!window.hwBusy){var pool=names.filter(function(n){return !(wxOk[WX.k]&&wxOk[WX.k][n])});if(WX.wind>25&&se==='au')pool.push('gust','gust');if(se==='xm'&&(WX.day===false||new Date().getHours()>=17||new Date().getHours()<7)){pool.push('aurora','wish')}if(!pool.length)pool=names;if(WX.k==='storm'&&!wxl.querySelector('.bolt')){var bo=document.createElement('div');bo.className='bolt';bo.style.cssText='position:absolute;inset:0;background:#fff;opacity:0;animation:aubolt .6s ease-out';wxl.appendChild(bo);setTimeout(function(){if(bo.parentNode)bo.parentNode.removeChild(bo)},700)}var k=pool[Math.floor(Math.random()*pool.length)],g=0;while(k===lastN&&g++<8&&pool.length>1)k=pool[Math.floor(Math.random()*pool.length)];lastN=k;try{FXS[k]()}catch(e){}}loop()},R(18000,32000))})();
   window.sePlay=function(k){if(FXS[k])FXS[k]()};
 })();
 
@@ -1874,7 +1907,7 @@ try{if(navigator.wakeLock)navigator.wakeLock.request('screen').catch(function(){
   // Weihnachts-Verwandlung: Foto -> Weihnachtsfigur (Bilder xmas-<name>.jpg), wird per Skript an jede Person gehaengt
   if(xm){[].forEach.call(document.querySelectorAll('.hwskel .skwrap'),function(w){var b=w.querySelector('img.photo'),k=((b&&b.getAttribute('src')||'').match(/img\/(\w+)\.jpg/)||[])[1];if(k==='vincenza')k='vinci';if(!k||PA.indexOf(k)<0)return;var im=new Image();im.className='photo skel xm-sk';im.alt='';im.setAttribute('aria-hidden','true');im.onerror=function(){if(im.parentNode)im.parentNode.removeChild(im)};im.src='img/xmas-'+k+'.jpg';var fl=w.querySelector('.skfl');w.insertBefore(im,fl)})}
   // Weihnachts-Teamfoto: Foto -> Lichtblitz -> Winter-Version -> Lichtblitz -> Foto
-  if(xm){(function(){var im=document.querySelector('.slide.title img.photo[src*="team.jpg"]');if(!im)return;var sl=im.closest('.slide'),w=document.createElement('div');w.className='tmx';im.parentNode.insertBefore(w,im);w.appendChild(im);var x=new Image();x.className='tmxs';x.alt='';x.setAttribute('aria-hidden','true');x.src='img/team-xmas.jpg';w.appendChild(x);var f=document.createElement('i');f.className='tmfl';w.appendChild(f);var ts=[];
+  if(xm){(function(){var im=document.querySelector('.slide.title img.photo[src*="team.jpg"]');if(!im)return;var sl=im.closest('.slide'),w=document.createElement('div');w.className='tmx';im.parentNode.insertBefore(w,im);w.appendChild(im);var x=new Image();x.className='tmxs';x.alt='';x.setAttribute('aria-hidden','true');x.src='img/team-xmas.jpg';w.appendChild(x);var f=document.createElement('i');f.className='tmfl';w.appendChild(f);var gl=document.createElement('i');gl.className='tmglass';w.appendChild(gl);var bs=document.createElement('div');bs.className='tmbase';bs.textContent='Frohe Weihnachten';w.appendChild(bs);var sn='',q;for(q=0;q<(window.hwTV?10:28);q++)sn+='<i class="tmsn" style="--x:'+Math.round(30+Math.random()*900)+'px;--y:'+Math.round(20+Math.random()*300)+'px;--s:'+Math.round(5+Math.random()*7)+'px;--dx:'+Math.round(-70+Math.random()*140)+'px;--dy:'+Math.round(150+Math.random()*180)+'px;--dl:'+(1+Math.random()*1.8).toFixed(2)+'s"></i>';w.insertAdjacentHTML('beforeend',sn);var ts=[];
     function go(){w.classList.remove('go');void w.offsetWidth;w.classList.add('go');ts.push(setTimeout(function(){w.classList.remove('go')},5600))}
     window.xmTeam=function(){go();return 5600};
     if(window.hwManual)return;
