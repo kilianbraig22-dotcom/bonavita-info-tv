@@ -54,7 +54,6 @@
     "Nach dem Training hilft Eiweiß den Muskeln bei der Regeneration.",
     "Mehr als die Hälfte Ihres Körpers besteht aus Wasser.",
     "Regelmäßige Bewegung baut Stress ab und hebt die Stimmung.",
-    "Ein gutes Aufwärmen bereitet Gelenke und Muskeln auf die Belastung vor.",
     "Ihre Wirbelsäule hat 23 Bandscheiben, die als Stoßdämpfer arbeiten.",
     "Das Herz schlägt in Ruhe etwa 60- bis 80-mal pro Minute.",
     "Der menschliche Körper hat mehr als 600 Muskeln.",
@@ -335,8 +334,8 @@
       "von": "2026-12-04",
       "bis": "2026-12-06",
       "kicker": "Wetter-Tipp",
-      "title": "Frostige Tage: Erst aufwärmen",
-      "text": "Wärmen Sie Muskeln und Gelenke vor dem Training etwas länger auf. Und draußen gilt bei Glätte: lieber etwas mehr Zeit einplanen.",
+      "title": "Frostige Tage: Sicher unterwegs",
+      "text": "Bei Frost und Glätte lieber etwas mehr Zeit einplanen, kleine Schritte machen und die Hände aus den Taschen nehmen.",
       "sec": 12
     },
     {
@@ -356,6 +355,309 @@
       "text": "Der 25. und 26. Dezember sind Feiertage in Baden-Württemberg. Genießen Sie die festlichen Tage.",
       "sec": 12,
       "lime": false
+    },
+    {
+      "von": "2026-12-05",
+      "bis": "2026-12-05",
+      "kicker": "Kaminmoment",
+      "title": "Nacken lockern",
+      "text": "Setzen Sie sich bequem hin. Neigen Sie den Kopf langsam zur rechten Schulter, dann zur linken. Je drei ruhige Atemzüge.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-06",
+      "bis": "2026-12-06",
+      "kicker": "Kaminmoment",
+      "title": "4-6-Atmung",
+      "text": "Vier Sekunden einatmen, sechs Sekunden ausatmen. Fünfmal wiederholen. Das lange Ausatmen beruhigt.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-07",
+      "bis": "2026-12-07",
+      "kicker": "Kaminmoment",
+      "title": "Schultern kreisen",
+      "text": "Kreisen Sie beide Schultern zehnmal langsam nach hinten, dann zehnmal nach vorn. Die Arme hängen locker.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-08",
+      "bis": "2026-12-08",
+      "kicker": "Kaminmoment",
+      "title": "Hände wärmen",
+      "text": "Reiben Sie die Handflächen aneinander, bis sie warm sind, und legen Sie sie kurz auf die geschlossenen Augen.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-09",
+      "bis": "2026-12-09",
+      "kicker": "Kaminmoment",
+      "title": "Füße kreisen",
+      "text": "Heben Sie einen Fuß leicht an und kreisen Sie den Knöchel in beide Richtungen. Dann den anderen Fuß.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-10",
+      "bis": "2026-12-10",
+      "kicker": "Kaminmoment",
+      "title": "Brustkorb öffnen",
+      "text": "Hände hinter dem Rücken verschränken, Schulterblätter sanft zusammenziehen und fünf ruhige Atemzüge halten.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-11",
+      "bis": "2026-12-11",
+      "kicker": "Kaminmoment",
+      "title": "Bauchatmung",
+      "text": "Eine Hand liegt auf dem Bauch: Beim Einatmen hebt sie sich, beim Ausatmen senkt sie sich. Zehn Atemzüge.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-12",
+      "bis": "2026-12-12",
+      "kicker": "Kaminmoment",
+      "title": "Aufrichten",
+      "text": "Stellen Sie sich vor, ein Faden zieht Sie am Scheitel nach oben. Setzen Sie sich lang und atmen Sie dreimal tief durch.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-13",
+      "bis": "2026-12-13",
+      "kicker": "Kaminmoment",
+      "title": "Kiefer entspannen",
+      "text": "Lassen Sie den Unterkiefer locker hängen, die Zunge liegt weich im Mund. Atmen Sie fünfmal ruhig aus.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-14",
+      "bis": "2026-12-14",
+      "kicker": "Kaminmoment",
+      "title": "Katzenbuckel im Sitzen",
+      "text": "Hände auf die Knie, den Rücken im Wechsel rund und aufrecht machen. Zehn ruhige Wiederholungen.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-15",
+      "bis": "2026-12-15",
+      "kicker": "Kaminmoment",
+      "title": "Handgelenke lösen",
+      "text": "Kreisen Sie beide Handgelenke und schütteln Sie die Hände locker aus. Gut nach viel Handyzeit.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-16",
+      "bis": "2026-12-16",
+      "kicker": "Kaminmoment",
+      "title": "Augen ausruhen",
+      "text": "Blicken Sie 20 Sekunden in die Ferne und blinzeln Sie dabei bewusst. Das entspannt nach Bildschirmzeit.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-17",
+      "bis": "2026-12-17",
+      "kicker": "Kaminmoment",
+      "title": "Wärme spüren",
+      "text": "Schließen Sie die Augen und stellen Sie sich das Kaminfeuer vor. Spüren Sie die Wärme in den Händen. Drei Atemzüge.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-18",
+      "bis": "2026-12-18",
+      "kicker": "Kaminmoment",
+      "title": "Seitliche Dehnung",
+      "text": "Im Sitzen einen Arm über den Kopf führen und sich sanft zur Seite neigen. Drei Atemzüge, dann die andere Seite.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-19",
+      "bis": "2026-12-19",
+      "kicker": "Kaminmoment",
+      "title": "Ein schöner Moment",
+      "text": "Denken Sie an etwas Schönes von heute und atmen Sie dabei langsam aus. Ein kleiner Moment, der ruhig macht.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-20",
+      "bis": "2026-12-20",
+      "kicker": "Kaminmoment",
+      "title": "Schultern fallen lassen",
+      "text": "Ziehen Sie die Schultern beim Einatmen hoch und lassen Sie sie beim Ausatmen fallen. Fünfmal wiederholen.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-21",
+      "bis": "2026-12-21",
+      "kicker": "Kaminmoment",
+      "title": "Ruhig werden",
+      "text": "Augen schließen und beim Ausatmen von fünf rückwärts bis eins zählen. Dreimal wiederholen.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-22",
+      "bis": "2026-12-22",
+      "kicker": "Kaminmoment",
+      "title": "Hüfte lockern",
+      "text": "Im Stehen die Hüfte langsam kreisen lassen, zehnmal rechts, zehnmal links. Die Knie sind leicht gebeugt.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-23",
+      "bis": "2026-12-23",
+      "kicker": "Kaminmoment",
+      "title": "Ankommen",
+      "text": "Atmen Sie tief ein und lang aus. Weihnachten darf ruhig sein: Gönnen Sie sich heute einen Moment nur für sich.",
+      "sec": 16,
+      "lime": false
+    },
+    {
+      "von": "2026-12-04",
+      "bis": "2026-12-04",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Fünf Fragen, je 15 Sekunden Zeit.",
+      "sec": 114,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Welches Gewebe verbindet Muskeln mit Knochen?",
+          "o": [
+            "Bänder",
+            "Sehnen",
+            "Knorpel"
+          ],
+          "r": 1,
+          "e": "Sehnen übertragen die Muskelkraft auf den Knochen. Bänder verbinden dagegen Knochen mit Knochen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welcher Nährstoff liefert pro Gramm die meiste Energie?",
+          "o": [
+            "Fett",
+            "Eiweiß",
+            "Kohlenhydrate"
+          ],
+          "r": 0,
+          "e": "Fett liefert etwa 9 kcal pro Gramm, Eiweiß und Kohlenhydrate je etwa 4 kcal."
+        },
+        {
+          "k": "Training",
+          "f": "Wann passt sich der Muskel an die Belastung an?",
+          "o": [
+            "Während des Trainings",
+            "In der Erholung danach",
+            "Nur im Schlaf"
+          ],
+          "r": 1,
+          "e": "Der Reiz setzt das Training, der Aufbau passiert in der Erholungsphase. Pausen gehören deshalb zum Training."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie viele Wirbel hat die Halswirbelsäule?",
+          "o": [
+            "5",
+            "7",
+            "12"
+          ],
+          "r": 1,
+          "e": "Sieben Halswirbel tragen den Kopf und machen ihn beweglich. Bei fast allen Säugetieren, sogar der Giraffe, sind es ebenfalls sieben."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches Vitamin bildet der Körper mithilfe von Sonnenlicht?",
+          "o": [
+            "Vitamin C",
+            "Vitamin D",
+            "Vitamin B12"
+          ],
+          "r": 1,
+          "e": "Vitamin D entsteht in der Haut unter UV-Licht. Im Winter ist die Bildung gering, darum lohnt ein Blick auf die Ernährung."
+        }
+      ]
+    },
+    {
+      "von": "2026-12-05",
+      "bis": "2026-12-05",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Fünf Fragen, je 15 Sekunden Zeit.",
+      "sec": 114,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Welcher ist der größte Muskel des Körpers?",
+          "o": [
+            "Oberschenkelmuskel",
+            "Großer Gesäßmuskel",
+            "Rückenstrecker"
+          ],
+          "r": 1,
+          "e": "Der große Gesäßmuskel richtet Sie auf und streckt die Hüfte. Er trägt viel beim Treppensteigen und Aufstehen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welcher Nährstoff hilft vor allem beim Aufbau und der Reparatur von Muskeln?",
+          "o": [
+            "Eiweiß",
+            "Ballaststoffe",
+            "Zucker"
+          ],
+          "r": 0,
+          "e": "Eiweiß liefert die Bausteine für Muskeln. Gute Quellen sind Quark, Eier, Hülsenfrüchte, Fisch und Fleisch."
+        },
+        {
+          "k": "Training",
+          "f": "Wie oft pro Woche empfiehlt die WHO mindestens Krafttraining?",
+          "o": [
+            "An 2 Tagen",
+            "An 5 Tagen",
+            "Jeden Tag"
+          ],
+          "r": 0,
+          "e": "Die WHO empfiehlt Muskelkräftigung an mindestens 2 Tagen pro Woche, dazu Ausdauerbewegung über die Woche verteilt."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wozu dienen die Bandscheiben vor allem?",
+          "o": [
+            "Als Stoßdämpfer",
+            "Zur Blutbildung",
+            "Als Wärmespeicher"
+          ],
+          "r": 0,
+          "e": "Bandscheiben liegen zwischen den Wirbeln und federn Stöße ab. Bewegung versorgt sie mit Nährstoffen."
+        },
+        {
+          "k": "Training",
+          "f": "Was passiert bei regelmäßigem Ausdauertraining mit dem Ruhepuls?",
+          "o": [
+            "Er steigt",
+            "Er sinkt",
+            "Er bleibt gleich"
+          ],
+          "r": 1,
+          "e": "Das Herz pumpt pro Schlag mehr Blut, deshalb genügen im Ruhezustand weniger Schläge. Der Ruhepuls sinkt."
+        }
+      ]
     }
   ],
   "themenwoche": null

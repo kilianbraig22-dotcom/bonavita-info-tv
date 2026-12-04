@@ -25,6 +25,16 @@ for f in c.get('fakten', []):
 for a in c.get('aktionen', []):
     if not a.get('title') or len(a['title']) > 70: errs.append(f'Aktion Titel fehlt/zu lang: {a}')
     if len(a.get('text', '')) > 200: errs.append('Aktion Text zu lang')
+    qz = a.get('quiz')
+    if qz is not None:
+        if not 3 <= len(qz) <= 6: errs.append(f"Quiz {a.get('von')}: {len(qz)} Fragen (3-6 erlaubt, normal 5)")
+        for q in qz:
+            if len(q.get('f', '')) > 110: errs.append(f"Quiz Frage zu lang: {q.get('f','')[:40]}")
+            if not 2 <= len(q.get('o', [])) <= 3 or any(len(x) > 40 for x in q.get('o', [])): errs.append(f"Quiz Optionen 2-3, je max 40 Zeichen: {q.get('f','')[:40]}")
+            if q.get('r') not in range(len(q.get('o', []))): errs.append(f"Quiz r ungültig: {q.get('f','')[:40]}")
+            if len(q.get('e', '')) > 200 or not q.get('e'): errs.append(f"Quiz Erklärung fehlt/zu lang: {q.get('f','')[:40]}")
+            if q.get('k') not in ('Medizin', 'Ernährung', 'Training'): errs.append(f"Quiz Kategorie ungültig: {q.get('k')}")
+            if re.search(r'aufw[äa]rm|warm-?up', json.dumps(q, ensure_ascii=False), re.I): errs.append('Quiz: Aufwärmen ist tabu')
     for k in ('von', 'bis'):
         if a.get(k) and not re.fullmatch(r'\d{4}-\d\d-\d\d', a[k]): errs.append(f'Aktion {k} Format: {a[k]}')
 
@@ -45,7 +55,7 @@ class Q(http.server.SimpleHTTPRequestHandler):
 srv = socketserver.TCPServer(('127.0.0.1', 0), Q); port = srv.server_address[1]
 threading.Thread(target=srv.serve_forever, daemon=True).start()
 base = f'http://127.0.0.1:{port}/training/show.html'
-days = ['11-19','11-25','11-28','11-29','12-01','12-06','12-14','12-24','12-31','01-05']
+days = ['11-19','11-25','11-28','11-29','12-01','12-05','12-06','12-14','12-24','12-31','01-05']
 with sync_playwright() as p:
     b = p.chromium.launch()
     for day in days:
