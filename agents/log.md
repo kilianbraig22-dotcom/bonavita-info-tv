@@ -18,3 +18,4 @@
 - 2026-11-30 Auf Kilians Wunsch: Türchen 21–24 auf 20–23 vorgerückt (Gutschein-Tipp entfällt), Datumsbezug in 20 ("Morgen ist der kürzeste Tag") und 22 ("Bald ist Heiligabend") angepasst, Türchen 24 neu ("Das letzte Türchen"). Check grün.
 - 2026-12-01 Saison-Vorbereiter: Neujahr/Winter 2027 fällig, 17 Bild-Prompts in agents/saison/winter-2027.md (noch keine Winter-Figuren vorhanden).
 - 2026-12-03 Wetter-Tipp aktualisiert: "Frostige Tage: Erst aufwärmen" (03.–05.12.). Quelle: wetterdienst.de (3.–5.12. um -3 bis 1 °C, amtliche Glättewarnung am 3.12.) und wetter.com (um 0 °C, Nebel), Open-Meteo nicht abrufbar. Check grün.
+- 2026-12-04 Wetter-Tipp verlängert: "Frostige Tage: Erst aufwärmen" (04.–06.12.). Quelle: wetter.com (04.–06.12. 0 bis -2 °C) und wetterdienst.de (4./5.12. -3 bis 1 °C, trocken), Seitenstand 03.12., Open-Meteo nicht abrufbar. Check grün.
