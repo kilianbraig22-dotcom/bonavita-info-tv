@@ -593,10 +593,10 @@
         },
         {
           "k": "Training",
-          "f": "Wie nennt man die Anzahl der Wiederholungen eines Durchgangs beim Krafttraining?",
+          "f": "Wie nennt man einen Durchgang mit mehreren Wiederholungen beim Krafttraining?",
           "o": [
             "Satz",
-            "Serie",
+            "Takt",
             "Zyklus"
           ],
           "r": 0,

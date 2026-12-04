@@ -132,6 +132,9 @@ with sync_playwright() as p:
                 # Adventskranz darf bei der gerade sichtbaren Folie keinen Text verdecken
                 verdeckt = pg.evaluate("""()=>{const o=[],k=document.querySelector('.sdcand');if(!k)return o;const n=document.querySelectorAll('.slide').length;for(let i=0;i<n;i++){show(i);const q=k.getBoundingClientRect();if(!q.width)continue;const w=document.createTreeWalker(document.querySelector('.slide.active'),NodeFilter.SHOW_TEXT);let t;while(t=w.nextNode()){if(!t.textContent.trim())continue;const g=document.createRange();g.selectNodeContents(t);for(const r of g.getClientRects())if(r.width&&r.height<300&&r.right>q.left&&r.left<q.right&&r.bottom>q.top&&r.top<q.bottom)o.push(t.textContent.trim().slice(0,40))}}return o}""")
                 for x in verdeckt: errs.append(f'Folie {season}: Adventskranz verdeckt Text – {x}')
+                # Christbaumkugeln und Kakaotasse dürfen ebenfalls keinen Text verdecken
+                deko = pg.evaluate("""()=>{const o=[],n=document.querySelectorAll('.slide').length;for(let i=0;i<n;i++){show(i);const ds=[...document.querySelectorAll('.sdkg circle,.sdcup > path')].map(e=>e.getBoundingClientRect()).filter(q=>q.width>8);const w=document.createTreeWalker(document.querySelector('.slide.active'),NodeFilter.SHOW_TEXT);let t;while(t=w.nextNode()){if(!t.textContent.trim())continue;const g=document.createRange();g.selectNodeContents(t);for(const r of g.getClientRects())if(r.width&&r.height<300&&ds.some(q=>r.right>q.left+4&&r.left<q.right-4&&r.bottom>q.top+4&&r.top<q.bottom-4))o.push(t.textContent.trim().slice(0,40))}}return o}""")
+                for x in deko: errs.append(f'Folie {season}: Deko (Kugel/Tasse) verdeckt Text – {x}')
             except Exception as e:
                 errs.append(f'Sichtbarkeit {season} per={per}: {e}')
     ctx.close()
