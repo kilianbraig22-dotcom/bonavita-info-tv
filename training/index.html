@@ -6,7 +6,17 @@
 <!-- Hülle: bleibt im Vollbild, die eigentliche Präsentation (show.html) aktualisiert sich darin selbst -->
 <iframe id="f" allow="fullscreen; autoplay" title="Info-TV"></iframe>
 <script>
-document.getElementById('f').src='show.html'+(location.search?location.search+'&':'?')+'_='+Date.now();
+function url(){return 'show.html'+(location.search?location.search+'&':'?')+'_='+Date.now()}
+var cur=document.getElementById('f'),pend=null;cur.src=url();
+/* Neu laden ohne schwarzes Bild: neue Seite unsichtbar vorladen, erst bei "bereit" einblenden, dann die alte entfernen */
+addEventListener('message',function(e){
+  if(e.data==='bv-reload'&&e.source===cur.contentWindow&&!pend){
+    var n=document.createElement('iframe');n.title='Info-TV';n.setAttribute('allow','fullscreen; autoplay');n.style.opacity='0';n.style.transition='opacity .8s ease';n.src=url();document.body.appendChild(n);pend=n;
+    n._t=setTimeout(function(){if(pend===n){pend=null;if(n.parentNode)n.parentNode.removeChild(n)}},45000);
+  }else if(e.data==='bv-ready'&&pend&&e.source===pend.contentWindow){
+    var m=pend;clearTimeout(m._t);setTimeout(function(){m.style.opacity='1';setTimeout(function(){var o=cur;cur=m;pend=null;try{o.src='about:blank'}catch(x){}if(o.parentNode)o.parentNode.removeChild(o)},1000)},300);
+  }
+});
 function fs(){var d=document.documentElement,f=d.requestFullscreen||d.webkitRequestFullscreen;try{if(f&&!document.fullscreenElement){var r=f.call(d);if(r&&r.catch)r.catch(function(){})}}catch(x){}}
 addEventListener('click',fs);addEventListener('keydown',function(e){if(e.key==='Enter'||e.keyCode===13)fs()});
 // Hülle selbst bei Änderung neu laden (selten nötig)
