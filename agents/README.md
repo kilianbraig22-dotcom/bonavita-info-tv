@@ -17,6 +17,8 @@ Alle laufen als geplante Aufgaben in Claude. Reihenfolge der Sicherheit:
 | Wetter-Tipps | täglich früh | wetter.md | ja, nur Wetter-Tipp in content.json, nur nach grünem Check |
 | Quiz-Agent | täglich früh | quiz.md | ja, nur Quiz-Einträge in content.json und quiz-archiv.md, nur nach grünem Check |
 
+Design-Fehler im Check: Agenten verwerfen nichts, sondern tragen den Fehler in `agents/design-anfragen.md` ein; der Design-Agent behebt ihn selbstständig, die wartenden Inhalte (z. B. `quiz-wartend.json`) gehen danach live.
+
 Gemeinsame Regeln: Du-/Sie-Form: die Gäste werden gesiezt. Deutsch, kurz, freundlich, kein Heilversprechen.
 `tools/check.py` ist das Prüfwerkzeug. Die Entscheidung, ob eine Agent-Änderung stehen bleibt, trifft der unabhängige Prüf-Agent (waechter.md); er korrigiert Fehler selbst, nimmt kaputte Agent-Commits zurück und startet sich nach einer Korrektur einmal neu. Kilian muss nichts prüfen.
 

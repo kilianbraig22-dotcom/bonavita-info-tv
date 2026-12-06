@@ -15,3 +15,19 @@
 2026-12-05 Ernährung: Welche Lebensmittelgruppe liefert vor allem Ballaststoffe?
 2026-12-05 Medizin: Wie heißt das größte Gelenk des Körpers?
 2026-12-05 Training: Was bedeutet Beweglichkeit im Training?
+2026-12-06 Medizin: Wie viele Knochen hat ein erwachsener Mensch ungefähr?
+2026-12-06 Ernährung: Welches Mineral ist wichtig für feste Knochen und Zähne?
+2026-12-06 Training: Was bedeutet Progression im Training?
+2026-12-06 Medizin: Wie heißt der dickste Nerv des Körpers?
+2026-12-06 Ernährung: Welches Vitamin steckt besonders reichlich in Zitrusfrüchten?
+2026-12-06 Training: Welche Aktivität gehört zum Ausdauertraining?
+2026-12-06 Medizin: Wozu dient die Gelenkschmiere?
+2026-12-06 Ernährung: Welcher Fisch liefert besonders viele Omega-3-Fettsäuren?
+2026-12-07 Training: Was bedeutet Regeneration im Training?
+2026-12-07 Medizin: Wie viele Rippenpaare hat der Mensch normalerweise?
+2026-12-07 Ernährung: Welches Spurenelement braucht die Schilddrüse?
+2026-12-07 Training: Was versteht man unter Koordination?
+2026-12-07 Medizin: Welcher Muskel ist der wichtigste Atemmuskel?
+2026-12-07 Ernährung: Wofür braucht der Körper Eisen?
+2026-12-07 Medizin: Wie sieht die Wirbelsäule von der Seite aus?
+2026-12-07 Medizin: Welcher Muskel streckt das Kniegelenk?

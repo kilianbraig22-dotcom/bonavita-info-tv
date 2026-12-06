@@ -4,6 +4,7 @@ Ziel: Kleine sichtbare Änderungen am Look, damit es nicht immer gleich aussieht
 
 ## Vorgehen
 1. `git pull` auf `main`. Nicht nachfragen, nicht auf Freigabe warten.
+1b. `agents/design-anfragen.md` lesen: offene Punkte (Fehler, die andere Agenten gemeldet haben) zuerst beheben, nach grünem Check unter „Erledigt“ verschieben. Sie zählen nicht als Tagesänderung.
 2. Jeden Tag genau eine kleine, passende Änderung wählen und umsetzen, z. B. neue Farbvariante (`data-look`-Paletten), ein dezenter Effekt zur Jahreszeit oder zum Wetter, neue Akzentform. Passend zur Saison (Herbst, Winter/Weihnachten ab Dezember, Schnee, Neujahr). Selbst entscheiden, was gut aussieht; abwechslungsreich bleiben und nicht dasselbe wiederholen (`git log` ansehen).
 3. Fire-TV-Regeln einhalten: keine Weichzeichner (`filter:blur`), keine vollflächigen Tönungsschichten, keine Slide-Transforms, wenig Partikel (Auf dem TV `window.hwTV` nutzen). Nichts, was flackern oder ruckeln kann.
 4. `python3 tools/check.py --shots shots` laufen lassen. Fehler wegen gesperrter Netzwerkzugriffe in der Agent-Umgebung (`ERR_TUNNEL_CONNECTION_FAILED`, Google Fonts, Wetter-API) sind kein Fehler der Änderung und werden ignoriert, wenn sie auf `main` identisch auftreten. Alle anderen Fehler: korrigieren oder die Änderung verwerfen.

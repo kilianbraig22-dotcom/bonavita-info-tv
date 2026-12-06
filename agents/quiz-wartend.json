@@ -1,0 +1,200 @@
+[
+ {
+  "von": "2026-12-06",
+  "bis": "2026-12-06",
+  "kicker": "Quiz des Tages",
+  "title": "Quiz des Tages",
+  "text": "Acht Fragen, je 10 Sekunden Zeit.",
+  "sec": 137,
+  "lime": false,
+  "quiz": [
+   {
+    "k": "Medizin",
+    "f": "Wie viele Knochen hat ein erwachsener Mensch ungefähr?",
+    "o": [
+     "106",
+     "206",
+     "306"
+    ],
+    "r": 1,
+    "e": "Ein erwachsener Mensch hat etwa 206 Knochen. Bei Kindern sind es mehr, weil manche später zusammenwachsen."
+   },
+   {
+    "k": "Ernährung",
+    "f": "Welches Mineral ist wichtig für feste Knochen und Zähne?",
+    "o": [
+     "Calcium",
+     "Jod",
+     "Natrium"
+    ],
+    "r": 0,
+    "e": "Calcium ist ein wichtiger Baustein von Knochen und Zähnen. Es steckt zum Beispiel in Milchprodukten und grünem Gemüse."
+   },
+   {
+    "k": "Training",
+    "f": "Was bedeutet Progression im Training?",
+    "o": [
+     "Immer gleiche Belastung",
+     "Schrittweise Steigerung",
+     "Lange Trainingspause"
+    ],
+    "r": 1,
+    "e": "Progression heißt, die Belastung nach und nach zu steigern. So bekommt der Körper immer wieder einen neuen Reiz."
+   },
+   {
+    "k": "Medizin",
+    "f": "Wie heißt der dickste Nerv des Körpers?",
+    "o": [
+     "Sehnerv",
+     "Speichennerv",
+     "Ischiasnerv"
+    ],
+    "r": 2,
+    "e": "Der Ischiasnerv ist der dickste und längste Nerv. Er verläuft vom unteren Rücken über das Gesäß bis ins Bein."
+   },
+   {
+    "k": "Ernährung",
+    "f": "Welches Vitamin steckt besonders reichlich in Zitrusfrüchten?",
+    "o": [
+     "Vitamin C",
+     "Vitamin D",
+     "Vitamin B12"
+    ],
+    "r": 0,
+    "e": "Zitrusfrüchte wie Orangen und Zitronen enthalten viel Vitamin C. Auch Paprika und Kohl sind gute Quellen."
+   },
+   {
+    "k": "Training",
+    "f": "Welche Aktivität gehört zum Ausdauertraining?",
+    "o": [
+     "Gewichtheben",
+     "Radfahren",
+     "Weitsprung"
+    ],
+    "r": 1,
+    "e": "Radfahren zählt zum Ausdauertraining, denn es belastet Herz und Kreislauf über längere Zeit gleichmäßig."
+   },
+   {
+    "k": "Medizin",
+    "f": "Wozu dient die Gelenkschmiere?",
+    "o": [
+     "Sie verringert die Reibung",
+     "Sie stärkt die Haut",
+     "Sie bildet Muskeln"
+    ],
+    "r": 0,
+    "e": "Die Gelenkflüssigkeit wirkt wie ein Schmiermittel. Sie verringert die Reibung und versorgt den Knorpel."
+   },
+   {
+    "k": "Ernährung",
+    "f": "Welcher Fisch liefert besonders viele Omega-3-Fettsäuren?",
+    "o": [
+     "Weißbrot",
+     "Reis",
+     "Lachs"
+    ],
+    "r": 2,
+    "e": "Fettreiche Seefische wie Lachs oder Hering enthalten viel Omega-3. Diese Fettsäuren gehören zu einer ausgewogenen Ernährung."
+   }
+  ]
+ },
+ {
+  "von": "2026-12-07",
+  "bis": "2026-12-07",
+  "kicker": "Quiz des Tages",
+  "title": "Quiz des Tages",
+  "text": "Acht Fragen, je 10 Sekunden Zeit.",
+  "sec": 137,
+  "lime": false,
+  "quiz": [
+   {
+    "k": "Training",
+    "f": "Was bedeutet Regeneration im Training?",
+    "o": [
+     "Erholung nach der Belastung",
+     "Besonders hartes Training",
+     "Das Dehnen der Muskeln"
+    ],
+    "r": 0,
+    "e": "Regeneration ist die Erholungszeit nach der Belastung. In dieser Zeit passt sich der Körper an und wird leistungsfähiger."
+   },
+   {
+    "k": "Medizin",
+    "f": "Wie viele Rippenpaare hat der Mensch normalerweise?",
+    "o": [
+     "10",
+     "12",
+     "14"
+    ],
+    "r": 1,
+    "e": "Normalerweise sind es 12 Rippenpaare, also 24 Rippen. Sie schützen Herz und Lunge."
+   },
+   {
+    "k": "Ernährung",
+    "f": "Welches Spurenelement braucht die Schilddrüse?",
+    "o": [
+     "Eisen",
+     "Zink",
+     "Jod"
+    ],
+    "r": 2,
+    "e": "Die Schilddrüse braucht Jod, um ihre Hormone zu bilden. Es steckt zum Beispiel in Seefisch und in Jodsalz."
+   },
+   {
+    "k": "Training",
+    "f": "Was versteht man unter Koordination?",
+    "o": [
+     "Zusammenspiel von Nerven und Muskeln",
+     "Größe der Muskeln",
+     "Dauer einer Belastung"
+    ],
+    "r": 0,
+    "e": "Koordination ist das Zusammenspiel von Sinnen, Nerven und Muskeln. Sie macht Bewegungen sicher und flüssig."
+   },
+   {
+    "k": "Medizin",
+    "f": "Welcher Muskel ist der wichtigste Atemmuskel?",
+    "o": [
+     "Zwerchfell",
+     "Trapezmuskel",
+     "Bizeps"
+    ],
+    "r": 0,
+    "e": "Das Zwerchfell trennt Brust- und Bauchraum. Beim Einatmen senkt es sich und die Lunge füllt sich mit Luft."
+   },
+   {
+    "k": "Ernährung",
+    "f": "Wofür braucht der Körper Eisen?",
+    "o": [
+     "Für die Haarfarbe",
+     "Für den Sauerstofftransport im Blut",
+     "Für die Verdauung"
+    ],
+    "r": 1,
+    "e": "Eisen ist ein Baustein des roten Blutfarbstoffs. Dieser transportiert den Sauerstoff im Blut."
+   },
+   {
+    "k": "Medizin",
+    "f": "Wie sieht die Wirbelsäule von der Seite aus?",
+    "o": [
+     "Gerade",
+     "Wie ein C",
+     "Doppelt S-förmig"
+    ],
+    "r": 2,
+    "e": "Von der Seite ist die gesunde Wirbelsäule doppelt S-förmig geschwungen. Das federt Belastungen gut ab."
+   },
+   {
+    "k": "Medizin",
+    "f": "Welcher Muskel streckt das Kniegelenk?",
+    "o": [
+     "Oberschenkelstrecker",
+     "Wadenmuskel",
+     "Bizeps"
+    ],
+    "r": 0,
+    "e": "Der Oberschenkelstrecker (Quadrizeps) streckt das Knie. Er arbeitet zum Beispiel beim Aufstehen und Treppensteigen."
+   }
+  ]
+ }
+]

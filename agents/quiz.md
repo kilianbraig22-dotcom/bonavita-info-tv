@@ -19,5 +19,12 @@ Ziel: Jeden Tag ein neues Quiz mit 8 Fragen auf dem Info-TV. Je Frage 10 Sekunde
 5. `python3 tools/check.py` bis grün (bekannte Hinweise ignorieren: Motto-Überlauf bei den Testtagen, Netzwerk-/Tunnelfehler). `git pull --rebase`, Commit „Quiz <Datum>“ (mit Attribution), push.
 6. Eine Zeile in `agents/log.md`: Datum, „Quiz“, Themen der 8 Fragen.
 
+## Wenn der Check wegen Design rot ist
+Nichts verwerfen und nichts Rotes auf `main` pushen. Stattdessen:
+1. Fertige Quiz-Einträge nach `agents/quiz-wartend.json` legen (Liste von `aktionen`-Einträgen), Fragen wie gewohnt in `quiz-archiv.md` eintragen.
+2. Den Fehler mit Datum unter „Offen“ in `agents/design-anfragen.md` eintragen (falls nicht schon dort), damit der Design-Agent ihn behebt.
+3. Commit „Quiz <Datum> wartend“ mit nur diesen Dateien und `agents/log.md`, pushen, Nachricht an Kilian.
+4. Jeder Lauf beginnt mit: Liegt `quiz-wartend.json` vor, Einträge mit `bis` ab heute in `content.json` übernehmen, Check ausführen. Grün → pushen und `quiz-wartend.json` leeren (Datei löschen). Rot → wieder warten lassen, ggf. Anfrage ergänzen.
+
 ## Grenzen
-Nur `training/content.json` (nur Quiz-Einträge in `aktionen`), `agents/quiz-archiv.md` und `agents/log.md`. Das Design der Quiz-Folie ändert dieser Agent nicht.
+Nur `training/content.json` (nur Quiz-Einträge in `aktionen`), `agents/quiz-archiv.md`, `agents/quiz-wartend.json`, `agents/design-anfragen.md` (nur Eintragen) und `agents/log.md`. Das Design der Quiz-Folie ändert dieser Agent nicht.
