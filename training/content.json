@@ -17,33 +17,33 @@
     ],
     "1": [
       "Schwung holen für die ganze Woche.",
-      "Der Start ist gemacht. Weiter so!",
-      "Die Woche beginnt – Sie sind schon dabei."
+      "Die Woche beginnt – Sie sind schon dabei.",
+      "Mit Ruhe und Schwung in die neue Woche."
     ],
     "2": [
       "Heute ein Stück stärker werden.",
-      "Jede Einheit zählt.",
-      "Regelmäßigkeit schlägt Perfektion."
+      "Regelmäßigkeit schlägt Perfektion.",
+      "Heute etwas Gutes für den Rücken."
     ],
     "3": [
       "Eine Pause vom Sitzen tut gut.",
-      "Heute schon bewegt? Dann los.",
-      "Gut für Sie: Sie nehmen sich heute Zeit."
+      "Gut für Sie: Sie nehmen sich heute Zeit.",
+      "Mitte der Woche: Zeit für Bewegung."
     ],
     "4": [
       "Ihre Gesundheit hat heute einen Termin.",
-      "Gönnen Sie sich heute eine gute Einheit.",
-      "Noch ein Training, dann ist es fast Wochenende."
+      "Noch ein Training, dann ist es fast Wochenende.",
+      "Frische Kraft für den Donnerstag."
     ],
     "5": [
       "Freitag ist ein guter Tag für Bewegung.",
-      "Zeit für eine letzte Runde.",
-      "Ein guter Abschluss der Woche."
+      "Ein guter Abschluss der Woche.",
+      "Mit gutem Gefühl ins Wochenende."
     ],
     "6": [
       "Wer samstags trainiert, ist ein Vorbild.",
-      "Ein Wochenende mit Bewegung.",
-      "Ausgeschlafen und aktiv in den Samstag."
+      "Ausgeschlafen und aktiv in den Samstag.",
+      "Ein aktiver Samstag macht gute Laune."
     ]
   },
   "fakten": [
@@ -84,63 +84,14 @@
     "Gemüse, Hülsenfrüchte und Vollkornprodukte liefern Ballaststoffe, die gut sättigen.",
     "Regelmäßige Schlafenszeiten helfen dem Körper, abends leichter zur Ruhe zu kommen.",
     "Wer Lasten nah am Körper trägt, entlastet seinen Rücken.",
-    "Beim Krafttraining ruhig weiteratmen: bei der Anstrengung ausatmen, nicht die Luft anhalten."
+    "Beim Krafttraining ruhig weiteratmen: bei der Anstrengung ausatmen, nicht die Luft anhalten.",
+    "Auch Haus- und Gartenarbeit ist Bewegung und zählt im Alltag mit.",
+    "Bei unspezifischen Rückenschmerzen raten Fachleute meist zu Bewegung statt langer Bettruhe.",
+    "Linsen, Bohnen und Kichererbsen liefern pflanzliches Eiweiß und Ballaststoffe.",
+    "Wer abends das Handy früher weglegt, findet oft leichter in den Schlaf.",
+    "Wird das Training nach und nach anspruchsvoller, bleiben Fortschritte möglich."
   ],
   "aktionen": [
-    {
-      "von": "2026-11-29",
-      "bis": "2026-11-30",
-      "kicker": "1. Advent",
-      "title": "Eine schöne Adventszeit!",
-      "text": "Die erste Kerze brennt. Wir wünschen Ihnen eine ruhige, gesunde und besinnliche Vorweihnachtszeit.",
-      "sec": 12,
-      "lime": false
-    },
-    {
-      "von": "2026-12-01",
-      "bis": "2026-12-01",
-      "kicker": "Türchen 1",
-      "title": "Das erste Türchen ist offen!",
-      "text": "Bis Heiligabend wartet hier jeden Tag ein kleiner Tipp auf Sie. Schön, dass Sie da sind.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-02",
-      "bis": "2026-12-02",
-      "kicker": "Türchen 2",
-      "title": "Trinken nicht vergessen",
-      "text": "Auch bei Kälte schwitzen Sie beim Training. Ein Glas Wasser vor und eines nach dem Training hält Kreislauf und Muskeln fit.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-03",
-      "bis": "2026-12-03",
-      "kicker": "Türchen 3",
-      "title": "Licht tanken im Winter",
-      "text": "Im Winter bildet die Haut bei uns kaum Vitamin D. Tageslicht tut trotzdem gut. Fragen zu Vitamin D klären Sie am besten mit Ihrem Arzt.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-04",
-      "bis": "2026-12-04",
-      "kicker": "Türchen 4",
-      "title": "Schneeschippen ist Training",
-      "text": "Gerader Rücken, in die Knie gehen, kleine Portionen heben: So schonen Sie Rücken und Schultern.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-05",
-      "bis": "2026-12-05",
-      "kicker": "Türchen 5",
-      "title": "Glatt, glatt, glatt",
-      "text": "Kurze Schritte, Füße flach aufsetzen, Hände aus den Taschen: So bleiben Sie auf Eis sicher auf den Beinen.",
-      "sec": 14,
-      "lime": false
-    },
     {
       "von": "2026-12-06",
       "bis": "2026-12-06",
@@ -313,24 +264,6 @@
       "lime": true
     },
     {
-      "von": "2026-11-20",
-      "bis": "2026-12-04",
-      "kicker": "Neu im Team",
-      "title": "Herzlich willkommen, Jasmin!",
-      "text": "Jasmin Konrad verstärkt unser Physiotherapie-Team. Wir freuen uns auf sie. Sprechen Sie sie gern an.",
-      "sec": 14,
-      "lime": true
-    },
-    {
-      "von": "2026-12-05",
-      "bis": "2026-12-05",
-      "kicker": "2. Advent",
-      "title": "Morgen ist der 2. Advent",
-      "text": "Und Nikolaustag ist auch. Wir wünschen Ihnen ein ruhiges, schönes Adventswochenende.",
-      "sec": 12,
-      "lime": false
-    },
-    {
       "von": "2026-12-05",
       "bis": "2026-12-07",
       "kicker": "Wetter-Tipp",
@@ -354,15 +287,6 @@
       "title": "Schöne Weihnachtsfeiertage!",
       "text": "Der 25. und 26. Dezember sind Feiertage in Baden-Württemberg. Genießen Sie die festlichen Tage.",
       "sec": 12,
-      "lime": false
-    },
-    {
-      "von": "2026-12-05",
-      "bis": "2026-12-05",
-      "kicker": "Kaminmoment",
-      "title": "Nacken lockern",
-      "text": "Setzen Sie sich bequem hin. Neigen Sie den Kopf langsam zur rechten Schulter, dann zur linken. Je drei ruhige Atemzüge.",
-      "sec": 16,
       "lime": false
     },
     {
@@ -724,6 +648,15 @@
           "e": "Beweglichkeit beschreibt, wie weit Gelenke bewegt werden können. Sie gehört neben Kraft, Ausdauer und Schnelligkeit zur Fitness."
         }
       ]
+    },
+    {
+      "von": "2026-12-12",
+      "bis": "2026-12-13",
+      "kicker": "3. Advent",
+      "title": "Einen schönen 3. Advent!",
+      "text": "Am dritten Adventssonntag brennen drei Kerzen. Wir wünschen Ihnen ein ruhiges und gemütliches Adventswochenende.",
+      "sec": 12,
+      "lime": false
     }
   ],
   "themenwoche": null
