@@ -452,204 +452,6 @@
       "lime": false
     },
     {
-      "von": "2026-12-04",
-      "bis": "2026-12-04",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 137,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Welches Gewebe verbindet Muskeln mit Knochen?",
-          "o": [
-            "Bänder",
-            "Sehnen",
-            "Knorpel"
-          ],
-          "r": 1,
-          "e": "Sehnen übertragen die Muskelkraft auf den Knochen. Bänder verbinden dagegen Knochen mit Knochen."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welcher Nährstoff liefert pro Gramm die meiste Energie?",
-          "o": [
-            "Fett",
-            "Eiweiß",
-            "Kohlenhydrate"
-          ],
-          "r": 0,
-          "e": "Fett liefert etwa 9 kcal pro Gramm, Eiweiß und Kohlenhydrate je etwa 4 kcal."
-        },
-        {
-          "k": "Training",
-          "f": "Wann passt sich der Muskel an die Belastung an?",
-          "o": [
-            "Während des Trainings",
-            "In der Erholung danach",
-            "Nur im Schlaf"
-          ],
-          "r": 1,
-          "e": "Der Reiz setzt das Training, der Aufbau passiert in der Erholungsphase. Pausen gehören deshalb zum Training."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie viele Wirbel hat die Halswirbelsäule?",
-          "o": [
-            "5",
-            "7",
-            "12"
-          ],
-          "r": 1,
-          "e": "Sieben Halswirbel tragen den Kopf und machen ihn beweglich. Bei fast allen Säugetieren, sogar der Giraffe, sind es ebenfalls sieben."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Vitamin bildet der Körper mithilfe von Sonnenlicht?",
-          "o": [
-            "Vitamin C",
-            "Vitamin D",
-            "Vitamin B12"
-          ],
-          "r": 1,
-          "e": "Vitamin D entsteht in der Haut unter UV-Licht. Im Winter ist die Bildung gering, darum lohnt ein Blick auf die Ernährung."
-        },
-        {
-          "k": "Training",
-          "f": "Wie nennt man einen Durchgang mit mehreren Wiederholungen beim Krafttraining?",
-          "o": [
-            "Satz",
-            "Takt",
-            "Zyklus"
-          ],
-          "r": 0,
-          "e": "Ein Durchgang mit mehreren Wiederholungen heißt Satz. Mehrere Sätze ergeben zusammen die Übung."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Getränk eignet sich am besten, um den Flüssigkeitsbedarf zu decken?",
-          "o": [
-            "Wasser",
-            "Fruchtsaft pur",
-            "Energydrink"
-          ],
-          "r": 0,
-          "e": "Wasser und ungesüßte Tees liefern Flüssigkeit ohne Zucker. Säfte und Energydrinks enthalten viel davon."
-        },
-        {
-          "k": "Medizin",
-          "f": "Was transportiert das Blut vor allem zu den Muskeln?",
-          "o": [
-            "Sauerstoff",
-            "Knochenmark",
-            "Gelenkschmiere"
-          ],
-          "r": 0,
-          "e": "Rote Blutkörperchen bringen Sauerstoff zu den Muskeln und nehmen Kohlendioxid mit zurück."
-        }
-      ]
-    },
-    {
-      "von": "2026-12-05",
-      "bis": "2026-12-05",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 137,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Welcher ist der größte Muskel des Körpers?",
-          "o": [
-            "Oberschenkelmuskel",
-            "Großer Gesäßmuskel",
-            "Rückenstrecker"
-          ],
-          "r": 1,
-          "e": "Der große Gesäßmuskel richtet Sie auf und streckt die Hüfte. Er trägt viel beim Treppensteigen und Aufstehen."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welcher Nährstoff hilft vor allem beim Aufbau und der Reparatur von Muskeln?",
-          "o": [
-            "Eiweiß",
-            "Ballaststoffe",
-            "Zucker"
-          ],
-          "r": 0,
-          "e": "Eiweiß liefert die Bausteine für Muskeln. Gute Quellen sind Quark, Eier, Hülsenfrüchte, Fisch und Fleisch."
-        },
-        {
-          "k": "Training",
-          "f": "Wie oft pro Woche empfiehlt die WHO mindestens Krafttraining?",
-          "o": [
-            "An 2 Tagen",
-            "An 5 Tagen",
-            "Jeden Tag"
-          ],
-          "r": 0,
-          "e": "Die WHO empfiehlt Muskelkräftigung an mindestens 2 Tagen pro Woche, dazu Ausdauerbewegung über die Woche verteilt."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wozu dienen die Bandscheiben vor allem?",
-          "o": [
-            "Als Stoßdämpfer",
-            "Zur Blutbildung",
-            "Als Wärmespeicher"
-          ],
-          "r": 0,
-          "e": "Bandscheiben liegen zwischen den Wirbeln und federn Stöße ab. Bewegung versorgt sie mit Nährstoffen."
-        },
-        {
-          "k": "Training",
-          "f": "Was passiert bei regelmäßigem Ausdauertraining mit dem Ruhepuls?",
-          "o": [
-            "Er steigt",
-            "Er sinkt",
-            "Er bleibt gleich"
-          ],
-          "r": 1,
-          "e": "Das Herz pumpt pro Schlag mehr Blut, deshalb genügen im Ruhezustand weniger Schläge. Der Ruhepuls sinkt."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welche Lebensmittelgruppe liefert vor allem Ballaststoffe?",
-          "o": [
-            "Vollkornprodukte",
-            "Weißmehl",
-            "Butter"
-          ],
-          "r": 0,
-          "e": "Vollkorn, Gemüse und Hülsenfrüchte enthalten viele Ballaststoffe. Sie sättigen und unterstützen die Verdauung."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt das größte Gelenk des menschlichen Körpers?",
-          "o": [
-            "Kniegelenk",
-            "Ellenbogen",
-            "Handgelenk"
-          ],
-          "r": 0,
-          "e": "Das Kniegelenk ist das größte Gelenk des Körpers und trägt bei jedem Schritt viel Last."
-        },
-        {
-          "k": "Training",
-          "f": "Was bedeutet Beweglichkeit im Training?",
-          "o": [
-            "Spielraum der Gelenke",
-            "Schnelligkeit im Sprint",
-            "Ausdauer beim Laufen"
-          ],
-          "r": 0,
-          "e": "Beweglichkeit beschreibt, wie weit Gelenke bewegt werden können. Sie gehört neben Kraft, Ausdauer und Schnelligkeit zur Fitness."
-        }
-      ]
-    },
-    {
       "von": "2026-12-12",
       "bis": "2026-12-13",
       "kicker": "3. Advent",
@@ -657,6 +459,204 @@
       "text": "Am dritten Adventssonntag brennen drei Kerzen. Wir wünschen Ihnen ein ruhiges und gemütliches Adventswochenende.",
       "sec": 12,
       "lime": false
+    },
+    {
+      "von": "2026-12-07",
+      "bis": "2026-12-07",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 137,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Training",
+          "f": "Was bedeutet Regeneration im Training?",
+          "o": [
+            "Erholung nach der Belastung",
+            "Besonders hartes Training",
+            "Das Dehnen der Muskeln"
+          ],
+          "r": 0,
+          "e": "Regeneration ist die Erholungszeit nach der Belastung. In dieser Zeit passt sich der Körper an und wird leistungsfähiger."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie viele Rippenpaare hat der Mensch normalerweise?",
+          "o": [
+            "10",
+            "12",
+            "14"
+          ],
+          "r": 1,
+          "e": "Normalerweise sind es 12 Rippenpaare, also 24 Rippen. Sie schützen Herz und Lunge."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches Spurenelement braucht die Schilddrüse?",
+          "o": [
+            "Eisen",
+            "Zink",
+            "Jod"
+          ],
+          "r": 2,
+          "e": "Die Schilddrüse braucht Jod, um ihre Hormone zu bilden. Es steckt zum Beispiel in Seefisch und in Jodsalz."
+        },
+        {
+          "k": "Training",
+          "f": "Was versteht man unter Koordination?",
+          "o": [
+            "Zusammenspiel von Nerven und Muskeln",
+            "Größe der Muskeln",
+            "Dauer einer Belastung"
+          ],
+          "r": 0,
+          "e": "Koordination ist das Zusammenspiel von Sinnen, Nerven und Muskeln. Sie macht Bewegungen sicher und flüssig."
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Muskel ist der wichtigste Atemmuskel?",
+          "o": [
+            "Zwerchfell",
+            "Trapezmuskel",
+            "Bizeps"
+          ],
+          "r": 0,
+          "e": "Das Zwerchfell trennt Brust- und Bauchraum. Beim Einatmen senkt es sich und die Lunge füllt sich mit Luft."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Wofür braucht der Körper Eisen?",
+          "o": [
+            "Für die Haarfarbe",
+            "Für den Sauerstofftransport im Blut",
+            "Für die Verdauung"
+          ],
+          "r": 1,
+          "e": "Eisen ist ein Baustein des roten Blutfarbstoffs. Dieser transportiert den Sauerstoff im Blut."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie sieht die Wirbelsäule von der Seite aus?",
+          "o": [
+            "Gerade",
+            "Wie ein C",
+            "Doppelt S-förmig"
+          ],
+          "r": 2,
+          "e": "Von der Seite ist die gesunde Wirbelsäule doppelt S-förmig geschwungen. Das federt Belastungen gut ab."
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Muskel streckt das Kniegelenk?",
+          "o": [
+            "Oberschenkelstrecker",
+            "Wadenmuskel",
+            "Bizeps"
+          ],
+          "r": 0,
+          "e": "Der Oberschenkelstrecker (Quadrizeps) streckt das Knie. Er arbeitet zum Beispiel beim Aufstehen und Treppensteigen."
+        }
+      ]
+    },
+    {
+      "von": "2026-12-08",
+      "bis": "2026-12-08",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 137,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Wie heißt der längste Knochen des Menschen?",
+          "o": [
+            "Schienbein",
+            "Oberschenkelknochen",
+            "Oberarmknochen"
+          ],
+          "r": 1,
+          "e": "Der Oberschenkelknochen ist der längste Knochen. Er verbindet das Hüftgelenk mit dem Kniegelenk."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches Lebensmittel zählt zu den Hülsenfrüchten?",
+          "o": [
+            "Gurke",
+            "Reis",
+            "Linsen"
+          ],
+          "r": 2,
+          "e": "Linsen gehören wie Bohnen und Erbsen zu den Hülsenfrüchten. Sie liefern Eiweiß und Ballaststoffe."
+        },
+        {
+          "k": "Training",
+          "f": "Welche Übung kräftigt vor allem Beine und Gesäß?",
+          "o": [
+            "Kniebeuge",
+            "Liegestütz",
+            "Klimmzug"
+          ],
+          "r": 0,
+          "e": "Die Kniebeuge beansprucht vor allem Oberschenkel und Gesäß. Liegestütz und Klimmzug fordern dagegen den Oberkörper."
+        },
+        {
+          "k": "Medizin",
+          "f": "Welches ist das größte Organ des Menschen?",
+          "o": [
+            "Leber",
+            "Lunge",
+            "Haut"
+          ],
+          "r": 2,
+          "e": "Die Haut ist das größte Organ. Sie schützt den Körper und hilft, die Temperatur zu regeln."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welcher dieser Nährstoffe ist ein Kohlenhydrat?",
+          "o": [
+            "Kollagen",
+            "Stärke",
+            "Cholesterin"
+          ],
+          "r": 1,
+          "e": "Stärke ist ein Kohlenhydrat. Sie steckt zum Beispiel in Kartoffeln, Getreide und Reis."
+        },
+        {
+          "k": "Training",
+          "f": "Wie nennt man Krafttraining, bei dem man eine Position ohne Bewegung hält?",
+          "o": [
+            "Isometrisches Training",
+            "Sprungkrafttraining",
+            "Intervalltraining"
+          ],
+          "r": 0,
+          "e": "Beim isometrischen Training spannt der Muskel an, ohne dass sich das Gelenk bewegt. Ein Beispiel ist der Unterarmstütz."
+        },
+        {
+          "k": "Medizin",
+          "f": "Welche Sehne verbindet die Wadenmuskeln mit dem Fersenbein?",
+          "o": [
+            "Kniescheibensehne",
+            "Achillessehne",
+            "Bizepssehne"
+          ],
+          "r": 1,
+          "e": "Die Achillessehne überträgt die Kraft der Wade auf die Ferse. Sie arbeitet bei jedem Schritt mit."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Wofür steht die Ernährungsregel „5 am Tag“?",
+          "o": [
+            "Fünf große Mahlzeiten",
+            "Fünf Liter Wasser",
+            "Fünf Portionen Obst und Gemüse"
+          ],
+          "r": 2,
+          "e": "„5 am Tag“ meint fünf Portionen Gemüse und Obst täglich. Als Maß für eine Portion dient eine Handvoll."
+        }
+      ]
     }
   ],
   "themenwoche": null

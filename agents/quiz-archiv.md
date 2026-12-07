@@ -31,3 +31,11 @@
 2026-12-07 Ernährung: Wofür braucht der Körper Eisen?
 2026-12-07 Medizin: Wie sieht die Wirbelsäule von der Seite aus?
 2026-12-07 Medizin: Welcher Muskel streckt das Kniegelenk?
+2026-12-08 Medizin: Wie heißt der längste Knochen des Menschen?
+2026-12-08 Ernährung: Welches Lebensmittel zählt zu den Hülsenfrüchten?
+2026-12-08 Training: Welche Übung kräftigt vor allem Beine und Gesäß?
+2026-12-08 Medizin: Welches ist das größte Organ des Menschen?
+2026-12-08 Ernährung: Welcher dieser Nährstoffe ist ein Kohlenhydrat?
+2026-12-08 Training: Wie nennt man Krafttraining, bei dem man eine Position ohne Bewegung hält?
+2026-12-08 Medizin: Welche Sehne verbindet die Wadenmuskeln mit dem Fersenbein?
+2026-12-08 Ernährung: Wofür steht die Ernährungsregel „5 am Tag“?
