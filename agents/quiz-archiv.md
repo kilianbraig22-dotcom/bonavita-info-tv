@@ -39,3 +39,19 @@
 2026-12-08 Training: Wie nennt man Krafttraining, bei dem man eine Position ohne Bewegung hält?
 2026-12-08 Medizin: Welche Sehne verbindet die Wadenmuskeln mit dem Fersenbein?
 2026-12-08 Ernährung: Wofür steht die Ernährungsregel „5 am Tag“?
+2026-12-09 Medizin: In wie viele Hohlräume ist das Herz unterteilt?
+2026-12-09 Ernährung: Welches dieser Lebensmittel ist ein Vollkornprodukt?
+2026-12-09 Training: Welche Muskeln trainieren Sie beim Liegestütz besonders?
+2026-12-09 Medizin: Wie heißt die Kniescheibe in der Fachsprache?
+2026-12-09 Training: Welche Sportart gilt als besonders gelenkschonend?
+2026-12-09 Ernährung: Woraus besteht der Körper eines Erwachsenen zum größten Teil?
+2026-12-09 Medizin: Wo gelangt der Sauerstoff aus der Atemluft ins Blut?
+2026-12-09 Training: Welche Übung schult vor allem das Gleichgewicht?
+2026-12-10 Medizin: Welche Organe filtern das Blut und bilden den Urin?
+2026-12-10 Ernährung: Welches Fett enthält überwiegend ungesättigte Fettsäuren?
+2026-12-10 Training: Woran erkennen Sie lockeres Ausdauertraining?
+2026-12-10 Medizin: Welches Gewebe überzieht die Gelenkflächen der Knochen?
+2026-12-10 Ernährung: Welchen Stoff in Karotten kann der Körper in Vitamin A umwandeln?
+2026-12-10 Training: Welche Muskeln gehören zur Rumpfmuskulatur?
+2026-12-10 Medizin: Welcher Muskel am Oberarm beugt den Ellenbogen mit?
+2026-12-10 Ernährung: Welches Getränk enthält von Natur aus Koffein?

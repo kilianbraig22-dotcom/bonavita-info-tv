@@ -461,8 +461,8 @@
       "lime": false
     },
     {
-      "von": "2026-12-07",
-      "bis": "2026-12-07",
+      "von": "2026-12-09",
+      "bis": "2026-12-09",
       "kicker": "Quiz des Tages",
       "title": "Quiz des Tages",
       "text": "Acht Fragen, je 10 Sekunden Zeit.",
@@ -470,98 +470,98 @@
       "lime": false,
       "quiz": [
         {
-          "k": "Training",
-          "f": "Was bedeutet Regeneration im Training?",
-          "o": [
-            "Erholung nach der Belastung",
-            "Besonders hartes Training",
-            "Das Dehnen der Muskeln"
-          ],
-          "r": 0,
-          "e": "Regeneration ist die Erholungszeit nach der Belastung. In dieser Zeit passt sich der Körper an und wird leistungsfähiger."
-        },
-        {
           "k": "Medizin",
-          "f": "Wie viele Rippenpaare hat der Mensch normalerweise?",
+          "f": "In wie viele Hohlräume ist das Herz unterteilt?",
           "o": [
-            "10",
-            "12",
-            "14"
+            "Zwei",
+            "Vier",
+            "Sechs"
           ],
           "r": 1,
-          "e": "Normalerweise sind es 12 Rippenpaare, also 24 Rippen. Sie schützen Herz und Lunge."
+          "e": "Das Herz hat zwei Vorhöfe und zwei Herzkammern."
         },
         {
           "k": "Ernährung",
-          "f": "Welches Spurenelement braucht die Schilddrüse?",
+          "f": "Welches dieser Lebensmittel ist ein Vollkornprodukt?",
           "o": [
-            "Eisen",
-            "Zink",
-            "Jod"
+            "Weißmehlbrötchen",
+            "Cornflakes mit Zucker",
+            "Haferflocken"
           ],
           "r": 2,
-          "e": "Die Schilddrüse braucht Jod, um ihre Hormone zu bilden. Es steckt zum Beispiel in Seefisch und in Jodsalz."
+          "e": "Haferflocken enthalten das ganze Korn und liefern Ballaststoffe."
         },
         {
           "k": "Training",
-          "f": "Was versteht man unter Koordination?",
+          "f": "Welche Muskeln trainieren Sie beim Liegestütz besonders?",
           "o": [
-            "Zusammenspiel von Nerven und Muskeln",
-            "Größe der Muskeln",
-            "Dauer einer Belastung"
+            "Brust und Armstrecker",
+            "Waden",
+            "Nur die Finger"
           ],
           "r": 0,
-          "e": "Koordination ist das Zusammenspiel von Sinnen, Nerven und Muskeln. Sie macht Bewegungen sicher und flüssig."
+          "e": "Beim Liegestütz arbeiten vor allem Brust, Armstrecker und Schultern. Der Rumpf hält dabei die Spannung."
         },
         {
           "k": "Medizin",
-          "f": "Welcher Muskel ist der wichtigste Atemmuskel?",
+          "f": "Wie heißt die Kniescheibe in der Fachsprache?",
           "o": [
-            "Zwerchfell",
-            "Trapezmuskel",
-            "Bizeps"
+            "Skapula",
+            "Patella",
+            "Tibia"
+          ],
+          "r": 1,
+          "e": "Die Kniescheibe heißt Patella. Skapula ist das Schulterblatt, Tibia das Schienbein."
+        },
+        {
+          "k": "Training",
+          "f": "Welche Sportart gilt als besonders gelenkschonend?",
+          "o": [
+            "Schwimmen",
+            "Seilspringen",
+            "Squash"
           ],
           "r": 0,
-          "e": "Das Zwerchfell trennt Brust- und Bauchraum. Beim Einatmen senkt es sich und die Lunge füllt sich mit Luft."
+          "e": "Im Wasser trägt der Auftrieb einen großen Teil des Körpergewichts."
         },
         {
           "k": "Ernährung",
-          "f": "Wofür braucht der Körper Eisen?",
+          "f": "Woraus besteht der Körper eines Erwachsenen zum größten Teil?",
           "o": [
-            "Für die Haarfarbe",
-            "Für den Sauerstofftransport im Blut",
-            "Für die Verdauung"
-          ],
-          "r": 1,
-          "e": "Eisen ist ein Baustein des roten Blutfarbstoffs. Dieser transportiert den Sauerstoff im Blut."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie sieht die Wirbelsäule von der Seite aus?",
-          "o": [
-            "Gerade",
-            "Wie ein C",
-            "Doppelt S-förmig"
+            "Eiweiß",
+            "Fett",
+            "Wasser"
           ],
           "r": 2,
-          "e": "Von der Seite ist die gesunde Wirbelsäule doppelt S-förmig geschwungen. Das federt Belastungen gut ab."
+          "e": "Rund die Hälfte oder mehr des Körpergewichts ist Wasser. Der Anteil hängt etwa von Alter und Körperbau ab."
         },
         {
           "k": "Medizin",
-          "f": "Welcher Muskel streckt das Kniegelenk?",
+          "f": "Wo gelangt der Sauerstoff aus der Atemluft ins Blut?",
           "o": [
-            "Oberschenkelstrecker",
-            "Wadenmuskel",
-            "Bizeps"
+            "In der Luftröhre",
+            "In den Lungenbläschen",
+            "Im Kehlkopf"
+          ],
+          "r": 1,
+          "e": "Die Lungenbläschen haben sehr dünne Wände. Dort findet der Gasaustausch statt."
+        },
+        {
+          "k": "Training",
+          "f": "Welche Übung schult vor allem das Gleichgewicht?",
+          "o": [
+            "Einbeinstand",
+            "Bankdrücken",
+            "Radfahren im Sitzen"
           ],
           "r": 0,
-          "e": "Der Oberschenkelstrecker (Quadrizeps) streckt das Knie. Er arbeitet zum Beispiel beim Aufstehen und Treppensteigen."
+          "e": "Auf einem Bein muss der Körper ständig fein nachsteuern."
         }
       ]
     },
     {
-      "von": "2026-12-08",
-      "bis": "2026-12-08",
+      "von": "2026-12-10",
+      "bis": "2026-12-10",
       "kicker": "Quiz des Tages",
       "title": "Quiz des Tages",
       "text": "Acht Fragen, je 10 Sekunden Zeit.",
@@ -570,91 +570,91 @@
       "quiz": [
         {
           "k": "Medizin",
-          "f": "Wie heißt der längste Knochen des Menschen?",
+          "f": "Welche Organe filtern das Blut und bilden den Urin?",
           "o": [
-            "Schienbein",
-            "Oberschenkelknochen",
-            "Oberarmknochen"
+            "Die Lungen",
+            "Die Nieren",
+            "Die Milz"
           ],
           "r": 1,
-          "e": "Der Oberschenkelknochen ist der längste Knochen. Er verbindet das Hüftgelenk mit dem Kniegelenk."
+          "e": "Die Nieren filtern das Blut und scheiden über den Urin unter anderem Abfallstoffe und Wasser aus."
         },
         {
           "k": "Ernährung",
-          "f": "Welches Lebensmittel zählt zu den Hülsenfrüchten?",
+          "f": "Welches Fett enthält überwiegend ungesättigte Fettsäuren?",
           "o": [
-            "Gurke",
-            "Reis",
-            "Linsen"
+            "Rapsöl",
+            "Butter",
+            "Kokosfett"
           ],
-          "r": 2,
-          "e": "Linsen gehören wie Bohnen und Erbsen zu den Hülsenfrüchten. Sie liefern Eiweiß und Ballaststoffe."
+          "r": 0,
+          "e": "Rapsöl enthält vor allem ungesättigte Fettsäuren, Butter und Kokosfett viele gesättigte."
         },
         {
           "k": "Training",
-          "f": "Welche Übung kräftigt vor allem Beine und Gesäß?",
+          "f": "Woran erkennen Sie lockeres Ausdauertraining?",
           "o": [
-            "Kniebeuge",
-            "Liegestütz",
-            "Klimmzug"
+            "Sprechen ist unmöglich",
+            "Die Muskeln brennen stark",
+            "Sie können sich noch unterhalten"
           ],
-          "r": 0,
-          "e": "Die Kniebeuge beansprucht vor allem Oberschenkel und Gesäß. Liegestütz und Klimmzug fordern dagegen den Oberkörper."
+          "r": 2,
+          "e": "Der sogenannte Sprechtest ist eine einfache Orientierung für ein moderates Tempo."
         },
         {
           "k": "Medizin",
-          "f": "Welches ist das größte Organ des Menschen?",
+          "f": "Welches Gewebe überzieht die Gelenkflächen der Knochen?",
           "o": [
-            "Leber",
-            "Lunge",
-            "Haut"
+            "Fettgewebe",
+            "Knorpel",
+            "Nervengewebe"
           ],
-          "r": 2,
-          "e": "Die Haut ist das größte Organ. Sie schützt den Körper und hilft, die Temperatur zu regeln."
+          "r": 1,
+          "e": "Der glatte Gelenkknorpel verringert die Reibung und hilft, Druck zu verteilen."
         },
         {
           "k": "Ernährung",
-          "f": "Welcher dieser Nährstoffe ist ein Kohlenhydrat?",
+          "f": "Welchen Stoff in Karotten kann der Körper in Vitamin A umwandeln?",
           "o": [
-            "Kollagen",
-            "Stärke",
-            "Cholesterin"
+            "Beta-Carotin",
+            "Laktose",
+            "Gluten"
           ],
-          "r": 1,
-          "e": "Stärke ist ein Kohlenhydrat. Sie steckt zum Beispiel in Kartoffeln, Getreide und Reis."
+          "r": 0,
+          "e": "Beta-Carotin ist eine Vorstufe von Vitamin A. Mit etwas Fett wird es besser aufgenommen."
         },
         {
           "k": "Training",
-          "f": "Wie nennt man Krafttraining, bei dem man eine Position ohne Bewegung hält?",
+          "f": "Welche Muskeln gehören zur Rumpfmuskulatur?",
           "o": [
-            "Isometrisches Training",
-            "Sprungkrafttraining",
-            "Intervalltraining"
+            "Waden",
+            "Unterarme",
+            "Bauch- und Rückenmuskeln"
           ],
-          "r": 0,
-          "e": "Beim isometrischen Training spannt der Muskel an, ohne dass sich das Gelenk bewegt. Ein Beispiel ist der Unterarmstütz."
+          "r": 2,
+          "e": "Bauch- und Rückenmuskeln stabilisieren den Oberkörper bei vielen Alltagsbewegungen."
         },
         {
           "k": "Medizin",
-          "f": "Welche Sehne verbindet die Wadenmuskeln mit dem Fersenbein?",
+          "f": "Welcher Muskel am Oberarm beugt den Ellenbogen mit?",
           "o": [
-            "Kniescheibensehne",
-            "Achillessehne",
-            "Bizepssehne"
+            "Trizeps",
+            "Bizeps",
+            "Deltamuskel"
           ],
           "r": 1,
-          "e": "Die Achillessehne überträgt die Kraft der Wade auf die Ferse. Sie arbeitet bei jedem Schritt mit."
+          "e": "Der Bizeps beugt den Ellenbogen, der Trizeps streckt ihn."
         },
         {
           "k": "Ernährung",
-          "f": "Wofür steht die Ernährungsregel „5 am Tag“?",
+          "f": "Welches Getränk enthält von Natur aus Koffein?",
           "o": [
-            "Fünf große Mahlzeiten",
-            "Fünf Liter Wasser",
-            "Fünf Portionen Obst und Gemüse"
+            "Pfefferminztee",
+            "Apfelsaft",
+            "Schwarzer Tee"
           ],
           "r": 2,
-          "e": "„5 am Tag“ meint fünf Portionen Gemüse und Obst täglich. Als Maß für eine Portion dient eine Handvoll."
+          "e": "Schwarzer Tee stammt von der Teepflanze und enthält Koffein, Pfefferminztee nicht."
         }
       ]
     }
