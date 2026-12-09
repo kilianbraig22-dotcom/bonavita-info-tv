@@ -657,6 +657,24 @@
           "e": "Schwarzer Tee stammt von der Teepflanze und enthält Koffein, Pfefferminztee nicht."
         }
       ]
+    },
+    {
+      "von": "2026-12-09",
+      "bis": "2026-12-11",
+      "kicker": "Hinweis",
+      "title": "Freitag, 11.12.: Austausch der Synchros ab ca. 10:00 Uhr",
+      "text": "Bitte um Verständnis für Störungen im gewohnten Ablauf.",
+      "sec": 12,
+      "lime": true
+    },
+    {
+      "von": "2026-12-10",
+      "bis": "2027-01-02",
+      "kicker": "Öffnungszeiten",
+      "title": "Öffnungszeiten an Weihnachten und Neujahr",
+      "text": "Geschlossen: 24., 25. und 26. Dezember sowie 31. Dezember und 1. Januar. Am Samstag, 2. Januar, sind wir von 8:00 bis 12:00 Uhr für Sie da.",
+      "sec": 14,
+      "lime": false
     }
   ],
   "themenwoche": null

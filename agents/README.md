@@ -25,3 +25,6 @@ Gemeinsame Regeln: Du-/Sie-Form: die Gäste werden gesiezt. Deutsch, kurz, freun
 
 ## Themen, die nie vorkommen dürfen
 - Alles rund ums Aufwärmen (Warm-up, „erst aufwärmen“, Aufwärmübungen): auf ausdrücklichen Wunsch von Kilian weglassen, in Fakten, Sprüchen, Aktionen, Quiz, Wetter-Tipps und Kaminmomenten.
+
+## Von Kilian vorgegebene Einträge
+Einträge mit Kicker „Hinweis“ oder „Öffnungszeiten“ stammen direkt von Kilian (Zettel am Empfang). Kein Agent ändert, ersetzt oder dupliziert sie. Der Feiertags-Agent darf die Öffnungszeiten-Folie nicht um eigene Schließzeiten ergänzen.
