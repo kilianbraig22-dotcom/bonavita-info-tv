@@ -70,3 +70,9 @@
 2026-12-11 Medizin: Wo in der Zelle gewinnt der Muskel mithilfe von Sauerstoff Energie?
 2026-12-11 Ernährung: In welcher Form speichern Muskeln und Leber Kohlenhydrate?
 2026-12-11 Medizin: Welcher Teil des Gehirns stimmt vor allem Bewegungen fein ab?
+2026-12-10 Training: Welcher Muskel an der Rückseite des Oberarms streckt den Ellenbogen?
+2026-12-10 Ernährung: Welches dieser Vitamine ist fettlöslich?
+2026-12-10 Medizin: An welcher Stelle des Körpers liegt der Deltamuskel?
+2026-12-11 Medizin: Wie heißt der kräftige Knochen vorn am Unterschenkel?
+2026-12-11 Ernährung: Welcher Nährstoff ist aus Aminosäuren aufgebaut?
+2026-12-11 Training: Welcher Muskel zieht vom Rücken bis an den Oberarm?

@@ -515,14 +515,38 @@
         },
         {
           "k": "Training",
-          "f": "Wie heißt der Gegenspieler eines Muskels in der Fachsprache?",
+          "f": "Welcher Muskel an der Rückseite des Oberarms streckt den Ellenbogen?",
           "o": [
-            "Agonist",
-            "Antagonist",
-            "Synergist"
+            "Bizeps",
+            "Trizeps",
+            "Brustmuskel"
           ],
           "r": 1,
-          "e": "Der Antagonist wirkt in die Gegenrichtung. Beim Beugen des Ellenbogens ist das zum Beispiel der Trizeps.",
+          "e": "Der Trizeps streckt den Ellenbogen. Auf der Vorderseite beugt ihn unter anderem der Bizeps.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches dieser Vitamine ist fettlöslich?",
+          "o": [
+            "Vitamin C",
+            "Vitamin B12",
+            "Vitamin K"
+          ],
+          "r": 2,
+          "e": "Fettlöslich sind die Vitamine A, D, E und K. Vitamin C und die B-Vitamine sind wasserlöslich.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "An welcher Stelle des Körpers liegt der Deltamuskel?",
+          "o": [
+            "An der Schulter",
+            "An der Wade",
+            "Am Bauch"
+          ],
+          "r": 0,
+          "e": "Der Deltamuskel umgibt das Schultergelenk. Er hilft vor allem, den Arm anzuheben.",
           "stufe": 2
         },
         {
@@ -535,31 +559,7 @@
           ],
           "r": 0,
           "e": "Osteoblasten bauen Knochen auf, Osteoklasten bauen ihn ab. So wird der Knochen laufend erneuert.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches dieser Vitamine ist wasserlöslich?",
-          "o": [
-            "Vitamin A",
-            "Vitamin D",
-            "Vitamin B1"
-          ],
-          "r": 2,
-          "e": "Vitamin B1 ist wasserlöslich. Die Vitamine A, D, E und K sind fettlöslich.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Wie nennt man das Dickerwerden von Muskelfasern durch Training?",
-          "o": [
-            "Hypertrophie",
-            "Atrophie",
-            "Hypotonie"
-          ],
-          "r": 0,
-          "e": "Hypertrophie heißt Wachstum durch größere Zellen. Atrophie ist das Gegenteil, also Muskelabbau.",
-          "stufe": 2
+          "stufe": 3
         }
       ]
     },
@@ -618,26 +618,38 @@
         },
         {
           "k": "Medizin",
-          "f": "Wo in der Zelle gewinnt der Muskel mithilfe von Sauerstoff Energie?",
+          "f": "Wie heißt der kräftige Knochen vorn am Unterschenkel?",
           "o": [
-            "Zellkern",
-            "Mitochondrien",
-            "Ribosomen"
+            "Wadenbein",
+            "Schienbein",
+            "Elle"
           ],
           "r": 1,
-          "e": "Die Mitochondrien werden oft die Kraftwerke der Zelle genannt. Ausdauertraining kann ihre Zahl erhöhen.",
+          "e": "Das Schienbein trägt den größten Teil des Gewichts. Daneben liegt das dünnere Wadenbein.",
           "stufe": 2
         },
         {
           "k": "Ernährung",
-          "f": "In welcher Form speichern Muskeln und Leber Kohlenhydrate?",
+          "f": "Welcher Nährstoff ist aus Aminosäuren aufgebaut?",
           "o": [
-            "Glykogen",
-            "Kollagen",
-            "Keratin"
+            "Eiweiß",
+            "Fett",
+            "Stärke"
           ],
           "r": 0,
-          "e": "Glykogen ist die Speicherform des Traubenzuckers. Kollagen und Keratin sind Eiweiße.",
+          "e": "Eiweiße bestehen aus Aminosäuren. Der Körper braucht sie unter anderem für Muskeln und Gewebe.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Welcher Muskel zieht vom Rücken bis an den Oberarm?",
+          "o": [
+            "Gesäßmuskel",
+            "Wadenmuskel",
+            "Breiter Rückenmuskel"
+          ],
+          "r": 2,
+          "e": "Der breite Rückenmuskel hilft, den Arm nach hinten und zum Körper zu ziehen.",
           "stufe": 2
         },
         {
@@ -650,19 +662,7 @@
           ],
           "r": 0,
           "e": "Exzentrisch ist zum Beispiel das langsame Absenken einer Hantel.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welcher Teil des Gehirns stimmt vor allem Bewegungen fein ab?",
-          "o": [
-            "Hirnstamm",
-            "Zwischenhirn",
-            "Kleinhirn"
-          ],
-          "r": 2,
-          "e": "Das Kleinhirn stimmt Bewegungen aufeinander ab und ist wichtig für das Gleichgewicht.",
-          "stufe": 2
+          "stufe": 3
         }
       ]
     },

@@ -1,18 +1,18 @@
 # Quiz-Agent (täglich früh)
 
-Ziel: Jeden Tag ein neues Quiz mit 8 Fragen auf dem Info-TV: zuerst 4 leichtere, dann 4 etwas schwerere (Wunsch von Kilian). Je Frage 10 Sekunden Bedenkzeit (Balken und Countdown), danach leuchtet die richtige Antwort und eine kurze Erklärung erscheint. Das Quiz läuft als eine Folie von rund 2,5 Minuten. Vor den schwereren Fragen zeigt die Folie kurz „Runde 2“ und wechselt den Look (Orange, Stern „Etwas schwerer“).
+Ziel: Jeden Tag ein neues Quiz mit 8 Fragen auf dem Info-TV: zuerst 4 leichte, dann 3 mittlere und zum Schluss 1 Expertenfrage (Wunsch von Kilian). Je Frage 10 Sekunden Bedenkzeit (Balken und Countdown), danach leuchtet die richtige Antwort und eine kurze Erklärung erscheint. Das Quiz läuft als eine Folie von rund 2,5 Minuten. Vor den schwereren Fragen zeigt die Folie kurz „Runde 2“ und wechselt den Look (Orange, Stern „Etwas schwerer“). Die Expertenfrage hat einen eigenen Look (Violett, „Expertenfrage“).
 
 ## Vorgehen
 1. `git pull`. `agents/README.md`, `training/content.json` und `agents/quiz-archiv.md` lesen (Archiv fehlt = anlegen). Heutiges Datum (Europe/Berlin) bestimmen.
 2. Quiz für **heute** und **morgen** schreiben, falls noch kein Eintrag dafür existiert (Vorrat für den Fall, dass ein Lauf ausfällt). Abgelaufene Quiz-Einträge (`bis` vor heute) entfernen.
 3. Eintrag in `aktionen` je Tag, genau dieses Format:
-   `{"von":"JJJJ-MM-TT","bis":"JJJJ-MM-TT","kicker":"Quiz des Tages","title":"Quiz des Tages","text":"Acht Fragen, je 10 Sekunden Zeit.","sec":141,"lime":false,"quiz":[{"k":"Medizin","f":"Frage?","o":["A","B","C"],"r":1,"e":"Erklärung."}, …, {"k":"Training","f":"Schwerere Frage?","o":["A","B","C"],"r":0,"e":"Erklärung.","stufe":2}, …]}`
+   `{"von":"JJJJ-MM-TT","bis":"JJJJ-MM-TT","kicker":"Quiz des Tages","title":"Quiz des Tages","text":"Acht Fragen, je 10 Sekunden Zeit.","sec":141,"lime":false,"quiz":[{"k":"Medizin","f":"Frage?","o":["A","B","C"],"r":1,"e":"Erklärung."}, …, {"k":"Training","f":"Schwerere Frage?","o":["A","B","C"],"r":0,"e":"Erklärung.","stufe":2}, …, {"k":"Medizin","f":"Expertenfrage?","o":["A","B","C"],"r":2,"e":"Erklärung.","stufe":3}]}`
    - Genau 8 Fragen. Kategorien `k`: `Medizin`, `Ernährung` oder `Training` (Trainingslehre). Mindestens je 2 Fragen aus jeder Kategorie, Reihenfolge der Kategorien gemischt.
-   - Frage 1–4 leichter (ohne `stufe`), Frage 5–8 etwas schwerer (mit `"stufe":2`).
+   - Frage 1–4 leicht (ohne `stufe`), Frage 5–7 mittel (mit `"stufe":2`), Frage 8 Expertenfrage (mit `"stufe":3`).
    - `f` höchstens 110 Zeichen, `o` 2 bis 3 Antworten mit höchstens 40 Zeichen, `r` ist der Index der richtigen Antwort (0 beginnt). Richtige Antwort nicht immer an gleicher Stelle.
    - `e` Erklärung höchstens 200 Zeichen, sachlich, ein bis zwei Sätze.
 4. Inhaltliche Regeln:
-   - Frage 1–4 leicht (Alltagswissen), Frage 5–8 etwas schwerer (z. B. Fachbegriffe mit Erklärung). Alles für Gäste einer Physiotherapie- und Trainingspraxis verständlich. Nur allgemein anerkanntes Wissen, Zahlen nur, wenn sie sicher stimmen (im Zweifel Frage umbauen).
+   - Frage 1–4 leicht (Alltagswissen). Frage 5–7 nur etwas schwerer, ohne Fachwörter wie Mitochondrien oder Glykogen (z. B. Trizeps, Schienbein, fettlösliche Vitamine). Frage 8 darf ein Fachbegriff sein (z. B. Osteoblasten, exzentrisch). Alles für Gäste einer Physiotherapie- und Trainingspraxis verständlich. Nur allgemein anerkanntes Wissen, Zahlen nur, wenn sie sicher stimmen (im Zweifel Frage umbauen).
    - Keine Diagnosen, keine Heilversprechen, keine Therapie- oder Dosierungsempfehlungen, keine Produktwerbung.
    - Sie-Form. Deutsch, kurz, freundlich.
    - **Nie** Aufwärmen/Warm-up als Thema (Wunsch von Kilian).
