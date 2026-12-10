@@ -55,3 +55,11 @@
 2026-12-10 Training: Welche Muskeln gehören zur Rumpfmuskulatur?
 2026-12-10 Medizin: Welcher Muskel am Oberarm beugt den Ellenbogen mit?
 2026-12-10 Ernährung: Welches Getränk enthält von Natur aus Koffein?
+2026-12-11 Medizin: Wie heißt der flache Knochen vorn in der Mitte des Brustkorbs?
+2026-12-11 Ernährung: Wie heißt der Zucker, der von Natur aus in Milch steckt?
+2026-12-11 Training: Was ist typisch für ein Intervalltraining?
+2026-12-11 Medizin: Welche Blutbestandteile helfen besonders beim Stillen einer Blutung?
+2026-12-11 Training: Worauf kommt es bei einer Kraftübung zuerst an?
+2026-12-11 Ernährung: Welche Garmethode schont die Vitamine im Gemüse besonders?
+2026-12-11 Medizin: Wie gibt der Körper beim Sport vor allem überschüssige Wärme ab?
+2026-12-11 Training: Der Muskel wird unter Spannung länger. Wie heißt diese Bewegung?

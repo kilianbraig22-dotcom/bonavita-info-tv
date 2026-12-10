@@ -461,105 +461,6 @@
       "lime": false
     },
     {
-      "von": "2026-12-09",
-      "bis": "2026-12-09",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 137,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "In wie viele Hohlräume ist das Herz unterteilt?",
-          "o": [
-            "Zwei",
-            "Vier",
-            "Sechs"
-          ],
-          "r": 1,
-          "e": "Das Herz hat zwei Vorhöfe und zwei Herzkammern."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches dieser Lebensmittel ist ein Vollkornprodukt?",
-          "o": [
-            "Weißmehlbrötchen",
-            "Cornflakes mit Zucker",
-            "Haferflocken"
-          ],
-          "r": 2,
-          "e": "Haferflocken enthalten das ganze Korn und liefern Ballaststoffe."
-        },
-        {
-          "k": "Training",
-          "f": "Welche Muskeln trainieren Sie beim Liegestütz besonders?",
-          "o": [
-            "Brust und Armstrecker",
-            "Waden",
-            "Nur die Finger"
-          ],
-          "r": 0,
-          "e": "Beim Liegestütz arbeiten vor allem Brust, Armstrecker und Schultern. Der Rumpf hält dabei die Spannung."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt die Kniescheibe in der Fachsprache?",
-          "o": [
-            "Skapula",
-            "Patella",
-            "Tibia"
-          ],
-          "r": 1,
-          "e": "Die Kniescheibe heißt Patella. Skapula ist das Schulterblatt, Tibia das Schienbein."
-        },
-        {
-          "k": "Training",
-          "f": "Welche Sportart gilt als besonders gelenkschonend?",
-          "o": [
-            "Schwimmen",
-            "Seilspringen",
-            "Squash"
-          ],
-          "r": 0,
-          "e": "Im Wasser trägt der Auftrieb einen großen Teil des Körpergewichts."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Woraus besteht der Körper eines Erwachsenen zum größten Teil?",
-          "o": [
-            "Eiweiß",
-            "Fett",
-            "Wasser"
-          ],
-          "r": 2,
-          "e": "Rund die Hälfte oder mehr des Körpergewichts ist Wasser. Der Anteil hängt etwa von Alter und Körperbau ab."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wo gelangt der Sauerstoff aus der Atemluft ins Blut?",
-          "o": [
-            "In der Luftröhre",
-            "In den Lungenbläschen",
-            "Im Kehlkopf"
-          ],
-          "r": 1,
-          "e": "Die Lungenbläschen haben sehr dünne Wände. Dort findet der Gasaustausch statt."
-        },
-        {
-          "k": "Training",
-          "f": "Welche Übung schult vor allem das Gleichgewicht?",
-          "o": [
-            "Einbeinstand",
-            "Bankdrücken",
-            "Radfahren im Sitzen"
-          ],
-          "r": 0,
-          "e": "Auf einem Bein muss der Körper ständig fein nachsteuern."
-        }
-      ]
-    },
-    {
       "von": "2026-12-10",
       "bis": "2026-12-10",
       "kicker": "Quiz des Tages",
@@ -655,6 +556,104 @@
           ],
           "r": 2,
           "e": "Schwarzer Tee stammt von der Teepflanze und enthält Koffein, Pfefferminztee nicht."
+        }
+      ]
+    },
+    {
+      "von": "2026-12-11",
+      "bis": "2026-12-11",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 137,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Wie heißt der flache Knochen vorn in der Mitte des Brustkorbs?",
+          "o": [
+            "Schulterblatt",
+            "Brustbein",
+            "Kreuzbein"
+          ],
+          "r": 1,
+          "e": "Das Brustbein ist über Knorpel mit den meisten Rippen verbunden. Es hilft mit, Herz und Lunge zu schützen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Wie heißt der Zucker, der von Natur aus in Milch steckt?",
+          "o": [
+            "Laktose",
+            "Fruktose",
+            "Maltose"
+          ],
+          "r": 0,
+          "e": "Laktose ist der Milchzucker. Fruktose heißt der Fruchtzucker, Maltose der Malzzucker."
+        },
+        {
+          "k": "Training",
+          "f": "Was ist typisch für ein Intervalltraining?",
+          "o": [
+            "Gleichbleibend lockeres Tempo",
+            "Nur Dehnübungen",
+            "Wechsel von Belastung und Erholung"
+          ],
+          "r": 2,
+          "e": "Beim Intervalltraining wechseln sich anstrengende Abschnitte und Erholungsphasen ab."
+        },
+        {
+          "k": "Medizin",
+          "f": "Welche Blutbestandteile helfen besonders beim Stillen einer Blutung?",
+          "o": [
+            "Blutplättchen",
+            "Rote Blutkörperchen"
+          ],
+          "r": 0,
+          "e": "Blutplättchen lagern sich an der verletzten Stelle an. Zusammen mit Gerinnungsstoffen verschließen sie die Wunde."
+        },
+        {
+          "k": "Training",
+          "f": "Worauf kommt es bei einer Kraftübung zuerst an?",
+          "o": [
+            "Möglichst viel Gewicht",
+            "Saubere Ausführung",
+            "Möglichst hohes Tempo"
+          ],
+          "r": 1,
+          "e": "Erst die Technik, dann mehr Gewicht. Unser Team zeigt Ihnen gern, wie die Übung sauber gelingt."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welche Garmethode schont die Vitamine im Gemüse besonders?",
+          "o": [
+            "Lange in viel Wasser kochen",
+            "Lange warm halten",
+            "Kurz dämpfen"
+          ],
+          "r": 2,
+          "e": "Beim kurzen Dämpfen liegt das Gemüse nicht im Wasser. So gehen weniger Vitamine verloren."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie gibt der Körper beim Sport vor allem überschüssige Wärme ab?",
+          "o": [
+            "Durch Gähnen",
+            "Durch Schwitzen",
+            "Durch Blinzeln"
+          ],
+          "r": 1,
+          "e": "Wenn der Schweiß auf der Haut verdunstet, kühlt er den Körper."
+        },
+        {
+          "k": "Training",
+          "f": "Der Muskel wird unter Spannung länger. Wie heißt diese Bewegung?",
+          "o": [
+            "Exzentrisch",
+            "Konzentrisch",
+            "Isometrisch"
+          ],
+          "r": 0,
+          "e": "Exzentrisch ist zum Beispiel das langsame Absenken einer Hantel."
         }
       ]
     },
