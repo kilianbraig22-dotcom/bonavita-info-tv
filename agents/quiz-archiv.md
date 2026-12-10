@@ -63,3 +63,10 @@
 2026-12-11 Ernährung: Welche Garmethode schont die Vitamine im Gemüse besonders?
 2026-12-11 Medizin: Wie gibt der Körper beim Sport vor allem überschüssige Wärme ab?
 2026-12-11 Training: Der Muskel wird unter Spannung länger. Wie heißt diese Bewegung?
+2026-12-10 Training: Wie heißt der Gegenspieler eines Muskels in der Fachsprache?
+2026-12-10 Medizin: Welche Zellen bauen neue Knochensubstanz auf?
+2026-12-10 Ernährung: Welches dieser Vitamine ist wasserlöslich?
+2026-12-10 Training: Wie nennt man das Dickerwerden von Muskelfasern durch Training?
+2026-12-11 Medizin: Wo in der Zelle gewinnt der Muskel mithilfe von Sauerstoff Energie?
+2026-12-11 Ernährung: In welcher Form speichern Muskeln und Leber Kohlenhydrate?
+2026-12-11 Medizin: Welcher Teil des Gehirns stimmt vor allem Bewegungen fein ab?

@@ -466,7 +466,7 @@
       "kicker": "Quiz des Tages",
       "title": "Quiz des Tages",
       "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 137,
+      "sec": 141,
       "lime": false,
       "quiz": [
         {
@@ -503,50 +503,6 @@
           "e": "Der sogenannte Sprechtest ist eine einfache Orientierung für ein moderates Tempo."
         },
         {
-          "k": "Medizin",
-          "f": "Welches Gewebe überzieht die Gelenkflächen der Knochen?",
-          "o": [
-            "Fettgewebe",
-            "Knorpel",
-            "Nervengewebe"
-          ],
-          "r": 1,
-          "e": "Der glatte Gelenkknorpel verringert die Reibung und hilft, Druck zu verteilen."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welchen Stoff in Karotten kann der Körper in Vitamin A umwandeln?",
-          "o": [
-            "Beta-Carotin",
-            "Laktose",
-            "Gluten"
-          ],
-          "r": 0,
-          "e": "Beta-Carotin ist eine Vorstufe von Vitamin A. Mit etwas Fett wird es besser aufgenommen."
-        },
-        {
-          "k": "Training",
-          "f": "Welche Muskeln gehören zur Rumpfmuskulatur?",
-          "o": [
-            "Waden",
-            "Unterarme",
-            "Bauch- und Rückenmuskeln"
-          ],
-          "r": 2,
-          "e": "Bauch- und Rückenmuskeln stabilisieren den Oberkörper bei vielen Alltagsbewegungen."
-        },
-        {
-          "k": "Medizin",
-          "f": "Welcher Muskel am Oberarm beugt den Ellenbogen mit?",
-          "o": [
-            "Trizeps",
-            "Bizeps",
-            "Deltamuskel"
-          ],
-          "r": 1,
-          "e": "Der Bizeps beugt den Ellenbogen, der Trizeps streckt ihn."
-        },
-        {
           "k": "Ernährung",
           "f": "Welches Getränk enthält von Natur aus Koffein?",
           "o": [
@@ -556,6 +512,54 @@
           ],
           "r": 2,
           "e": "Schwarzer Tee stammt von der Teepflanze und enthält Koffein, Pfefferminztee nicht."
+        },
+        {
+          "k": "Training",
+          "f": "Wie heißt der Gegenspieler eines Muskels in der Fachsprache?",
+          "o": [
+            "Agonist",
+            "Antagonist",
+            "Synergist"
+          ],
+          "r": 1,
+          "e": "Der Antagonist wirkt in die Gegenrichtung. Beim Beugen des Ellenbogens ist das zum Beispiel der Trizeps.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welche Zellen bauen neue Knochensubstanz auf?",
+          "o": [
+            "Osteoblasten",
+            "Osteoklasten",
+            "Erythrozyten"
+          ],
+          "r": 0,
+          "e": "Osteoblasten bauen Knochen auf, Osteoklasten bauen ihn ab. So wird der Knochen laufend erneuert.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches dieser Vitamine ist wasserlöslich?",
+          "o": [
+            "Vitamin A",
+            "Vitamin D",
+            "Vitamin B1"
+          ],
+          "r": 2,
+          "e": "Vitamin B1 ist wasserlöslich. Die Vitamine A, D, E und K sind fettlöslich.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Wie nennt man das Dickerwerden von Muskelfasern durch Training?",
+          "o": [
+            "Hypertrophie",
+            "Atrophie",
+            "Hypotonie"
+          ],
+          "r": 0,
+          "e": "Hypertrophie heißt Wachstum durch größere Zellen. Atrophie ist das Gegenteil, also Muskelabbau.",
+          "stufe": 2
         }
       ]
     },
@@ -565,7 +569,7 @@
       "kicker": "Quiz des Tages",
       "title": "Quiz des Tages",
       "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 137,
+      "sec": 141,
       "lime": false,
       "quiz": [
         {
@@ -581,35 +585,14 @@
         },
         {
           "k": "Ernährung",
-          "f": "Wie heißt der Zucker, der von Natur aus in Milch steckt?",
+          "f": "Welche Garmethode schont die Vitamine im Gemüse besonders?",
           "o": [
-            "Laktose",
-            "Fruktose",
-            "Maltose"
-          ],
-          "r": 0,
-          "e": "Laktose ist der Milchzucker. Fruktose heißt der Fruchtzucker, Maltose der Malzzucker."
-        },
-        {
-          "k": "Training",
-          "f": "Was ist typisch für ein Intervalltraining?",
-          "o": [
-            "Gleichbleibend lockeres Tempo",
-            "Nur Dehnübungen",
-            "Wechsel von Belastung und Erholung"
+            "Lange in viel Wasser kochen",
+            "Lange warm halten",
+            "Kurz dämpfen"
           ],
           "r": 2,
-          "e": "Beim Intervalltraining wechseln sich anstrengende Abschnitte und Erholungsphasen ab."
-        },
-        {
-          "k": "Medizin",
-          "f": "Welche Blutbestandteile helfen besonders beim Stillen einer Blutung?",
-          "o": [
-            "Blutplättchen",
-            "Rote Blutkörperchen"
-          ],
-          "r": 0,
-          "e": "Blutplättchen lagern sich an der verletzten Stelle an. Zusammen mit Gerinnungsstoffen verschließen sie die Wunde."
+          "e": "Beim kurzen Dämpfen liegt das Gemüse nicht im Wasser. So gehen weniger Vitamine verloren."
         },
         {
           "k": "Training",
@@ -623,17 +606,6 @@
           "e": "Erst die Technik, dann mehr Gewicht. Unser Team zeigt Ihnen gern, wie die Übung sauber gelingt."
         },
         {
-          "k": "Ernährung",
-          "f": "Welche Garmethode schont die Vitamine im Gemüse besonders?",
-          "o": [
-            "Lange in viel Wasser kochen",
-            "Lange warm halten",
-            "Kurz dämpfen"
-          ],
-          "r": 2,
-          "e": "Beim kurzen Dämpfen liegt das Gemüse nicht im Wasser. So gehen weniger Vitamine verloren."
-        },
-        {
           "k": "Medizin",
           "f": "Wie gibt der Körper beim Sport vor allem überschüssige Wärme ab?",
           "o": [
@@ -645,6 +617,30 @@
           "e": "Wenn der Schweiß auf der Haut verdunstet, kühlt er den Körper."
         },
         {
+          "k": "Medizin",
+          "f": "Wo in der Zelle gewinnt der Muskel mithilfe von Sauerstoff Energie?",
+          "o": [
+            "Zellkern",
+            "Mitochondrien",
+            "Ribosomen"
+          ],
+          "r": 1,
+          "e": "Die Mitochondrien werden oft die Kraftwerke der Zelle genannt. Ausdauertraining kann ihre Zahl erhöhen.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "In welcher Form speichern Muskeln und Leber Kohlenhydrate?",
+          "o": [
+            "Glykogen",
+            "Kollagen",
+            "Keratin"
+          ],
+          "r": 0,
+          "e": "Glykogen ist die Speicherform des Traubenzuckers. Kollagen und Keratin sind Eiweiße.",
+          "stufe": 2
+        },
+        {
           "k": "Training",
           "f": "Der Muskel wird unter Spannung länger. Wie heißt diese Bewegung?",
           "o": [
@@ -653,7 +649,20 @@
             "Isometrisch"
           ],
           "r": 0,
-          "e": "Exzentrisch ist zum Beispiel das langsame Absenken einer Hantel."
+          "e": "Exzentrisch ist zum Beispiel das langsame Absenken einer Hantel.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Teil des Gehirns stimmt vor allem Bewegungen fein ab?",
+          "o": [
+            "Hirnstamm",
+            "Zwischenhirn",
+            "Kleinhirn"
+          ],
+          "r": 2,
+          "e": "Das Kleinhirn stimmt Bewegungen aufeinander ab und ist wichtig für das Gleichgewicht.",
+          "stufe": 2
         }
       ]
     },
