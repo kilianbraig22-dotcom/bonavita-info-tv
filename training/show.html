@@ -1368,8 +1368,10 @@ var CONFIG = {
     training:  {1:[["07:00","19:30"]],2:[["07:00","19:30"]],3:[["07:00","19:30"]],4:[["07:00","19:30"]],5:[["07:00","17:30"]],6:[["08:00","11:00"]],0:[]},
     reception: {1:[["08:00","12:30"],["13:00","17:30"]],2:[["08:00","12:30"],["13:00","17:30"]],3:[["08:00","12:30"],["13:00","17:30"]],4:[["08:00","12:30"],["13:00","17:30"]],5:[["08:00","13:30"]],6:[],0:[]}
   },
-  // Ganztags geschlossen (alle Bereiche), Format "JJJJ-MM-TT". Quelle: Folie «Öffnungszeiten an Weihnachten und Neujahr» in content.json
-  closed: ["2026-12-24","2026-12-25","2026-12-26","2026-12-31","2027-01-01"],
+  // Ganztags geschlossen (alle Bereiche), Format "JJJJ-MM-TT". Quelle: Folie «Öffnungszeiten an Weihnachten und Neujahr» in content.json, 6.1. laut Kilian
+  closed: ["2026-12-24","2026-12-25","2026-12-26","2026-12-31","2027-01-01","2027-01-06"],
+  // Abweichende Zeiten an einzelnen Tagen (nicht genannte Bereiche gelten als geschlossen)
+  special: {"2027-01-02":{training:[["08:00","12:00"]]}},
   // Massage-Angebot: enabled:false blendet die Folie aus
   massage: { enabled:true, tage:[["Dienstag","16:30 – 19:30 Uhr"],["Donnerstag","16:30 – 19:30 Uhr"]], art:"Sportmassage & Wellnessmassage", dauer:"Nach Wunsch 25 oder 50 Minuten", name:"Illia Didovych" },
   // Spruch je Wochentag auf der Titelfolie (0 = Sonntag)
@@ -1393,8 +1395,10 @@ addEventListener('resize',fit);fit();
 function mins(t){var p=t.split(':');return +p[0]*60+ +p[1]}
 function fmt(r){return r[0]+" – "+r[1]}
 function p2(x){return(x<10?'0':'')+x}
-function isClosedDay(now){return CONFIG.closed.indexOf(now.getFullYear()+'-'+p2(now.getMonth()+1)+'-'+p2(now.getDate()))>=0}
-function hoursFor(area,now){return isClosedDay(now)?[]:CONFIG.hours[area][now.getDay()]||[]}
+function dayKey(now){return now.getFullYear()+'-'+p2(now.getMonth()+1)+'-'+p2(now.getDate())}
+function isClosedDay(now){return CONFIG.closed.indexOf(dayKey(now))>=0}
+function isSpecialDay(now){return isClosedDay(now)||!!CONFIG.special[dayKey(now)]}
+function hoursFor(area,now){if(isClosedDay(now))return[];var s=CONFIG.special[dayKey(now)];return(s?s[area]:CONFIG.hours[area][now.getDay()])||[]}
 function areaStatus(area,now){
   var m=now.getHours()*60+now.getMinutes(),rs=hoursFor(area,now);
   if(!rs.length)return{on:false,txt:"Heute geschlossen"};
@@ -1459,7 +1463,7 @@ function tick(){
   if(m>=T0&&m<=T1){now.style.display='';now.style.left=((m-T0)/(T1-T0)*100)+'%';now.dataset.t=p2(hr)+':'+p2(n.getMinutes())}else now.style.display='none';
   var st=areaStatus('training',n),cd=document.getElementById('countdown');
   cd.innerHTML=st.on?'Trainingsbereich: noch <b>'+durTxt(st.left)+'</b> geöffnet':(st.opens?'Trainingsbereich: öffnet in <b>'+durTxt(st.opens)+'</b>':'Trainingsbereich: '+st.txt.toLowerCase());
-  document.querySelectorAll('#week tbody tr').forEach(function(tr){tr.classList.toggle('today',+tr.dataset.d===d&&!isClosedDay(n))});
+  document.querySelectorAll('#week tbody tr').forEach(function(tr){tr.classList.toggle('today',+tr.dataset.d===d&&!isSpecialDay(n))});
 }
 
 /* Massage, Zahlen, Haltung, Aktionsfolien */
