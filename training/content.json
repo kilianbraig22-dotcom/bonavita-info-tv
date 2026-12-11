@@ -681,8 +681,56 @@
       "kicker": "Öffnungszeiten",
       "title": "Öffnungszeiten an Weihnachten und Neujahr",
       "text": "Geschlossen: 24., 25. und 26. Dezember sowie 31. Dezember und 1. Januar. Am Samstag, 2. Januar, sind wir von 8:00 bis 12:00 Uhr für Sie da.",
-      "sec": 14,
-      "lime": false
+      "sec": 18,
+      "lime": false,
+      "oez": [
+        {
+          "g": "Weihnachten",
+          "k": [
+            {
+              "w": "Do",
+              "d": "24.12.",
+              "s": "Geschlossen",
+              "x": 1
+            },
+            {
+              "w": "Fr",
+              "d": "25.12.",
+              "s": "Geschlossen",
+              "x": 1
+            },
+            {
+              "w": "Sa",
+              "d": "26.12.",
+              "s": "Geschlossen",
+              "x": 1
+            }
+          ]
+        },
+        {
+          "g": "Jahreswechsel",
+          "k": [
+            {
+              "w": "Do",
+              "d": "31.12.",
+              "s": "Geschlossen",
+              "x": 1
+            },
+            {
+              "w": "Fr",
+              "d": "01.01.",
+              "s": "Geschlossen",
+              "x": 1
+            },
+            {
+              "w": "Sa",
+              "d": "02.01.",
+              "s": "8:00–12:00 Uhr",
+              "x": 0
+            }
+          ]
+        }
+      ]
     }
   ],
   "themenwoche": null
