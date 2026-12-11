@@ -34,3 +34,4 @@
 - 2026-12-10 Wunsch Kilian: Quiz ab jetzt 4 leichtere + 4 etwas schwerere Fragen, Runde 2 mit eigenem Look (Orange, Stern). 10.12. und 11.12. umgestellt, quiz.md angepasst. Check grün.
 - 2026-12-10 Wunsch Kilian: Quiz jetzt 4 leichte, 3 mittlere (einfacher als zuvor) und 1 Expertenfrage (Violett). 10.12. und 11.12. umgestellt. Check grün.
 - 2026-12-11 Quiz: 11.12. war vorhanden, 12.12. neu (Schädel/Gehirn, Gemüse, Wadenheben, Zähne, Kochsalz, Rudern, Speiche, Abduktion). Abgelaufenes Quiz 10.12. entfernt. Check grün.
+- 2026-12-11 Wetter-Tipp ersetzt: "Leichter Frost: Achtung, es kann glatt sein" (11.–13.12.). Quelle: wetter.com (12.12. -1 bis 4 °C, trocken) und wetterdienst.de (Samstagfrüh -1 °C), Open-Meteo nicht abrufbar. Check grün.
