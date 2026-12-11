@@ -461,109 +461,6 @@
       "lime": false
     },
     {
-      "von": "2026-12-10",
-      "bis": "2026-12-10",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Welche Organe filtern das Blut und bilden den Urin?",
-          "o": [
-            "Die Lungen",
-            "Die Nieren",
-            "Die Milz"
-          ],
-          "r": 1,
-          "e": "Die Nieren filtern das Blut und scheiden über den Urin unter anderem Abfallstoffe und Wasser aus."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Fett enthält überwiegend ungesättigte Fettsäuren?",
-          "o": [
-            "Rapsöl",
-            "Butter",
-            "Kokosfett"
-          ],
-          "r": 0,
-          "e": "Rapsöl enthält vor allem ungesättigte Fettsäuren, Butter und Kokosfett viele gesättigte."
-        },
-        {
-          "k": "Training",
-          "f": "Woran erkennen Sie lockeres Ausdauertraining?",
-          "o": [
-            "Sprechen ist unmöglich",
-            "Die Muskeln brennen stark",
-            "Sie können sich noch unterhalten"
-          ],
-          "r": 2,
-          "e": "Der sogenannte Sprechtest ist eine einfache Orientierung für ein moderates Tempo."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Getränk enthält von Natur aus Koffein?",
-          "o": [
-            "Pfefferminztee",
-            "Apfelsaft",
-            "Schwarzer Tee"
-          ],
-          "r": 2,
-          "e": "Schwarzer Tee stammt von der Teepflanze und enthält Koffein, Pfefferminztee nicht."
-        },
-        {
-          "k": "Training",
-          "f": "Welcher Muskel an der Rückseite des Oberarms streckt den Ellenbogen?",
-          "o": [
-            "Bizeps",
-            "Trizeps",
-            "Brustmuskel"
-          ],
-          "r": 1,
-          "e": "Der Trizeps streckt den Ellenbogen. Auf der Vorderseite beugt ihn unter anderem der Bizeps.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches dieser Vitamine ist fettlöslich?",
-          "o": [
-            "Vitamin C",
-            "Vitamin B12",
-            "Vitamin K"
-          ],
-          "r": 2,
-          "e": "Fettlöslich sind die Vitamine A, D, E und K. Vitamin C und die B-Vitamine sind wasserlöslich.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "An welcher Stelle des Körpers liegt der Deltamuskel?",
-          "o": [
-            "An der Schulter",
-            "An der Wade",
-            "Am Bauch"
-          ],
-          "r": 0,
-          "e": "Der Deltamuskel umgibt das Schultergelenk. Er hilft vor allem, den Arm anzuheben.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welche Zellen bauen neue Knochensubstanz auf?",
-          "o": [
-            "Osteoblasten",
-            "Osteoklasten",
-            "Erythrozyten"
-          ],
-          "r": 0,
-          "e": "Osteoblasten bauen Knochen auf, Osteoklasten bauen ihn ab. So wird der Knochen laufend erneuert.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
       "von": "2026-12-11",
       "bis": "2026-12-11",
       "kicker": "Quiz des Tages",
@@ -662,6 +559,109 @@
           ],
           "r": 0,
           "e": "Exzentrisch ist zum Beispiel das langsame Absenken einer Hantel.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2026-12-12",
+      "bis": "2026-12-12",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Welches Organ wird vor allem durch den Schädel geschützt?",
+          "o": [
+            "Die Leber",
+            "Die Nieren",
+            "Das Gehirn"
+          ],
+          "r": 2,
+          "e": "Die Schädelknochen umgeben das Gehirn und schützen es vor Stößen von außen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches dieser Lebensmittel zählt zum Gemüse?",
+          "o": [
+            "Brokkoli",
+            "Joghurt",
+            "Reis"
+          ],
+          "r": 0,
+          "e": "Brokkoli gehört zu den Kohlgemüsen und liefert unter anderem Vitamin C und Ballaststoffe."
+        },
+        {
+          "k": "Training",
+          "f": "Welche Übung kräftigt vor allem die Waden?",
+          "o": [
+            "Armbeugen",
+            "Auf die Zehenspitzen heben",
+            "Schulterheben"
+          ],
+          "r": 1,
+          "e": "Beim Heben auf die Zehenspitzen arbeiten vor allem die Wadenmuskeln."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie viele Zähne hat ein vollständiges Erwachsenengebiss mit Weisheitszähnen?",
+          "o": [
+            "24",
+            "32",
+            "40"
+          ],
+          "r": 1,
+          "e": "Mit allen vier Weisheitszähnen sind es 32. Das Milchgebiss hat 20 Zähne."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welcher Mineralstoff steckt zusammen mit Chlorid im Kochsalz?",
+          "o": [
+            "Natrium",
+            "Magnesium",
+            "Eisen"
+          ],
+          "r": 0,
+          "e": "Kochsalz besteht aus Natrium und Chlorid.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Welche Muskeln kräftigen Sie vor allem beim Rudern am Gerät?",
+          "o": [
+            "Wadenmuskeln",
+            "Schienbeinmuskeln",
+            "Rückenmuskeln"
+          ],
+          "r": 2,
+          "e": "Beim Rudern ziehen Sie die Arme zum Körper. Dabei arbeiten vor allem die Rückenmuskeln, auch die Arme helfen mit.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt der Unterarmknochen auf der Daumenseite?",
+          "o": [
+            "Elle",
+            "Speiche",
+            "Wadenbein"
+          ],
+          "r": 1,
+          "e": "Die Speiche liegt auf der Daumenseite, die Elle auf der Seite des kleinen Fingers.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Wie heißt in der Fachsprache das seitliche Wegführen eines Arms oder Beins vom Körper?",
+          "o": [
+            "Adduktion",
+            "Rotation",
+            "Abduktion"
+          ],
+          "r": 2,
+          "e": "Abduktion bedeutet Wegführen vom Körper, Adduktion das Heranführen.",
           "stufe": 3
         }
       ]

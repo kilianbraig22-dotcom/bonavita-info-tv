@@ -33,3 +33,4 @@
 - 2026-12-10 Auf Kilians Wunsch: 2.1. nur Trainingsbereich 08–12 Uhr, 6.1. geschlossen; Wartebereich-TV (physio/show.html) zeigt dieselben Schließtage und Zeiten. Dort außerdem Bereichsnamen im Zeitstrahl auf 42px verkleinert («Trainingsbereich» lief in den Balken).
 - 2026-12-10 Wunsch Kilian: Quiz ab jetzt 4 leichtere + 4 etwas schwerere Fragen, Runde 2 mit eigenem Look (Orange, Stern). 10.12. und 11.12. umgestellt, quiz.md angepasst. Check grün.
 - 2026-12-10 Wunsch Kilian: Quiz jetzt 4 leichte, 3 mittlere (einfacher als zuvor) und 1 Expertenfrage (Violett). 10.12. und 11.12. umgestellt. Check grün.
+- 2026-12-11 Quiz: 11.12. war vorhanden, 12.12. neu (Schädel/Gehirn, Gemüse, Wadenheben, Zähne, Kochsalz, Rudern, Speiche, Abduktion). Abgelaufenes Quiz 10.12. entfernt. Check grün.

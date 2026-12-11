@@ -76,3 +76,11 @@
 2026-12-11 Medizin: Wie heißt der kräftige Knochen vorn am Unterschenkel?
 2026-12-11 Ernährung: Welcher Nährstoff ist aus Aminosäuren aufgebaut?
 2026-12-11 Training: Welcher Muskel zieht vom Rücken bis an den Oberarm?
+2026-12-12 Medizin: Welches Organ wird vor allem durch den Schädel geschützt?
+2026-12-12 Ernährung: Welches dieser Lebensmittel zählt zum Gemüse?
+2026-12-12 Training: Welche Übung kräftigt vor allem die Waden?
+2026-12-12 Medizin: Wie viele Zähne hat ein vollständiges Erwachsenengebiss mit Weisheitszähnen?
+2026-12-12 Ernährung: Welcher Mineralstoff steckt zusammen mit Chlorid im Kochsalz?
+2026-12-12 Training: Welche Muskeln kräftigen Sie vor allem beim Rudern am Gerät?
+2026-12-12 Medizin: Wie heißt der Unterarmknochen auf der Daumenseite?
+2026-12-12 Training: Wie heißt in der Fachsprache das seitliche Wegführen eines Arms oder Beins vom Körper?
