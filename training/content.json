@@ -461,109 +461,6 @@
       "lime": false
     },
     {
-      "von": "2026-12-11",
-      "bis": "2026-12-11",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Wie heißt der flache Knochen vorn in der Mitte des Brustkorbs?",
-          "o": [
-            "Schulterblatt",
-            "Brustbein",
-            "Kreuzbein"
-          ],
-          "r": 1,
-          "e": "Das Brustbein ist über Knorpel mit den meisten Rippen verbunden. Es hilft mit, Herz und Lunge zu schützen."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welche Garmethode schont die Vitamine im Gemüse besonders?",
-          "o": [
-            "Lange in viel Wasser kochen",
-            "Lange warm halten",
-            "Kurz dämpfen"
-          ],
-          "r": 2,
-          "e": "Beim kurzen Dämpfen liegt das Gemüse nicht im Wasser. So gehen weniger Vitamine verloren."
-        },
-        {
-          "k": "Training",
-          "f": "Worauf kommt es bei einer Kraftübung zuerst an?",
-          "o": [
-            "Möglichst viel Gewicht",
-            "Saubere Ausführung",
-            "Möglichst hohes Tempo"
-          ],
-          "r": 1,
-          "e": "Erst die Technik, dann mehr Gewicht. Unser Team zeigt Ihnen gern, wie die Übung sauber gelingt."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie gibt der Körper beim Sport vor allem überschüssige Wärme ab?",
-          "o": [
-            "Durch Gähnen",
-            "Durch Schwitzen",
-            "Durch Blinzeln"
-          ],
-          "r": 1,
-          "e": "Wenn der Schweiß auf der Haut verdunstet, kühlt er den Körper."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt der kräftige Knochen vorn am Unterschenkel?",
-          "o": [
-            "Wadenbein",
-            "Schienbein",
-            "Elle"
-          ],
-          "r": 1,
-          "e": "Das Schienbein trägt den größten Teil des Gewichts. Daneben liegt das dünnere Wadenbein.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welcher Nährstoff ist aus Aminosäuren aufgebaut?",
-          "o": [
-            "Eiweiß",
-            "Fett",
-            "Stärke"
-          ],
-          "r": 0,
-          "e": "Eiweiße bestehen aus Aminosäuren. Der Körper braucht sie unter anderem für Muskeln und Gewebe.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Welcher Muskel zieht vom Rücken bis an den Oberarm?",
-          "o": [
-            "Gesäßmuskel",
-            "Wadenmuskel",
-            "Breiter Rückenmuskel"
-          ],
-          "r": 2,
-          "e": "Der breite Rückenmuskel hilft, den Arm nach hinten und zum Körper zu ziehen.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Der Muskel wird unter Spannung länger. Wie heißt diese Bewegung?",
-          "o": [
-            "Exzentrisch",
-            "Konzentrisch",
-            "Isometrisch"
-          ],
-          "r": 0,
-          "e": "Exzentrisch ist zum Beispiel das langsame Absenken einer Hantel.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
       "von": "2026-12-12",
       "bis": "2026-12-12",
       "kicker": "Quiz des Tages",
@@ -662,6 +559,109 @@
           ],
           "r": 2,
           "e": "Abduktion bedeutet Wegführen vom Körper, Adduktion das Heranführen.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2026-12-13",
+      "bis": "2026-12-13",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Welches Gelenk verbindet Oberarm und Unterarm?",
+          "o": [
+            "Ellenbogen",
+            "Sprunggelenk",
+            "Hüftgelenk"
+          ],
+          "r": 0,
+          "e": "Am Ellenbogen treffen Oberarmknochen, Elle und Speiche zusammen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches dieser Getränke enthält meist viel Zucker?",
+          "o": [
+            "Mineralwasser",
+            "Limonade",
+            "Ungesüßter Kräutertee"
+          ],
+          "r": 1,
+          "e": "Viele Limonaden enthalten rund 10 Gramm Zucker je 100 Milliliter."
+        },
+        {
+          "k": "Training",
+          "f": "Welches dieser Geräte zählt zu den freien Gewichten?",
+          "o": [
+            "Beinpresse",
+            "Laufband",
+            "Kurzhantel"
+          ],
+          "r": 2,
+          "e": "Eine Kurzhantel ist nicht geführt: Sie bestimmen den Weg der Bewegung selbst."
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Knochen verbindet das Brustbein mit dem Schulterblatt?",
+          "o": [
+            "Wadenbein",
+            "Schlüsselbein",
+            "Elle"
+          ],
+          "r": 1,
+          "e": "Das Schlüsselbein liegt vorn oben am Brustkorb und lässt sich gut ertasten."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Was enthält je 100 Gramm mehr Zucker?",
+          "o": [
+            "Getrocknete Aprikosen",
+            "Frische Aprikosen",
+            "Beide gleich viel"
+          ],
+          "r": 0,
+          "e": "Beim Trocknen entweicht Wasser. Dadurch steckt der Zucker viel konzentrierter in der Frucht.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Wie heißt die Übung, bei der Sie in Rückenlage das Becken anheben?",
+          "o": [
+            "Ausfallschritt",
+            "Unterarmstütz",
+            "Brücke"
+          ],
+          "r": 2,
+          "e": "Die Brücke beansprucht vor allem das Gesäß und die Rückseite der Oberschenkel.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt der schmale Knochen außen am Unterschenkel?",
+          "o": [
+            "Schienbein",
+            "Wadenbein",
+            "Elle"
+          ],
+          "r": 1,
+          "e": "Das Wadenbein verläuft außen neben dem kräftigeren Schienbein.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt die Wahrnehmung, mit der Sie die Stellung Ihrer Gelenke spüren?",
+          "o": [
+            "Propriozeption",
+            "Peristaltik",
+            "Akkommodation"
+          ],
+          "r": 0,
+          "e": "Fühler in Muskeln, Sehnen und Gelenken melden dem Gehirn, wie der Körper gerade steht und sich bewegt.",
           "stufe": 3
         }
       ]

@@ -84,3 +84,11 @@
 2026-12-12 Training: Welche Muskeln kräftigen Sie vor allem beim Rudern am Gerät?
 2026-12-12 Medizin: Wie heißt der Unterarmknochen auf der Daumenseite?
 2026-12-12 Training: Wie heißt in der Fachsprache das seitliche Wegführen eines Arms oder Beins vom Körper?
+2026-12-13 Medizin: Welches Gelenk verbindet Oberarm und Unterarm?
+2026-12-13 Ernährung: Welches dieser Getränke enthält meist viel Zucker?
+2026-12-13 Training: Welches dieser Geräte zählt zu den freien Gewichten?
+2026-12-13 Medizin: Welcher Knochen verbindet das Brustbein mit dem Schulterblatt?
+2026-12-13 Ernährung: Was enthält je 100 Gramm mehr Zucker?
+2026-12-13 Training: Wie heißt die Übung, bei der Sie in Rückenlage das Becken anheben?
+2026-12-13 Medizin: Wie heißt der schmale Knochen außen am Unterschenkel?
+2026-12-13 Medizin: Wie heißt die Wahrnehmung, mit der Sie die Stellung Ihrer Gelenke spüren?
