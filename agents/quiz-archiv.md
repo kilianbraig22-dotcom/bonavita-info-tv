@@ -84,11 +84,18 @@
 2026-12-12 Training: Welche Muskeln kräftigen Sie vor allem beim Rudern am Gerät?
 2026-12-12 Medizin: Wie heißt der Unterarmknochen auf der Daumenseite?
 2026-12-12 Training: Wie heißt in der Fachsprache das seitliche Wegführen eines Arms oder Beins vom Körper?
-2026-12-13 Medizin: Welches Gelenk verbindet Oberarm und Unterarm?
-2026-12-13 Ernährung: Welches dieser Getränke enthält meist viel Zucker?
-2026-12-13 Training: Welches dieser Geräte zählt zu den freien Gewichten?
-2026-12-13 Medizin: Welcher Knochen verbindet das Brustbein mit dem Schulterblatt?
-2026-12-13 Ernährung: Was enthält je 100 Gramm mehr Zucker?
-2026-12-13 Training: Wie heißt die Übung, bei der Sie in Rückenlage das Becken anheben?
-2026-12-13 Medizin: Wie heißt der schmale Knochen außen am Unterschenkel?
 2026-12-13 Medizin: Wie heißt die Wahrnehmung, mit der Sie die Stellung Ihrer Gelenke spüren?
+2026-12-12 Medizin: Welches Organ bildet das Hormon Insulin?
+2026-12-12 Ernährung: Welches Vitamin ist für die Blutgerinnung besonders wichtig?
+2026-12-12 Training: Welcher Muskel bildet mit dem Zwillingswadenmuskel die Wade?
+2026-12-12 Medizin: Welcher Knochen ist mit keinem anderen Knochen gelenkig verbunden?
+2026-12-12 Ernährung: Welches dieser Lebensmittel liefert von Natur aus Vitamin B12?
+2026-12-12 Training: Welcher Muskel ist der wichtigste Beuger im Hüftgelenk?
+2026-12-12 Training: Wie nennt man den Leistungsanstieg über das Ausgangsniveau nach der Erholung?
+2026-12-13 Medizin: Welches Organ bildet die Gallenflüssigkeit?
+2026-12-13 Ernährung: Was liefert pro Gramm rund 7 Kilokalorien?
+2026-12-13 Training: Welche Muskelgruppe hält den Oberarmkopf in der Schulterpfanne?
+2026-12-13 Medizin: Wie viele Wirbel hat die Brustwirbelsäule normalerweise?
+2026-12-13 Ernährung: Welches Vitamin verbessert die Aufnahme von Eisen aus Pflanzenkost?
+2026-12-13 Training: Wie heißen die Muskeln an der Innenseite des Oberschenkels?
+2026-12-13 Medizin: Zu welchem Knochen gehört der Außenknöchel?

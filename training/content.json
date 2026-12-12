@@ -471,70 +471,70 @@
       "quiz": [
         {
           "k": "Medizin",
-          "f": "Welches Organ wird vor allem durch den Schädel geschützt?",
+          "f": "Welches Organ bildet das Hormon Insulin?",
           "o": [
-            "Die Leber",
-            "Die Nieren",
-            "Das Gehirn"
+            "Leber",
+            "Bauchspeicheldrüse",
+            "Milz"
           ],
-          "r": 2,
-          "e": "Die Schädelknochen umgeben das Gehirn und schützen es vor Stößen von außen."
+          "r": 1,
+          "e": "Die Bauchspeicheldrüse bildet Insulin. Es hilft, Zucker aus dem Blut in die Zellen zu bringen."
         },
         {
           "k": "Ernährung",
-          "f": "Welches dieser Lebensmittel zählt zum Gemüse?",
+          "f": "Welches Vitamin ist für die Blutgerinnung besonders wichtig?",
           "o": [
-            "Brokkoli",
-            "Joghurt",
-            "Reis"
+            "Vitamin K",
+            "Vitamin C",
+            "Vitamin B1"
           ],
           "r": 0,
-          "e": "Brokkoli gehört zu den Kohlgemüsen und liefert unter anderem Vitamin C und Ballaststoffe."
+          "e": "Vitamin K wird gebraucht, um Gerinnungsstoffe zu bilden. Es steckt viel in grünem Gemüse."
         },
         {
           "k": "Training",
-          "f": "Welche Übung kräftigt vor allem die Waden?",
+          "f": "Welcher Muskel bildet mit dem Zwillingswadenmuskel die Wade?",
           "o": [
-            "Armbeugen",
-            "Auf die Zehenspitzen heben",
-            "Schulterheben"
+            "Schneidermuskel",
+            "Sägemuskel",
+            "Schollenmuskel"
           ],
-          "r": 1,
-          "e": "Beim Heben auf die Zehenspitzen arbeiten vor allem die Wadenmuskeln."
+          "r": 2,
+          "e": "Der Schollenmuskel liegt unter dem Zwillingswadenmuskel. Beide ziehen über die Achillessehne zur Ferse."
         },
         {
           "k": "Medizin",
-          "f": "Wie viele Zähne hat ein vollständiges Erwachsenengebiss mit Weisheitszähnen?",
+          "f": "Welcher Knochen ist mit keinem anderen Knochen gelenkig verbunden?",
           "o": [
-            "24",
-            "32",
-            "40"
+            "Schlüsselbein",
+            "Zungenbein",
+            "Steißbein"
           ],
           "r": 1,
-          "e": "Mit allen vier Weisheitszähnen sind es 32. Das Milchgebiss hat 20 Zähne."
+          "e": "Das Zungenbein sitzt im Hals und wird nur von Muskeln und Bändern gehalten."
         },
         {
           "k": "Ernährung",
-          "f": "Welcher Mineralstoff steckt zusammen mit Chlorid im Kochsalz?",
+          "f": "Welches dieser Lebensmittel liefert von Natur aus Vitamin B12?",
           "o": [
-            "Natrium",
-            "Magnesium",
-            "Eisen"
+            "Linsen",
+            "Eier",
+            "Äpfel"
           ],
-          "r": 0,
-          "e": "Kochsalz besteht aus Natrium und Chlorid.",
+          "r": 1,
+          "e": "Vitamin B12 steckt von Natur aus vor allem in tierischen Lebensmitteln.",
           "stufe": 2
         },
         {
           "k": "Training",
-          "f": "Welche Muskeln kräftigen Sie vor allem beim Rudern am Gerät?",
+          "f": "Welcher Muskel ist der wichtigste Beuger im Hüftgelenk?",
           "o": [
-            "Wadenmuskeln",
-            "Schienbeinmuskeln",
-            "Rückenmuskeln"
+            "Großer Gesäßmuskel",
+            "Hüftlendenmuskel",
+            "Schollenmuskel"
           ],
-          "r": 2,
-          "e": "Beim Rudern ziehen Sie die Arme zum Körper. Dabei arbeiten vor allem die Rückenmuskeln, auch die Arme helfen mit.",
+          "r": 1,
+          "e": "Der Hüftlendenmuskel zieht von der Lendenwirbelsäule und dem Becken zum Oberschenkel.",
           "stufe": 2
         },
         {
@@ -551,14 +551,14 @@
         },
         {
           "k": "Training",
-          "f": "Wie heißt in der Fachsprache das seitliche Wegführen eines Arms oder Beins vom Körper?",
+          "f": "Wie nennt man den Leistungsanstieg über das Ausgangsniveau nach der Erholung?",
           "o": [
-            "Adduktion",
-            "Rotation",
-            "Abduktion"
+            "Superkompensation",
+            "Hyperventilation",
+            "Periodisierung"
           ],
-          "r": 2,
-          "e": "Abduktion bedeutet Wegführen vom Körper, Adduktion das Heranführen.",
+          "r": 0,
+          "e": "Nach Belastung und Erholung kann die Leistungsfähigkeit kurzzeitig über dem Ausgangswert liegen.",
           "stufe": 3
         }
       ]
@@ -574,82 +574,82 @@
       "quiz": [
         {
           "k": "Medizin",
-          "f": "Welches Gelenk verbindet Oberarm und Unterarm?",
+          "f": "Welches Organ bildet die Gallenflüssigkeit?",
           "o": [
-            "Ellenbogen",
-            "Sprunggelenk",
-            "Hüftgelenk"
+            "Gallenblase",
+            "Leber",
+            "Milz"
           ],
-          "r": 0,
-          "e": "Am Ellenbogen treffen Oberarmknochen, Elle und Speiche zusammen."
+          "r": 1,
+          "e": "Die Leber bildet die Galle. Die Gallenblase speichert sie nur und dickt sie ein."
         },
         {
           "k": "Ernährung",
-          "f": "Welches dieser Getränke enthält meist viel Zucker?",
+          "f": "Was liefert pro Gramm rund 7 Kilokalorien?",
           "o": [
-            "Mineralwasser",
-            "Limonade",
-            "Ungesüßter Kräutertee"
+            "Eiweiß",
+            "Alkohol",
+            "Kohlenhydrate"
           ],
           "r": 1,
-          "e": "Viele Limonaden enthalten rund 10 Gramm Zucker je 100 Milliliter."
+          "e": "Alkohol liefert rund 7 Kilokalorien pro Gramm, Eiweiß und Kohlenhydrate rund 4."
         },
         {
           "k": "Training",
-          "f": "Welches dieser Geräte zählt zu den freien Gewichten?",
+          "f": "Welche Muskelgruppe hält den Oberarmkopf in der Schulterpfanne?",
           "o": [
-            "Beinpresse",
-            "Laufband",
-            "Kurzhantel"
+            "Adduktoren",
+            "Bauchmuskeln",
+            "Rotatorenmanschette"
           ],
           "r": 2,
-          "e": "Eine Kurzhantel ist nicht geführt: Sie bestimmen den Weg der Bewegung selbst."
+          "e": "Vier Muskeln umschließen den Oberarmkopf und stabilisieren das bewegliche Schultergelenk."
         },
         {
           "k": "Medizin",
-          "f": "Welcher Knochen verbindet das Brustbein mit dem Schulterblatt?",
+          "f": "Wie viele Wirbel hat die Brustwirbelsäule normalerweise?",
           "o": [
-            "Wadenbein",
-            "Schlüsselbein",
-            "Elle"
+            "7",
+            "10",
+            "12"
           ],
-          "r": 1,
-          "e": "Das Schlüsselbein liegt vorn oben am Brustkorb und lässt sich gut ertasten."
+          "r": 2,
+          "e": "Die Brustwirbelsäule hat 12 Wirbel. An jedem setzt ein Rippenpaar an."
         },
         {
           "k": "Ernährung",
-          "f": "Was enthält je 100 Gramm mehr Zucker?",
+          "f": "Welches Vitamin verbessert die Aufnahme von Eisen aus Pflanzenkost?",
           "o": [
-            "Getrocknete Aprikosen",
-            "Frische Aprikosen",
-            "Beide gleich viel"
+            "Vitamin C",
+            "Vitamin D",
+            "Vitamin E"
           ],
           "r": 0,
-          "e": "Beim Trocknen entweicht Wasser. Dadurch steckt der Zucker viel konzentrierter in der Frucht.",
+          "e": "Vitamin C, etwa aus Paprika oder Zitrusfrüchten, hilft dem Körper, pflanzliches Eisen aufzunehmen.",
           "stufe": 2
         },
         {
           "k": "Training",
-          "f": "Wie heißt die Übung, bei der Sie in Rückenlage das Becken anheben?",
+          "f": "Wie heißen die Muskeln an der Innenseite des Oberschenkels?",
           "o": [
-            "Ausfallschritt",
-            "Unterarmstütz",
-            "Brücke"
+            "Abduktoren",
+            "Adduktoren",
+            "Rotatoren"
           ],
-          "r": 2,
-          "e": "Die Brücke beansprucht vor allem das Gesäß und die Rückseite der Oberschenkel.",
+          "r": 1,
+          "e": "Die Adduktoren ziehen das Bein zur Körpermitte heran.",
           "stufe": 2
         },
         {
           "k": "Medizin",
-          "f": "Wie heißt der schmale Knochen außen am Unterschenkel?",
+          "f": "Zu welchem Knochen gehört der Außenknöchel?",
           "o": [
             "Schienbein",
-            "Wadenbein",
-            "Elle"
+            "Fersenbein",
+            "Wadenbein"
           ],
-          "r": 1,
-          "e": "Das Wadenbein verläuft außen neben dem kräftigeren Schienbein.",
+          "r": 2,
+          "e": "Der Außenknöchel ist das untere Ende des Wadenbeins, der Innenknöchel gehört zum Schienbein.",
           "stufe": 2
         },
         {
