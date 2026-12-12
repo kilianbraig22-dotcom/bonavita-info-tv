@@ -15,20 +15,20 @@ Foto: `training/img/alex.jpg` · Ziel: `training/img/winter-alex.jpg`
 Use the attached photo as reference. Keep the face clearly recognizable: same facial features, age, skin tone, hairstyle and hair colour, and keep glasses if the person wears them in the photo. Portray this person as a cheerful mountain-hut hostess in a thick cream cable-knit cardigan, embroidered dark-green wool vest and red checked scarf, holding a wooden tray with two steaming bowls of soup. Background: a cosy wooden alpine hut with a snowy window and warm lantern light. Photorealistic, richly detailed storybook-style winter portrait, warm cinematic light, soft bokeh, friendly natural smile, head and upper body centred and facing the camera, a little space above the head, clear separation between person and background. Vertical 3:4 format. No text, no letters, no numbers, no logos, no watermark.
 ```
 
-## Elijah Braig: Snowboarder
+## Elijah Braig: Skirennläufer
 
 Foto: `training/img/elijah.jpg` · Ziel: `training/img/winter-elijah.jpg`
 
 ```
-Use the attached photo as reference. Keep the face clearly recognizable: same facial features, age, skin tone, hairstyle and hair colour, and keep glasses if the person wears them in the photo. Portray this person as a friendly snowboarder in a bright teal and orange winter jacket, knitted beanie with snow goggles pushed up, thick gloves, holding a snowboard upright beside the shoulder. Background: a sunny snow park with powder snow spraying and mountain peaks. Photorealistic, richly detailed storybook-style winter portrait, warm cinematic light, soft bokeh, friendly natural smile, head and upper body centred and facing the camera, a little space above the head, clear separation between person and background. Vertical 3:4 format. No text, no letters, no numbers, no logos, no watermark.
+Use the attached photo as reference. Keep the face clearly recognizable: same facial features, age, skin tone, hairstyle and hair colour, and keep glasses if the person wears them in the photo. Portray this person as an alpine ski racer in a sporty blue and white racing jacket, headband and goggles around the neck, holding a pair of skis over one shoulder, a plain gold medal without any lettering. Background: a groomed ski slope with slalom gates, bright winter sun and mountains. Photorealistic, richly detailed storybook-style winter portrait, warm cinematic light, soft bokeh, friendly natural smile, head and upper body centred and facing the camera, a little space above the head, clear separation between person and background. Vertical 3:4 format. No text, no letters, no numbers, no logos, no watermark.
 ```
 
-## Kilian Braig: Skirennläufer
+## Kilian Braig: Snowboarder
 
 Foto: `training/img/kilian.jpg` · Ziel: `training/img/winter-kilian.jpg`
 
 ```
-Use the attached photo as reference. Keep the face clearly recognizable: same facial features, age, skin tone, hairstyle and hair colour, and keep glasses if the person wears them in the photo. Portray this person as an alpine ski racer in a sporty blue and white racing jacket, headband and goggles around the neck, holding a pair of skis over one shoulder, a plain gold medal without any lettering. Background: a groomed ski slope with slalom gates, bright winter sun and mountains. Photorealistic, richly detailed storybook-style winter portrait, warm cinematic light, soft bokeh, friendly natural smile, head and upper body centred and facing the camera, a little space above the head, clear separation between person and background. Vertical 3:4 format. No text, no letters, no numbers, no logos, no watermark.
+Use the attached photo as reference. Keep the face clearly recognizable: same facial features, age, skin tone, hairstyle and hair colour, and keep glasses if the person wears them in the photo. Portray this person as a friendly snowboarder in a bright teal and orange winter jacket, knitted beanie with snow goggles pushed up, thick gloves, holding a snowboard upright beside the shoulder. Background: a sunny snow park with powder snow spraying and mountain peaks. Photorealistic, richly detailed storybook-style winter portrait, warm cinematic light, soft bokeh, friendly natural smile, head and upper body centred and facing the camera, a little space above the head, clear separation between person and background. Vertical 3:4 format. No text, no letters, no numbers, no logos, no watermark.
 ```
 
 ## Siggi Braig: Schornsteinfeger (Glücksbringer)
