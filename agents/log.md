@@ -36,3 +36,4 @@
 - 2026-12-11 Quiz: 11.12. war vorhanden, 12.12. neu (Schädel/Gehirn, Gemüse, Wadenheben, Zähne, Kochsalz, Rudern, Speiche, Abduktion). Abgelaufenes Quiz 10.12. entfernt. Check grün.
 - 2026-12-11 Wetter-Tipp ersetzt: "Leichter Frost: Achtung, es kann glatt sein" (11.–13.12.). Quelle: wetter.com (12.12. -1 bis 4 °C, trocken) und wetterdienst.de (Samstagfrüh -1 °C), Open-Meteo nicht abrufbar. Check grün.
 - 2026-12-12 Quiz: 12.12. war vorhanden, 13.12. neu (Ellenbogen, Zucker in Getränken, freie Gewichte, Schlüsselbein, Trockenobst, Brücke, Wadenbein, Propriozeption). Abgelaufenes Quiz 11.12. entfernt. Check grün.
+- 2026-12-12 Prüf-Agent: Folie «Öffnungszeiten an Weihnachten und Neujahr»: Karten von 176 auf 204px erhöht, weil «Geschlossen» und «8:00–12:00 Uhr» unten abgeschnitten waren. Zeiten unverändert. Check um Prüfung der Karten ergänzt. Check grün.
