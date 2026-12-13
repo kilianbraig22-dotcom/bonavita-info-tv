@@ -461,109 +461,6 @@
       "lime": false
     },
     {
-      "von": "2026-12-12",
-      "bis": "2026-12-12",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Welches Organ bildet das Hormon Insulin?",
-          "o": [
-            "Leber",
-            "Bauchspeicheldrüse",
-            "Milz"
-          ],
-          "r": 1,
-          "e": "Die Bauchspeicheldrüse bildet Insulin. Es hilft, Zucker aus dem Blut in die Zellen zu bringen."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Vitamin ist für die Blutgerinnung besonders wichtig?",
-          "o": [
-            "Vitamin K",
-            "Vitamin C",
-            "Vitamin B1"
-          ],
-          "r": 0,
-          "e": "Vitamin K wird gebraucht, um Gerinnungsstoffe zu bilden. Es steckt viel in grünem Gemüse."
-        },
-        {
-          "k": "Training",
-          "f": "Welcher Muskel bildet mit dem Zwillingswadenmuskel die Wade?",
-          "o": [
-            "Schneidermuskel",
-            "Sägemuskel",
-            "Schollenmuskel"
-          ],
-          "r": 2,
-          "e": "Der Schollenmuskel liegt unter dem Zwillingswadenmuskel. Beide ziehen über die Achillessehne zur Ferse."
-        },
-        {
-          "k": "Medizin",
-          "f": "Welcher Knochen ist mit keinem anderen Knochen gelenkig verbunden?",
-          "o": [
-            "Schlüsselbein",
-            "Zungenbein",
-            "Steißbein"
-          ],
-          "r": 1,
-          "e": "Das Zungenbein sitzt im Hals und wird nur von Muskeln und Bändern gehalten."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches dieser Lebensmittel liefert von Natur aus Vitamin B12?",
-          "o": [
-            "Linsen",
-            "Eier",
-            "Äpfel"
-          ],
-          "r": 1,
-          "e": "Vitamin B12 steckt von Natur aus vor allem in tierischen Lebensmitteln.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Welcher Muskel ist der wichtigste Beuger im Hüftgelenk?",
-          "o": [
-            "Großer Gesäßmuskel",
-            "Hüftlendenmuskel",
-            "Schollenmuskel"
-          ],
-          "r": 1,
-          "e": "Der Hüftlendenmuskel zieht von der Lendenwirbelsäule und dem Becken zum Oberschenkel.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt der Unterarmknochen auf der Daumenseite?",
-          "o": [
-            "Elle",
-            "Speiche",
-            "Wadenbein"
-          ],
-          "r": 1,
-          "e": "Die Speiche liegt auf der Daumenseite, die Elle auf der Seite des kleinen Fingers.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Wie nennt man den Leistungsanstieg über das Ausgangsniveau nach der Erholung?",
-          "o": [
-            "Superkompensation",
-            "Hyperventilation",
-            "Periodisierung"
-          ],
-          "r": 0,
-          "e": "Nach Belastung und Erholung kann die Leistungsfähigkeit kurzzeitig über dem Ausgangswert liegen.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
       "von": "2026-12-13",
       "bis": "2026-12-13",
       "kicker": "Quiz des Tages",
@@ -662,6 +559,109 @@
           ],
           "r": 0,
           "e": "Fühler in Muskeln, Sehnen und Gelenken melden dem Gehirn, wie der Körper gerade steht und sich bewegt.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2026-12-14",
+      "bis": "2026-12-14",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Wo im Körper liegen die kleinsten Knochen des Menschen?",
+          "o": [
+            "Im Mittelohr",
+            "In den Zehen",
+            "In der Nase"
+          ],
+          "r": 0,
+          "e": "Hammer, Amboss und Steigbügel im Mittelohr sind die kleinsten Knochen. Sie leiten den Schall weiter."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches Getreide enthält von Natur aus kein Gluten?",
+          "o": [
+            "Dinkel",
+            "Hirse",
+            "Roggen"
+          ],
+          "r": 1,
+          "e": "Hirse ist von Natur aus glutenfrei. Dinkel und Roggen enthalten Gluten."
+        },
+        {
+          "k": "Training",
+          "f": "Welcher Muskel hilft mit, die Schultern beim Schulterzucken hochzuziehen?",
+          "o": [
+            "Trapezmuskel",
+            "Brustmuskel",
+            "Trizeps"
+          ],
+          "r": 0,
+          "e": "Der obere Teil des Trapezmuskels hebt die Schultern an. Er zieht vom Nacken zum Schulterblatt."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißen die Blutgefäße, die das Blut vom Herzen wegführen?",
+          "o": [
+            "Venen",
+            "Lymphbahnen",
+            "Arterien"
+          ],
+          "r": 2,
+          "e": "Arterien führen das Blut vom Herzen weg, Venen bringen es zum Herzen zurück."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Was liefert je 100 Gramm am meisten Eiweiß?",
+          "o": [
+            "Magerquark",
+            "Ei",
+            "Parmesan"
+          ],
+          "r": 2,
+          "e": "Parmesan enthält über 30 Gramm Eiweiß je 100 Gramm, Magerquark und Ei rund 12. Parmesan liefert aber auch viel Fett und Salz.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Welcher Muskel zieht beim Gehen die Fußspitze nach oben?",
+          "o": [
+            "Vorderer Schienbeinmuskel",
+            "Zwillingswadenmuskel",
+            "Schneidermuskel"
+          ],
+          "r": 0,
+          "e": "Der vordere Schienbeinmuskel hebt den Fuß an, damit die Fußspitze beim Gehen nicht schleift.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welches Band im Knie verhindert vor allem, dass das Schienbein nach vorn rutscht?",
+          "o": [
+            "Hinteres Kreuzband",
+            "Vorderes Kreuzband",
+            "Innenband"
+          ],
+          "r": 1,
+          "e": "Das vordere Kreuzband bremst die Bewegung des Schienbeins nach vorn und stabilisiert so das Knie.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Wie heißt Krafttraining, bei dem die Bewegung immer gleich schnell abläuft?",
+          "o": [
+            "Isotonisch",
+            "Isokinetisch",
+            "Plyometrisch"
+          ],
+          "r": 1,
+          "e": "Isokinetisch heißt: Das Bewegungstempo bleibt gleich. Dafür braucht es spezielle Trainingsgeräte.",
           "stufe": 3
         }
       ]

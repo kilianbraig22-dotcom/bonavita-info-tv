@@ -99,3 +99,11 @@
 2026-12-13 Ernährung: Welches Vitamin verbessert die Aufnahme von Eisen aus Pflanzenkost?
 2026-12-13 Training: Wie heißen die Muskeln an der Innenseite des Oberschenkels?
 2026-12-13 Medizin: Zu welchem Knochen gehört der Außenknöchel?
+2026-12-14 Medizin: Wo im Körper liegen die kleinsten Knochen des Menschen?
+2026-12-14 Ernährung: Welches Getreide enthält von Natur aus kein Gluten?
+2026-12-14 Training: Welcher Muskel hilft mit, die Schultern beim Schulterzucken hochzuziehen?
+2026-12-14 Medizin: Wie heißen die Blutgefäße, die das Blut vom Herzen wegführen?
+2026-12-14 Ernährung: Was liefert je 100 Gramm am meisten Eiweiß?
+2026-12-14 Training: Welcher Muskel zieht beim Gehen die Fußspitze nach oben?
+2026-12-14 Medizin: Welches Band im Knie verhindert vor allem, dass das Schienbein nach vorn rutscht?
+2026-12-14 Training: Wie heißt Krafttraining, bei dem die Bewegung immer gleich schnell abläuft?
