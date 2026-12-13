@@ -16,34 +16,34 @@
       "Ein ruhiger Sonntag und eine bewegte Woche."
     ],
     "1": [
-      "Schwung holen für die ganze Woche.",
       "Die Woche beginnt – Sie sind schon dabei.",
-      "Mit Ruhe und Schwung in die neue Woche."
+      "Mit Ruhe und Schwung in die neue Woche.",
+      "Neue Woche, neuer Schwung für Sie."
     ],
     "2": [
-      "Heute ein Stück stärker werden.",
       "Regelmäßigkeit schlägt Perfektion.",
-      "Heute etwas Gutes für den Rücken."
+      "Heute etwas Gutes für den Rücken.",
+      "Schritt für Schritt zu mehr Kraft."
     ],
     "3": [
-      "Eine Pause vom Sitzen tut gut.",
       "Gut für Sie: Sie nehmen sich heute Zeit.",
-      "Mitte der Woche: Zeit für Bewegung."
+      "Mitte der Woche: Zeit für Bewegung.",
+      "Bewegung bringt Abwechslung in die Woche."
     ],
     "4": [
-      "Ihre Gesundheit hat heute einen Termin.",
       "Noch ein Training, dann ist es fast Wochenende.",
-      "Frische Kraft für den Donnerstag."
+      "Frische Kraft für den Donnerstag.",
+      "Schön, dass Sie drangeblieben sind."
     ],
     "5": [
-      "Freitag ist ein guter Tag für Bewegung.",
       "Ein guter Abschluss der Woche.",
-      "Mit gutem Gefühl ins Wochenende."
+      "Mit gutem Gefühl ins Wochenende.",
+      "Mit Bewegung entspannt ins Wochenende."
     ],
     "6": [
-      "Wer samstags trainiert, ist ein Vorbild.",
       "Ausgeschlafen und aktiv in den Samstag.",
-      "Ein aktiver Samstag macht gute Laune."
+      "Ein aktiver Samstag macht gute Laune.",
+      "Samstag: Zeit nur für Sie."
     ]
   },
   "fakten": [
@@ -89,72 +89,14 @@
     "Bei unspezifischen Rückenschmerzen raten Fachleute meist zu Bewegung statt langer Bettruhe.",
     "Linsen, Bohnen und Kichererbsen liefern pflanzliches Eiweiß und Ballaststoffe.",
     "Wer abends das Handy früher weglegt, findet oft leichter in den Schlaf.",
-    "Wird das Training nach und nach anspruchsvoller, bleiben Fortschritte möglich."
+    "Wird das Training nach und nach anspruchsvoller, bleiben Fortschritte möglich.",
+    "Ein kühles, dunkles und ruhiges Schlafzimmer macht erholsamen Schlaf leichter.",
+    "Auch im Winter braucht Ihr Körper Flüssigkeit. Wasser und ungesüßter Tee sind gute Begleiter.",
+    "Nüsse liefern ungesättigte Fettsäuren. Eine kleine Handvoll reicht, denn sie sind energiereich.",
+    "Krafttraining lohnt sich in jedem Alter. Muskeln reagieren auch später noch auf Trainingsreize.",
+    "Das Gleichgewicht lässt sich im Alltag üben, etwa im Einbeinstand mit einem Halt in Griffweite."
   ],
   "aktionen": [
-    {
-      "von": "2026-12-06",
-      "bis": "2026-12-06",
-      "kicker": "Türchen 6",
-      "title": "Nikolaus: Süßes darf sein",
-      "text": "Gönnen Sie sich Schokolade und Mandarinen. Ein flotter Spaziergang danach tut gut und macht den Kopf frei.",
-      "sec": 14,
-      "lime": true
-    },
-    {
-      "von": "2026-12-07",
-      "bis": "2026-12-07",
-      "kicker": "Türchen 7",
-      "title": "Treppe statt Aufzug",
-      "text": "Jede Etage zählt: Treppensteigen trainiert Beine und Kreislauf und kostet keine Extrazeit.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-08",
-      "bis": "2026-12-08",
-      "kicker": "Türchen 8",
-      "title": "Schlaf ist Erholung",
-      "text": "Im Schlaf repariert Ihr Körper Muskeln und Gewebe. Sieben bis acht Stunden helfen mehr, als viele denken.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-09",
-      "bis": "2026-12-09",
-      "kicker": "Türchen 9",
-      "title": "Schultern lockern",
-      "text": "Wer viel sitzt, spürt es im Nacken. Schultern kreisen und Arme weit öffnen lösen Spannung in einer Minute.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-10",
-      "bis": "2026-12-10",
-      "kicker": "Türchen 10",
-      "title": "Plätzchen mit Köpfchen",
-      "text": "Ein paar Plätzchen sind kein Drama. Mit einer Portion Eiweiß vorher bleiben Sie länger satt.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-11",
-      "bis": "2026-12-11",
-      "kicker": "Türchen 11",
-      "title": "Tief durchatmen",
-      "text": "Fünf ruhige Atemzüge in den Bauch senken den Puls und bringen Ruhe in stressige Adventstage.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-12",
-      "bis": "2026-12-12",
-      "kicker": "Türchen 12",
-      "title": "Warme Füße, sichere Schritte",
-      "text": "Gute Socken und festes Schuhwerk halten die Füße warm und stabil und schützen vor Ausrutschern.",
-      "sec": 14,
-      "lime": true
-    },
     {
       "von": "2026-12-13",
       "bis": "2026-12-13",
@@ -290,69 +232,6 @@
       "lime": false
     },
     {
-      "von": "2026-12-06",
-      "bis": "2026-12-06",
-      "kicker": "Kaminmoment",
-      "title": "4-6-Atmung",
-      "text": "Vier Sekunden einatmen, sechs Sekunden ausatmen. Fünfmal wiederholen. Das lange Ausatmen beruhigt.",
-      "sec": 16,
-      "lime": false
-    },
-    {
-      "von": "2026-12-07",
-      "bis": "2026-12-07",
-      "kicker": "Kaminmoment",
-      "title": "Schultern kreisen",
-      "text": "Kreisen Sie beide Schultern zehnmal langsam nach hinten, dann zehnmal nach vorn. Die Arme hängen locker.",
-      "sec": 16,
-      "lime": false
-    },
-    {
-      "von": "2026-12-08",
-      "bis": "2026-12-08",
-      "kicker": "Kaminmoment",
-      "title": "Hände wärmen",
-      "text": "Reiben Sie die Handflächen aneinander, bis sie warm sind, und legen Sie sie kurz auf die geschlossenen Augen.",
-      "sec": 16,
-      "lime": false
-    },
-    {
-      "von": "2026-12-09",
-      "bis": "2026-12-09",
-      "kicker": "Kaminmoment",
-      "title": "Füße kreisen",
-      "text": "Heben Sie einen Fuß leicht an und kreisen Sie den Knöchel in beide Richtungen. Dann den anderen Fuß.",
-      "sec": 16,
-      "lime": false
-    },
-    {
-      "von": "2026-12-10",
-      "bis": "2026-12-10",
-      "kicker": "Kaminmoment",
-      "title": "Brustkorb öffnen",
-      "text": "Hände hinter dem Rücken verschränken, Schulterblätter sanft zusammenziehen und fünf ruhige Atemzüge halten.",
-      "sec": 16,
-      "lime": false
-    },
-    {
-      "von": "2026-12-11",
-      "bis": "2026-12-11",
-      "kicker": "Kaminmoment",
-      "title": "Bauchatmung",
-      "text": "Eine Hand liegt auf dem Bauch: Beim Einatmen hebt sie sich, beim Ausatmen senkt sie sich. Zehn Atemzüge.",
-      "sec": 16,
-      "lime": false
-    },
-    {
-      "von": "2026-12-12",
-      "bis": "2026-12-12",
-      "kicker": "Kaminmoment",
-      "title": "Aufrichten",
-      "text": "Stellen Sie sich vor, ein Faden zieht Sie am Scheitel nach oben. Setzen Sie sich lang und atmen Sie dreimal tief durch.",
-      "sec": 16,
-      "lime": false
-    },
-    {
       "von": "2026-12-13",
       "bis": "2026-12-13",
       "kicker": "Kaminmoment",
@@ -457,6 +336,15 @@
       "kicker": "3. Advent",
       "title": "Einen schönen 3. Advent!",
       "text": "Am dritten Adventssonntag brennen drei Kerzen. Wir wünschen Ihnen ein ruhiges und gemütliches Adventswochenende.",
+      "sec": 12,
+      "lime": false
+    },
+    {
+      "von": "2026-12-19",
+      "bis": "2026-12-20",
+      "kicker": "4. Advent",
+      "title": "Einen schönen 4. Advent!",
+      "text": "Am vierten Adventssonntag brennen vier Kerzen. Wir wünschen Ihnen ein ruhiges und gemütliches Adventswochenende.",
       "sec": 12,
       "lime": false
     },
