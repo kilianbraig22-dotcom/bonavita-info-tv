@@ -141,6 +141,27 @@ with sync_playwright() as p:
             except Exception as e:
                 errs.append(f'Sichtbarkeit {season} per={per}: {e}')
     ctx.close()
+    # Kaminmoment-Folien: der Kamin darf keinen Text verdecken (alle Einträge an ihrem ersten Tag)
+    ctx = b.new_context(viewport={'width':1920,'height':1080}); pg = ctx.new_page()
+    pg.route(re.compile(r'https://fonts\.(googleapis|gstatic)\.com/.*'), lambda r: r.fulfill(status=200, content_type='text/css', body=''))
+    pg.route(re.compile(r'https://api\.open-meteo\.com/.*'), lambda r: r.fulfill(status=200, content_type='application/json', body='{"current":{"weather_code":3,"cloud_cover":50,"wind_speed_10m":5,"is_day":1}}'))
+    for von in sorted({a['von'] for a in c.get('aktionen', []) if a.get('von') and a.get('kicker', '').startswith('Kamin')}):
+        try:
+            pg.goto(f'{base}?sday={von[5:]}&season=xm&hw=0&hold=1&manual=1', wait_until='load')
+            pg.wait_for_timeout(500)
+            zu = pg.evaluate("""()=>{const o=[],all=[...document.querySelectorAll('.slide')];document.querySelectorAll('.slide.kam').forEach(s=>{show(all.indexOf(s));const k=s.querySelector('.kamf svg').getBoundingClientRect();const w=document.createTreeWalker(s,NodeFilter.SHOW_TEXT);let t;while(t=w.nextNode()){if(!t.textContent.trim()||t.parentElement.closest('.kamf'))continue;const g=document.createRange();g.selectNodeContents(t);for(const r of g.getClientRects())if(r.width&&r.right>k.left+10&&r.bottom>k.top&&r.top<k.bottom){o.push(t.textContent.trim().slice(0,40));break}}});return o}""")
+            for x in zu: errs.append(f'Kaminmoment {von}: Kamin verdeckt Text – {x}')
+        except Exception as e:
+            errs.append(f'Kaminmoment {von}: {e}')
+    # Wartebereich-TV: Spruch der Titelfolie darf im Winter nicht im Schnee verschwinden
+    try:
+        pg.goto(base.replace('training/', 'physio/') + '?sday=12-14&season=xm&hw=0&hold=1&manual=1', wait_until='load')
+        pg.wait_for_timeout(2500)
+        u = pg.evaluate("()=>{const g=document.createRange();g.selectNodeContents(document.getElementById('motto'));return Math.round(g.getBoundingClientRect().bottom)}")
+        if u > 1000: errs.append(f'Wartebereich-TV: Spruch unten verdeckt ({u}px > 1000px)')
+    except Exception as e:
+        errs.append(f'Wartebereich-TV: {e}')
+    ctx.close()
     b.close()
 srv.shutdown()
 errs = list(dict.fromkeys(errs))
