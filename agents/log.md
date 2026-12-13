@@ -42,3 +42,4 @@
 - 2026-12-13 Wetter-Tipp ersetzt: "Glätte möglich: Vorsicht auf Wegen und Treppen" (13.–15.12.). Quelle: wetterdienst.de (13.12. amtliche Warnung vor markanter Glätte, gefrierender Regen) und wetter.com (13./15.12. Tiefstwert 0 °C), Open-Meteo nicht abrufbar. Check grün.
 - 2026-12-13 Wunsch Kilian: eigene Adresse nur fürs Quiz des Tages: tv.bonavita-physiofit.de/quiz/ (show.html?nur=quiz, lädt nach jedem Durchlauf neu). Check grün.
 - 2026-12-13 Wunsch Kilian: /quiz/ ohne Zeit, Lösung und nächste Frage per Klick (Info-TV unverändert). Check grün.
+- 2026-12-13 Redakteur KW51: je 1 neuer Spruch Mo–Sa (ältesten ersetzt), 5 neue Fakten (jetzt 48), Folie "Einen schönen 4. Advent!" (19.–20.12.), 14 abgelaufene Türchen- und Kaminmoment-Folien entfernt (Quiz und Wetter-Tipp nicht angefasst). Check grün.
