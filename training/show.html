@@ -1598,6 +1598,8 @@ buildWeek();tick();setInterval(tick,15000);
   window.bvFeat=function(k){return /[?&]feat=all/.test(q)||!!fs[k]};window.bvFeatList=function(){return ORD.filter(function(k){return fs[k]})};
 })();
 var slides=Array.prototype.slice.call(document.querySelectorAll('.slide')),idx=0;
+/* ?nur=quiz (Adresse /quiz/): nur das Quiz des Tages. Ohne Quiz läuft die normale Folge. */
+var nurQuiz=false;if(/[?&]nur=quiz/.test(location.search)){var qz=document.querySelector('.slide.qz2');if(qz){slides=[qz];nurQuiz=true}}
 /* Staffel-Einblendung: --i je Folie */
 slides.forEach(function(s){
   var i=0;Array.prototype.forEach.call(s.querySelectorAll('.rv'),function(el){if(!el.style.getPropertyValue('--i')||!el.classList.contains('rule'))el.style.setProperty('--i',i);i++});
@@ -1641,6 +1643,7 @@ function countUp(s){
 }
 function show(i){
   idx=(i+slides.length)%slides.length;var s=slides[idx];
+  if(nurQuiz&&s.classList.contains('active'))return;
   slides.forEach(function(x){x.classList.remove('active')});s.classList.add('active');
   stage.classList.toggle('lime',s.classList.contains('lime'));
   stage.classList.toggle('nohead',!!s.dataset.nohead);
@@ -1649,7 +1652,7 @@ function show(i){
   if(s.dataset.confetti&&!reduce)confettiBurst();
   var sec=+s.dataset.sec||12;
   fill.className='';fill.style.setProperty('--dur',sec+'s');void fill.offsetWidth;if(!paused)fill.className='run';
-  clearTimeout(timer);if(!paused)timer=setTimeout(function(){show(idx+1)},sec*1000);
+  clearTimeout(timer);if(!paused)timer=setTimeout(function(){if(nurQuiz)location.reload();else show(idx+1)},sec*1000);/* Neuladen holt ab Mitternacht das neue Quiz */
 }
 addEventListener('keydown',function(e){
   if(e.key==='ArrowRight')show(idx+1);
