@@ -41,3 +41,4 @@
 - 2026-12-13 Quiz: 13.12. war vorhanden, 14.12. neu (kleinste Knochen, glutenfreies Getreide, Trapezmuskel, Arterien, Eiweiß in Parmesan, Schienbeinmuskel, Kreuzband, isokinetisch). Abgelaufenes Quiz 12.12. entfernt. Check grün.
 - 2026-12-13 Wetter-Tipp ersetzt: "Glätte möglich: Vorsicht auf Wegen und Treppen" (13.–15.12.). Quelle: wetterdienst.de (13.12. amtliche Warnung vor markanter Glätte, gefrierender Regen) und wetter.com (13./15.12. Tiefstwert 0 °C), Open-Meteo nicht abrufbar. Check grün.
 - 2026-12-13 Wunsch Kilian: eigene Adresse nur fürs Quiz des Tages: tv.bonavita-physiofit.de/quiz/ (show.html?nur=quiz, lädt nach jedem Durchlauf neu). Check grün.
+- 2026-12-13 Wunsch Kilian: /quiz/ ohne Zeit, Lösung und nächste Frage per Klick (Info-TV unverändert). Check grün.

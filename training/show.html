@@ -1562,12 +1562,26 @@ function tick(){
     function hard(h){s.classList.toggle('qzh',h>=2);s.classList.toggle('qzx',h===3)}
     function intro(){hard(0);k.textContent='Quiz des Tages · '+N+' Fragen';h2.textContent=a.title||'Quiz des Tages';o.innerHTML='';tm.className='qzt qzv';t.style.visibility='';t.textContent='Je Frage haben Sie '+TH+' Sekunden Zeit. '+(H&&H<N?'Erst '+(N-H)+' leichtere, dann '+(H-X)+' etwas schwerere'+(X?' und zum Schluss die Expertenfrage.':' Fragen.'):'Medizin, Ernährung und Trainingslehre.')}
     function pause(){hard(2);k.textContent='Quiz des Tages · Runde 2';h2.textContent='Jetzt wird es etwas kniffliger.';o.innerHTML='';tm.className='qzt qzv';t.textContent='Noch '+H+' Fragen für alle, die es genau wissen wollen.'}
-    function ask(i){var q=Q[i];hard(q.stufe);k.textContent='Quiz des Tages · Frage '+(i+1)+' von '+N+' · '+q.k;if(q.stufe>=2){var b=document.createElement('span');b.className='qzs';b.textContent=q.stufe===3?'★★ Expertenfrage':'★ Etwas schwerer';k.appendChild(b)}h2.textContent=q.f;o.innerHTML=q.o.map(function(x,j){return '<span><b>'+L[j]+'</b>'+x+'</span>'}).join('');t.textContent='';tm.className='qzt';num.textContent=TH;
+    var MAN=/[?&]nur=quiz/.test(location.search);
+    function ask(i){var q=Q[i];hard(q.stufe);k.textContent='Quiz des Tages · Frage '+(i+1)+' von '+N+' · '+q.k;if(q.stufe>=2){var b=document.createElement('span');b.className='qzs';b.textContent=q.stufe===3?'★★ Expertenfrage':'★ Etwas schwerer';k.appendChild(b)}h2.textContent=q.f;o.innerHTML=q.o.map(function(x,j){return '<span><b>'+L[j]+'</b>'+x+'</span>'}).join('');t.textContent='';
+      if(MAN){t.textContent='Klicken Sie für die Lösung.';return}
+      tm.className='qzt';num.textContent=TH;
       if(bar.animate){anim=bar.animate([{transform:'scaleX(1)'},{transform:'scaleX(0)'}],{duration:TH*1000,easing:'linear',fill:'forwards'})}else bar.style.width='100%';
       var left=TH;clearInterval(iv);lg('');iv=setInterval(function(){left--;num.textContent=Math.max(left,0);if(left===3)lg('lf');if(left<=0)clearInterval(iv)},1000)}
     function reveal(i){var q=Q[i];clearInterval(iv);num.textContent='0';lg('lok');at(2800,function(){lg('')});[].forEach.call(o.children,function(c,j){c.className=j===q.r?'ok':'no'});t.textContent=q.e}
     function outro(){hard(0);k.textContent='Quiz des Tages · Geschafft';h2.textContent='Das waren die '+N+' Fragen für heute.';o.innerHTML='';tm.className='qzt qzv';t.textContent='Morgen gibt es neue Fragen. Fragen Sie gern uns, wenn Sie mehr wissen möchten.'}
     function run(){clr();intro();var T=IN*1000;for(var i=0;i<N;i++){if(i&&Q[i].stufe>=2&&!(Q[i-1].stufe>=2)){at(T,pause);T+=BR*1000}(function(i){at(T,function(){ask(i)});at(T+TH*1000,function(){reveal(i)})})(i);T+=(TH+RV)*1000}at(T,outro)}
+    /* /quiz/: ohne Zeit. Klick, Tippen oder Pfeil rechts = weiter (Frage, Lösung, nächste Frage), Pfeil links = zurück */
+    if(MAN){
+      var steps=[function(){intro();t.textContent='Klicken Sie, um zu beginnen. Ein weiterer Klick zeigt jeweils die Lösung.'}],p=0,lastT=0,tag=new Date().toDateString();
+      Q.forEach(function(q,i){if(i&&q.stufe>=2&&!(Q[i-1].stufe>=2))steps.push(pause);steps.push(function(){ask(i)});steps.push(function(){ask(i);reveal(i)})});
+      steps.push(function(){outro();t.textContent+=' Ein Klick beginnt von vorn.'});
+      var go=function(n){var now=Date.now();if(now-lastT<350)return;lastT=now;if(n>=steps.length){location.reload();return}p=Math.max(n,0);clr();steps[p]()};
+      document.addEventListener('click',function(){go(p+1)});
+      document.addEventListener('keydown',function(e){if(e.repeat)return;if(e.key==='ArrowRight'||e.key==='Enter'||e.key===' '||e.key==='PageDown')go(p+1);else if(e.key==='ArrowLeft'||e.key==='PageUp')go(p-1)});
+      setInterval(function(){if(p===0&&new Date().toDateString()!==tag)location.reload()},60000);
+      document.body.style.cursor='pointer';steps[0]();return;
+    }
     new MutationObserver(function(){if(s.classList.contains('active')){if(!s._qa){s._qa=1;run()}}else if(s._qa){s._qa=0;clr();intro()}}).observe(s,{attributes:true,attributeFilter:['class']});
     intro();
   }
@@ -1651,8 +1665,8 @@ function show(i){
   if(s.dataset.count)countUp(s);
   if(s.dataset.confetti&&!reduce)confettiBurst();
   var sec=+s.dataset.sec||12;
-  fill.className='';fill.style.setProperty('--dur',sec+'s');void fill.offsetWidth;if(!paused)fill.className='run';
-  clearTimeout(timer);if(!paused)timer=setTimeout(function(){if(nurQuiz)location.reload();else show(idx+1)},sec*1000);/* Neuladen holt ab Mitternacht das neue Quiz */
+  fill.className='';fill.style.setProperty('--dur',sec+'s');void fill.offsetWidth;if(!paused&&!nurQuiz)fill.className='run';
+  clearTimeout(timer);if(!paused&&!nurQuiz)timer=setTimeout(function(){show(idx+1)},sec*1000);
 }
 addEventListener('keydown',function(e){
   if(e.key==='ArrowRight')show(idx+1);
