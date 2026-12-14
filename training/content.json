@@ -349,109 +349,6 @@
       "lime": false
     },
     {
-      "von": "2026-12-13",
-      "bis": "2026-12-13",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Welches Organ bildet die Gallenflüssigkeit?",
-          "o": [
-            "Gallenblase",
-            "Leber",
-            "Milz"
-          ],
-          "r": 1,
-          "e": "Die Leber bildet die Galle. Die Gallenblase speichert sie nur und dickt sie ein."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Was liefert pro Gramm rund 7 Kilokalorien?",
-          "o": [
-            "Eiweiß",
-            "Alkohol",
-            "Kohlenhydrate"
-          ],
-          "r": 1,
-          "e": "Alkohol liefert rund 7 Kilokalorien pro Gramm, Eiweiß und Kohlenhydrate rund 4."
-        },
-        {
-          "k": "Training",
-          "f": "Welche Muskelgruppe hält den Oberarmkopf in der Schulterpfanne?",
-          "o": [
-            "Adduktoren",
-            "Bauchmuskeln",
-            "Rotatorenmanschette"
-          ],
-          "r": 2,
-          "e": "Vier Muskeln umschließen den Oberarmkopf und stabilisieren das bewegliche Schultergelenk."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie viele Wirbel hat die Brustwirbelsäule normalerweise?",
-          "o": [
-            "7",
-            "10",
-            "12"
-          ],
-          "r": 2,
-          "e": "Die Brustwirbelsäule hat 12 Wirbel. An jedem setzt ein Rippenpaar an."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Vitamin verbessert die Aufnahme von Eisen aus Pflanzenkost?",
-          "o": [
-            "Vitamin C",
-            "Vitamin D",
-            "Vitamin E"
-          ],
-          "r": 0,
-          "e": "Vitamin C, etwa aus Paprika oder Zitrusfrüchten, hilft dem Körper, pflanzliches Eisen aufzunehmen.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Wie heißen die Muskeln an der Innenseite des Oberschenkels?",
-          "o": [
-            "Abduktoren",
-            "Adduktoren",
-            "Rotatoren"
-          ],
-          "r": 1,
-          "e": "Die Adduktoren ziehen das Bein zur Körpermitte heran.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Zu welchem Knochen gehört der Außenknöchel?",
-          "o": [
-            "Schienbein",
-            "Fersenbein",
-            "Wadenbein"
-          ],
-          "r": 2,
-          "e": "Der Außenknöchel ist das untere Ende des Wadenbeins, der Innenknöchel gehört zum Schienbein.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt die Wahrnehmung, mit der Sie die Stellung Ihrer Gelenke spüren?",
-          "o": [
-            "Propriozeption",
-            "Peristaltik",
-            "Akkommodation"
-          ],
-          "r": 0,
-          "e": "Fühler in Muskeln, Sehnen und Gelenken melden dem Gehirn, wie der Körper gerade steht und sich bewegt.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
       "von": "2026-12-14",
       "bis": "2026-12-14",
       "kicker": "Quiz des Tages",
@@ -550,6 +447,108 @@
           ],
           "r": 1,
           "e": "Isokinetisch heißt: Das Bewegungstempo bleibt gleich. Dafür braucht es spezielle Trainingsgeräte.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2026-12-15",
+      "bis": "2026-12-15",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Ernährung",
+          "f": "Welcher dieser Stoffe liefert dem Körper keine Energie?",
+          "o": [
+            "Eiweiß",
+            "Fett",
+            "Vitamine"
+          ],
+          "r": 2,
+          "e": "Vitamine sind lebenswichtig, liefern aber keine Kalorien. Energie kommt vor allem aus Kohlenhydraten, Fett und Eiweiß."
+        },
+        {
+          "k": "Medizin",
+          "f": "In welcher Körperregion finden Sie ein Kahnbein?",
+          "o": [
+            "In der Handwurzel",
+            "Im Ellenbogen",
+            "In der Schulter"
+          ],
+          "r": 0,
+          "e": "Das Kahnbein ist einer der acht Handwurzelknochen. Auch in der Fußwurzel gibt es einen Knochen mit diesem Namen."
+        },
+        {
+          "k": "Training",
+          "f": "Wie atmen Sie bei einer lockeren Kraftübung am besten?",
+          "o": [
+            "Luft lange anhalten",
+            "Gleichmäßig weiteratmen"
+          ],
+          "r": 1,
+          "e": "Gleichmäßiges Atmen hilft, Pressatmung zu vermeiden. Viele atmen bei der Anstrengung aus."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welche dieser Früchte ist botanisch gesehen eine Beere?",
+          "o": [
+            "Erdbeere",
+            "Banane",
+            "Himbeere"
+          ],
+          "r": 1,
+          "e": "Die Banane zählt botanisch zu den Beeren. Erdbeere und Himbeere sind trotz ihres Namens keine echten Beeren."
+        },
+        {
+          "k": "Medizin",
+          "f": "Welches Organ im linken Oberbauch baut alte rote Blutkörperchen ab?",
+          "o": [
+            "Gallenblase",
+            "Bauchspeicheldrüse",
+            "Milz"
+          ],
+          "r": 2,
+          "e": "Die Milz filtert das Blut und baut alte rote Blutkörperchen ab. Sie ist auch Teil der Körperabwehr.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Welcher Muskel hält beim Gehen vor allem das Becken gerade?",
+          "o": [
+            "Mittlerer Gesäßmuskel",
+            "Schneidermuskel",
+            "Trizeps"
+          ],
+          "r": 0,
+          "e": "Der mittlere Gesäßmuskel liegt seitlich an der Hüfte. Beim Schritt stabilisiert er auf dem Standbein das Becken.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Der Name welches Vitamins kommt vom lateinischen Wort für „Blatt“?",
+          "o": [
+            "Biotin",
+            "Folsäure",
+            "Niacin"
+          ],
+          "r": 1,
+          "e": "„Folium“ heißt Blatt. Folsäure steckt zum Beispiel reichlich in grünem Blattgemüse.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt die Wachstumszone in den langen Knochen von Kindern?",
+          "o": [
+            "Synapse",
+            "Meniskus",
+            "Epiphysenfuge"
+          ],
+          "r": 2,
+          "e": "An der Epiphysenfuge wachsen die Knochen in die Länge. Nach der Wachstumszeit verknöchert sie.",
           "stufe": 3
         }
       ]

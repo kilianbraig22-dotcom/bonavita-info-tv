@@ -107,3 +107,11 @@
 2026-12-14 Training: Welcher Muskel zieht beim Gehen die Fußspitze nach oben?
 2026-12-14 Medizin: Welches Band im Knie verhindert vor allem, dass das Schienbein nach vorn rutscht?
 2026-12-14 Training: Wie heißt Krafttraining, bei dem die Bewegung immer gleich schnell abläuft?
+2026-12-15 Ernährung: Welcher dieser Stoffe liefert dem Körper keine Energie?
+2026-12-15 Medizin: In welcher Körperregion finden Sie ein Kahnbein?
+2026-12-15 Training: Wie atmen Sie bei einer lockeren Kraftübung am besten?
+2026-12-15 Ernährung: Welche dieser Früchte ist botanisch gesehen eine Beere?
+2026-12-15 Medizin: Welches Organ im linken Oberbauch baut alte rote Blutkörperchen ab?
+2026-12-15 Training: Welcher Muskel hält beim Gehen vor allem das Becken gerade?
+2026-12-15 Ernährung: Der Name welches Vitamins kommt vom lateinischen Wort für „Blatt“?
+2026-12-15 Medizin: Wie heißt die Wachstumszone in den langen Knochen von Kindern?

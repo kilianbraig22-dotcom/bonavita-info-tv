@@ -44,3 +44,4 @@
 - 2026-12-13 Wunsch Kilian: /quiz/ ohne Zeit, Lösung und nächste Frage per Klick (Info-TV unverändert). Check grün.
 - 2026-12-13 Redakteur KW51: je 1 neuer Spruch Mo–Sa (ältesten ersetzt), 5 neue Fakten (jetzt 48), Folie "Einen schönen 4. Advent!" (19.–20.12.), 14 abgelaufene Türchen- und Kaminmoment-Folien entfernt (Quiz und Wetter-Tipp nicht angefasst). Check grün.
 - 2026-12-13 Prüf-Agent: Kaminmoment-Titel liefen unter den Kamin (z. B. 14., 19., 20.12.), Titelbreite begrenzt. Wartebereich-TV: Adventsspruch lag halb im Schnee, Kopfzeile jetzt einzeilig. Check um beide Prüfungen ergänzt. Check grün.
+- 2026-12-14 Quiz: 14.12. war vorhanden, 15.12. neu (energiefreie Stoffe, Kahnbein, Atmen bei Kraftübungen, Banane als Beere, Milz, mittlerer Gesäßmuskel, Folsäure, Epiphysenfuge). Abgelaufenes Quiz 13.12. entfernt. Check grün.
