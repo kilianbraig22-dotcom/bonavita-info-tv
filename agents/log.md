@@ -46,3 +46,4 @@
 - 2026-12-13 Prüf-Agent: Kaminmoment-Titel liefen unter den Kamin (z. B. 14., 19., 20.12.), Titelbreite begrenzt. Wartebereich-TV: Adventsspruch lag halb im Schnee, Kopfzeile jetzt einzeilig. Check um beide Prüfungen ergänzt. Check grün.
 - 2026-12-14 Quiz: 14.12. war vorhanden, 15.12. neu (energiefreie Stoffe, Kahnbein, Atmen bei Kraftübungen, Banane als Beere, Milz, mittlerer Gesäßmuskel, Folsäure, Epiphysenfuge). Abgelaufenes Quiz 13.12. entfernt. Check grün.
 - 2026-12-14 Prüf-Agent: Fakt korrigiert («Die Gesäßmuskulatur ist der größte Muskel» → «Der große Gesäßmuskel …», eine Muskulatur ist kein einzelner Muskel). Check grün.
+- 2026-12-15 Quiz: 15.12. war vorhanden, 16.12. neu (Brustkorb, Wassergehalt, Zirkeltraining, Sprunggelenk, Magnesium im Chlorophyll, Schnellkraft, Schleimbeutel, Periost). Abgelaufenes Quiz 14.12. entfernt. Check grün.

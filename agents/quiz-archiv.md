@@ -115,3 +115,11 @@
 2026-12-15 Training: Welcher Muskel hält beim Gehen vor allem das Becken gerade?
 2026-12-15 Ernährung: Der Name welches Vitamins kommt vom lateinischen Wort für „Blatt“?
 2026-12-15 Medizin: Wie heißt die Wachstumszone in den langen Knochen von Kindern?
+2026-12-16 Medizin: Welche Organe schützt der Brustkorb vor allem?
+2026-12-16 Ernährung: Welches dieser Lebensmittel enthält den größten Anteil Wasser?
+2026-12-16 Training: Was ist typisch für ein Zirkeltraining?
+2026-12-16 Medizin: Welches Gelenk verbindet den Unterschenkel mit dem Fuß?
+2026-12-16 Ernährung: Welcher Mineralstoff sitzt im Zentrum des grünen Blattfarbstoffs Chlorophyll?
+2026-12-16 Training: Was bedeutet Schnellkraft?
+2026-12-16 Medizin: Wie heißen die kleinen, gefüllten Polster, die an Gelenken die Reibung mindern?
+2026-12-16 Medizin: Wie nennt man in der Fachsprache die Knochenhaut?

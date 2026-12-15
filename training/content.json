@@ -349,109 +349,6 @@
       "lime": false
     },
     {
-      "von": "2026-12-14",
-      "bis": "2026-12-14",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Wo im Körper liegen die kleinsten Knochen des Menschen?",
-          "o": [
-            "Im Mittelohr",
-            "In den Zehen",
-            "In der Nase"
-          ],
-          "r": 0,
-          "e": "Hammer, Amboss und Steigbügel im Mittelohr sind die kleinsten Knochen. Sie leiten den Schall weiter."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Getreide enthält von Natur aus kein Gluten?",
-          "o": [
-            "Dinkel",
-            "Hirse",
-            "Roggen"
-          ],
-          "r": 1,
-          "e": "Hirse ist von Natur aus glutenfrei. Dinkel und Roggen enthalten Gluten."
-        },
-        {
-          "k": "Training",
-          "f": "Welcher Muskel hilft mit, die Schultern beim Schulterzucken hochzuziehen?",
-          "o": [
-            "Trapezmuskel",
-            "Brustmuskel",
-            "Trizeps"
-          ],
-          "r": 0,
-          "e": "Der obere Teil des Trapezmuskels hebt die Schultern an. Er zieht vom Nacken zum Schulterblatt."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißen die Blutgefäße, die das Blut vom Herzen wegführen?",
-          "o": [
-            "Venen",
-            "Lymphbahnen",
-            "Arterien"
-          ],
-          "r": 2,
-          "e": "Arterien führen das Blut vom Herzen weg, Venen bringen es zum Herzen zurück."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Was liefert je 100 Gramm am meisten Eiweiß?",
-          "o": [
-            "Magerquark",
-            "Ei",
-            "Parmesan"
-          ],
-          "r": 2,
-          "e": "Parmesan enthält über 30 Gramm Eiweiß je 100 Gramm, Magerquark und Ei rund 12. Parmesan liefert aber auch viel Fett und Salz.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Welcher Muskel zieht beim Gehen die Fußspitze nach oben?",
-          "o": [
-            "Vorderer Schienbeinmuskel",
-            "Zwillingswadenmuskel",
-            "Schneidermuskel"
-          ],
-          "r": 0,
-          "e": "Der vordere Schienbeinmuskel hebt den Fuß an, damit die Fußspitze beim Gehen nicht schleift.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welches Band im Knie verhindert vor allem, dass das Schienbein nach vorn rutscht?",
-          "o": [
-            "Hinteres Kreuzband",
-            "Vorderes Kreuzband",
-            "Innenband"
-          ],
-          "r": 1,
-          "e": "Das vordere Kreuzband bremst die Bewegung des Schienbeins nach vorn und stabilisiert so das Knie.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Wie heißt Krafttraining, bei dem die Bewegung immer gleich schnell abläuft?",
-          "o": [
-            "Isotonisch",
-            "Isokinetisch",
-            "Plyometrisch"
-          ],
-          "r": 1,
-          "e": "Isokinetisch heißt: Das Bewegungstempo bleibt gleich. Dafür braucht es spezielle Trainingsgeräte.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
       "von": "2026-12-15",
       "bis": "2026-12-15",
       "kicker": "Quiz des Tages",
@@ -549,6 +446,109 @@
           ],
           "r": 2,
           "e": "An der Epiphysenfuge wachsen die Knochen in die Länge. Nach der Wachstumszeit verknöchert sie.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2026-12-16",
+      "bis": "2026-12-16",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Welche Organe schützt der Brustkorb vor allem?",
+          "o": [
+            "Magen und Darm",
+            "Herz und Lunge",
+            "Blase und Nieren"
+          ],
+          "r": 1,
+          "e": "Rippen, Brustbein und Brustwirbelsäule umschließen Herz und Lunge wie ein Schutzkorb."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches dieser Lebensmittel enthält den größten Anteil Wasser?",
+          "o": [
+            "Gurke",
+            "Vollkornbrot",
+            "Walnuss"
+          ],
+          "r": 0,
+          "e": "Eine Gurke besteht zu rund 95 Prozent aus Wasser."
+        },
+        {
+          "k": "Training",
+          "f": "Was ist typisch für ein Zirkeltraining?",
+          "o": [
+            "Eine einzige Übung sehr lange",
+            "Nur Übungen im Liegen",
+            "Mehrere Stationen nacheinander"
+          ],
+          "r": 2,
+          "e": "Beim Zirkeltraining wechseln Sie von Station zu Station und beanspruchen so verschiedene Muskeln."
+        },
+        {
+          "k": "Medizin",
+          "f": "Welches Gelenk verbindet den Unterschenkel mit dem Fuß?",
+          "o": [
+            "Kniegelenk",
+            "Hüftgelenk",
+            "Sprunggelenk"
+          ],
+          "r": 2,
+          "e": "Das Sprunggelenk verbindet Schienbein und Wadenbein mit dem Fuß."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welcher Mineralstoff sitzt im Zentrum des grünen Blattfarbstoffs Chlorophyll?",
+          "o": [
+            "Eisen",
+            "Magnesium",
+            "Kalium"
+          ],
+          "r": 1,
+          "e": "Im Chlorophyll sitzt Magnesium. Grünes Blattgemüse ist deshalb eine gute Magnesiumquelle.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Was bedeutet Schnellkraft?",
+          "o": [
+            "In kurzer Zeit viel Kraft entfalten",
+            "Lange gleichmäßig durchhalten",
+            "Gelenke besonders weit bewegen"
+          ],
+          "r": 0,
+          "e": "Schnellkraft ist die Fähigkeit, in sehr kurzer Zeit viel Kraft zu entwickeln, etwa beim Springen.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißen die kleinen, gefüllten Polster, die an Gelenken die Reibung mindern?",
+          "o": [
+            "Lymphknoten",
+            "Menisken",
+            "Schleimbeutel"
+          ],
+          "r": 2,
+          "e": "Schleimbeutel liegen dort, wo Sehnen oder Haut über Knochen gleiten, und verteilen den Druck.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie nennt man in der Fachsprache die Knochenhaut?",
+          "o": [
+            "Perikard",
+            "Periost",
+            "Pleura"
+          ],
+          "r": 1,
+          "e": "Das Periost umhüllt den Knochen außerhalb der Gelenkflächen. Perikard heißt der Herzbeutel, Pleura das Brustfell.",
           "stufe": 3
         }
       ]
