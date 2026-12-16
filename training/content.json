@@ -349,108 +349,6 @@
       "lime": false
     },
     {
-      "von": "2026-12-15",
-      "bis": "2026-12-15",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Ernährung",
-          "f": "Welcher dieser Stoffe liefert dem Körper keine Energie?",
-          "o": [
-            "Eiweiß",
-            "Fett",
-            "Vitamine"
-          ],
-          "r": 2,
-          "e": "Vitamine sind lebenswichtig, liefern aber keine Kalorien. Energie kommt vor allem aus Kohlenhydraten, Fett und Eiweiß."
-        },
-        {
-          "k": "Medizin",
-          "f": "In welcher Körperregion finden Sie ein Kahnbein?",
-          "o": [
-            "In der Handwurzel",
-            "Im Ellenbogen",
-            "In der Schulter"
-          ],
-          "r": 0,
-          "e": "Das Kahnbein ist einer der acht Handwurzelknochen. Auch in der Fußwurzel gibt es einen Knochen mit diesem Namen."
-        },
-        {
-          "k": "Training",
-          "f": "Wie atmen Sie bei einer lockeren Kraftübung am besten?",
-          "o": [
-            "Luft lange anhalten",
-            "Gleichmäßig weiteratmen"
-          ],
-          "r": 1,
-          "e": "Gleichmäßiges Atmen hilft, Pressatmung zu vermeiden. Viele atmen bei der Anstrengung aus."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welche dieser Früchte ist botanisch gesehen eine Beere?",
-          "o": [
-            "Erdbeere",
-            "Banane",
-            "Himbeere"
-          ],
-          "r": 1,
-          "e": "Die Banane zählt botanisch zu den Beeren. Erdbeere und Himbeere sind trotz ihres Namens keine echten Beeren."
-        },
-        {
-          "k": "Medizin",
-          "f": "Welches Organ im linken Oberbauch baut alte rote Blutkörperchen ab?",
-          "o": [
-            "Gallenblase",
-            "Bauchspeicheldrüse",
-            "Milz"
-          ],
-          "r": 2,
-          "e": "Die Milz filtert das Blut und baut alte rote Blutkörperchen ab. Sie ist auch Teil der Körperabwehr.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Welcher Muskel hält beim Gehen vor allem das Becken gerade?",
-          "o": [
-            "Mittlerer Gesäßmuskel",
-            "Schneidermuskel",
-            "Trizeps"
-          ],
-          "r": 0,
-          "e": "Der mittlere Gesäßmuskel liegt seitlich an der Hüfte. Beim Schritt stabilisiert er auf dem Standbein das Becken.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Der Name welches Vitamins kommt vom lateinischen Wort für „Blatt“?",
-          "o": [
-            "Biotin",
-            "Folsäure",
-            "Niacin"
-          ],
-          "r": 1,
-          "e": "„Folium“ heißt Blatt. Folsäure steckt zum Beispiel reichlich in grünem Blattgemüse.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt die Wachstumszone in den langen Knochen von Kindern?",
-          "o": [
-            "Synapse",
-            "Meniskus",
-            "Epiphysenfuge"
-          ],
-          "r": 2,
-          "e": "An der Epiphysenfuge wachsen die Knochen in die Länge. Nach der Wachstumszeit verknöchert sie.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
       "von": "2026-12-16",
       "bis": "2026-12-16",
       "kicker": "Quiz des Tages",
@@ -549,6 +447,109 @@
           ],
           "r": 1,
           "e": "Das Periost umhüllt den Knochen außerhalb der Gelenkflächen. Perikard heißt der Herzbeutel, Pleura das Brustfell.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2026-12-17",
+      "bis": "2026-12-17",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Wo finden Sie die meisten Knochen?",
+          "o": [
+            "In einer Hand",
+            "Im Oberarm",
+            "Im Oberschenkel"
+          ],
+          "r": 0,
+          "e": "Eine Hand hat 27 Knochen. Oberarm und Oberschenkel haben jeweils nur einen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Woraus wird klassischer Tofu hergestellt?",
+          "o": [
+            "Aus Kartoffeln",
+            "Aus Milch",
+            "Aus Sojabohnen"
+          ],
+          "r": 2,
+          "e": "Für Tofu wird Sojamilch zum Gerinnen gebracht und die feste Masse gepresst."
+        },
+        {
+          "k": "Training",
+          "f": "Wie heißt das kugelförmige Trainingsgewicht mit Griff?",
+          "o": [
+            "Langhantel",
+            "Kettlebell",
+            "Therapieband"
+          ],
+          "r": 1,
+          "e": "Die Kettlebell heißt auf Deutsch auch Kugelhantel. Ihr Schwerpunkt liegt außerhalb des Griffs."
+        },
+        {
+          "k": "Medizin",
+          "f": "Was verläuft gut geschützt im Inneren der Wirbelsäule?",
+          "o": [
+            "Die Luftröhre",
+            "Die Speiseröhre",
+            "Das Rückenmark"
+          ],
+          "r": 2,
+          "e": "Das Rückenmark liegt im Wirbelkanal. Es leitet Signale zwischen Gehirn und Körper."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Aus welchem Getreide wird Bulgur hergestellt?",
+          "o": [
+            "Aus Weizen",
+            "Aus Reis",
+            "Aus Mais"
+          ],
+          "r": 0,
+          "e": "Für Bulgur werden Weizenkörner vorgegart, getrocknet und zerkleinert.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Was bedeutet Split-Training?",
+          "o": [
+            "Training nur im Spagat",
+            "Muskelgruppen auf Tage verteilen",
+            "Training ganz ohne Pausen"
+          ],
+          "r": 1,
+          "e": "Beim Split-Training kommen an verschiedenen Tagen verschiedene Muskelgruppen an die Reihe.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welches dieser Gelenke ist ein Kugelgelenk?",
+          "o": [
+            "Kniegelenk",
+            "Oberes Sprunggelenk",
+            "Hüftgelenk"
+          ],
+          "r": 2,
+          "e": "Im Hüftgelenk sitzt der runde Kopf des Oberschenkelknochens in der Hüftpfanne.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Wie heißt das Gewicht, das Sie genau einmal sauber bewegen können?",
+          "o": [
+            "Einwiederholungsmaximum",
+            "Grundumsatz",
+            "Herzminutenvolumen"
+          ],
+          "r": 0,
+          "e": "Das Einwiederholungsmaximum, kurz 1RM, dient in der Trainingslehre als Maß für die Maximalkraft.",
           "stufe": 3
         }
       ]

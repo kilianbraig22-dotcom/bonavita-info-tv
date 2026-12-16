@@ -123,3 +123,11 @@
 2026-12-16 Training: Was bedeutet Schnellkraft?
 2026-12-16 Medizin: Wie heißen die kleinen, gefüllten Polster, die an Gelenken die Reibung mindern?
 2026-12-16 Medizin: Wie nennt man in der Fachsprache die Knochenhaut?
+2026-12-17 Medizin: Wo finden Sie die meisten Knochen?
+2026-12-17 Ernährung: Woraus wird klassischer Tofu hergestellt?
+2026-12-17 Training: Wie heißt das kugelförmige Trainingsgewicht mit Griff?
+2026-12-17 Medizin: Was verläuft gut geschützt im Inneren der Wirbelsäule?
+2026-12-17 Ernährung: Aus welchem Getreide wird Bulgur hergestellt?
+2026-12-17 Training: Was bedeutet Split-Training?
+2026-12-17 Medizin: Welches dieser Gelenke ist ein Kugelgelenk?
+2026-12-17 Training: Wie heißt das Gewicht, das Sie genau einmal sauber bewegen können?
