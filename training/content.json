@@ -349,109 +349,6 @@
       "lime": false
     },
     {
-      "von": "2026-12-16",
-      "bis": "2026-12-16",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Welche Organe schützt der Brustkorb vor allem?",
-          "o": [
-            "Magen und Darm",
-            "Herz und Lunge",
-            "Blase und Nieren"
-          ],
-          "r": 1,
-          "e": "Rippen, Brustbein und Brustwirbelsäule umschließen Herz und Lunge wie ein Schutzkorb."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches dieser Lebensmittel enthält den größten Anteil Wasser?",
-          "o": [
-            "Gurke",
-            "Vollkornbrot",
-            "Walnuss"
-          ],
-          "r": 0,
-          "e": "Eine Gurke besteht zu rund 95 Prozent aus Wasser."
-        },
-        {
-          "k": "Training",
-          "f": "Was ist typisch für ein Zirkeltraining?",
-          "o": [
-            "Eine einzige Übung sehr lange",
-            "Nur Übungen im Liegen",
-            "Mehrere Stationen nacheinander"
-          ],
-          "r": 2,
-          "e": "Beim Zirkeltraining wechseln Sie von Station zu Station und beanspruchen so verschiedene Muskeln."
-        },
-        {
-          "k": "Medizin",
-          "f": "Welches Gelenk verbindet den Unterschenkel mit dem Fuß?",
-          "o": [
-            "Kniegelenk",
-            "Hüftgelenk",
-            "Sprunggelenk"
-          ],
-          "r": 2,
-          "e": "Das Sprunggelenk verbindet Schienbein und Wadenbein mit dem Fuß."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welcher Mineralstoff sitzt im Zentrum des grünen Blattfarbstoffs Chlorophyll?",
-          "o": [
-            "Eisen",
-            "Magnesium",
-            "Kalium"
-          ],
-          "r": 1,
-          "e": "Im Chlorophyll sitzt Magnesium. Grünes Blattgemüse ist deshalb eine gute Magnesiumquelle.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Was bedeutet Schnellkraft?",
-          "o": [
-            "In kurzer Zeit viel Kraft entfalten",
-            "Lange gleichmäßig durchhalten",
-            "Gelenke besonders weit bewegen"
-          ],
-          "r": 0,
-          "e": "Schnellkraft ist die Fähigkeit, in sehr kurzer Zeit viel Kraft zu entwickeln, etwa beim Springen.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißen die kleinen, gefüllten Polster, die an Gelenken die Reibung mindern?",
-          "o": [
-            "Lymphknoten",
-            "Menisken",
-            "Schleimbeutel"
-          ],
-          "r": 2,
-          "e": "Schleimbeutel liegen dort, wo Sehnen oder Haut über Knochen gleiten, und verteilen den Druck.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie nennt man in der Fachsprache die Knochenhaut?",
-          "o": [
-            "Perikard",
-            "Periost",
-            "Pleura"
-          ],
-          "r": 1,
-          "e": "Das Periost umhüllt den Knochen außerhalb der Gelenkflächen. Perikard heißt der Herzbeutel, Pleura das Brustfell.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
       "von": "2026-12-17",
       "bis": "2026-12-17",
       "kicker": "Quiz des Tages",
@@ -550,6 +447,109 @@
           ],
           "r": 0,
           "e": "Das Einwiederholungsmaximum, kurz 1RM, dient in der Trainingslehre als Maß für die Maximalkraft.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2026-12-18",
+      "bis": "2026-12-18",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Wo sitzt das Gleichgewichtsorgan des Menschen?",
+          "o": [
+            "Im Auge",
+            "Im Innenohr",
+            "Im Kniegelenk"
+          ],
+          "r": 1,
+          "e": "Das Gleichgewichtsorgan liegt im Innenohr. Augen und Muskelsinn helfen beim Halten der Balance mit."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Aus welchem Gemüse wird klassisches Sauerkraut hergestellt?",
+          "o": [
+            "Kopfsalat",
+            "Spinat",
+            "Weißkohl"
+          ],
+          "r": 2,
+          "e": "Sauerkraut ist fein geschnittener Weißkohl, der durch Milchsäuregärung haltbar wird."
+        },
+        {
+          "k": "Training",
+          "f": "Wie heißt das zügige Gehen mit zwei Stöcken?",
+          "o": [
+            "Nordic Walking",
+            "Aquajogging",
+            "Bouldern"
+          ],
+          "r": 0,
+          "e": "Beim Nordic Walking schwingen die Arme mit Stöcken kräftig mit."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Was ist die wichtigste Zutat in klassischem Hummus?",
+          "o": [
+            "Linsen",
+            "Kichererbsen",
+            "Weiße Bohnen"
+          ],
+          "r": 1,
+          "e": "Hummus besteht vor allem aus pürierten Kichererbsen, meist mit Sesampaste und Zitrone."
+        },
+        {
+          "k": "Medizin",
+          "f": "Auf welchen Knochen des Beckens sitzen Sie hauptsächlich?",
+          "o": [
+            "Schambein",
+            "Darmbein",
+            "Sitzbein"
+          ],
+          "r": 2,
+          "e": "Beim aufrechten Sitzen ruht das Gewicht vor allem auf den beiden Sitzbeinhöckern.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Was bedeutet beim Krafttraining das „Volumen“?",
+          "o": [
+            "Die gesamte Menge an Trainingsarbeit",
+            "Der Umfang des Oberarms",
+            "Die Länge der Pausen"
+          ],
+          "r": 0,
+          "e": "Das Volumen beschreibt, wie viel Sie insgesamt trainieren, zum Beispiel Durchgänge mal Wiederholungen.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches Vitamin steckt besonders reichlich in Pflanzenölen?",
+          "o": [
+            "Vitamin C",
+            "Vitamin E",
+            "Vitamin B12"
+          ],
+          "r": 1,
+          "e": "Vitamin E ist fettlöslich und kommt vor allem in Pflanzenölen, Nüssen und Samen vor.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt die Hüftpfanne in der Fachsprache?",
+          "o": [
+            "Acetabulum",
+            "Akromion",
+            "Olekranon"
+          ],
+          "r": 0,
+          "e": "Das Acetabulum ist die Pfanne am Becken, in der der Kopf des Oberschenkelknochens sitzt.",
           "stufe": 3
         }
       ]

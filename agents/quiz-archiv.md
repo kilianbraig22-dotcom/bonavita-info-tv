@@ -131,3 +131,11 @@
 2026-12-17 Training: Was bedeutet Split-Training?
 2026-12-17 Medizin: Welches dieser Gelenke ist ein Kugelgelenk?
 2026-12-17 Training: Wie heißt das Gewicht, das Sie genau einmal sauber bewegen können?
+2026-12-18 Medizin: Wo sitzt das Gleichgewichtsorgan des Menschen?
+2026-12-18 Ernährung: Aus welchem Gemüse wird klassisches Sauerkraut hergestellt?
+2026-12-18 Training: Wie heißt das zügige Gehen mit zwei Stöcken?
+2026-12-18 Ernährung: Was ist die wichtigste Zutat in klassischem Hummus?
+2026-12-18 Medizin: Auf welchen Knochen des Beckens sitzen Sie hauptsächlich?
+2026-12-18 Training: Was bedeutet beim Krafttraining das „Volumen“?
+2026-12-18 Ernährung: Welches Vitamin steckt besonders reichlich in Pflanzenölen?
+2026-12-18 Medizin: Wie heißt die Hüftpfanne in der Fachsprache?
