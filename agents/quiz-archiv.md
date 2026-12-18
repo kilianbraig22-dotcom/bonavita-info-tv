@@ -147,3 +147,7 @@
 2026-12-19 Ernährung: Was gibt der glykämische Index an?
 2026-12-19 Training: Was beschreibt der Begriff Kraftausdauer?
 2026-12-19 Medizin: In welchem Organ wird das Stresshormon Cortisol gebildet?
+2026-12-18 Medizin: Wo im Körper liegt der kleinste Knochen des Menschen? (Wartebereich)
+2026-12-18 Ernährung: Welcher Zucker steckt von Natur aus in Milch? (Wartebereich)
+2026-12-19 Ernährung: Welcher Stoff wird in Deutschland häufig dem Speisesalz zugesetzt? (Wartebereich)
+2026-12-19 Medizin: Wie heißt der rote Blutfarbstoff, an den sich Sauerstoff bindet? (Wartebereich)

@@ -25,16 +25,18 @@ for f in c.get('fakten', []):
 for a in c.get('aktionen', []):
     if not a.get('title') or len(a['title']) > 70: errs.append(f'Aktion Titel fehlt/zu lang: {a}')
     if len(a.get('text', '')) > 200: errs.append('Aktion Text zu lang')
-    qz = a.get('quiz')
-    if qz is not None:
-        if not 5 <= len(qz) <= 10: errs.append(f"Quiz {a.get('von')}: {len(qz)} Fragen (5-10 erlaubt, normal 8)")
-        for q in qz:
-            if len(q.get('f', '')) > 110: errs.append(f"Quiz Frage zu lang: {q.get('f','')[:40]}")
-            if not 2 <= len(q.get('o', [])) <= 3 or any(len(x) > 40 for x in q.get('o', [])): errs.append(f"Quiz Optionen 2-3, je max 40 Zeichen: {q.get('f','')[:40]}")
-            if q.get('r') not in range(len(q.get('o', []))): errs.append(f"Quiz r ungültig: {q.get('f','')[:40]}")
-            if len(q.get('e', '')) > 200 or not q.get('e'): errs.append(f"Quiz Erklärung fehlt/zu lang: {q.get('f','')[:40]}")
-            if q.get('k') not in ('Medizin', 'Ernährung', 'Training'): errs.append(f"Quiz Kategorie ungültig: {q.get('k')}")
-            if re.search(r'aufw[äa]rm|warm-?up', json.dumps(q, ensure_ascii=False), re.I): errs.append('Quiz: Aufwärmen ist tabu')
+    if a.get('quiz') is not None and a.get('quizPhysio') is None: warns.append(f"Quiz {a.get('von')}: quizPhysio fehlt (Wartebereich zeigt dann nur die Fragen ohne Training)")
+    if any(q.get('k') == 'Training' for q in a.get('quizPhysio') or []): errs.append(f"Quiz {a.get('von')}: quizPhysio darf keine Trainingslehre enthalten")
+    for qz in (a.get('quiz'), a.get('quizPhysio')):
+        if qz is not None:
+            if not 5 <= len(qz) <= 10: errs.append(f"Quiz {a.get('von')}: {len(qz)} Fragen (5-10 erlaubt, normal 8)")
+            for q in qz:
+                if len(q.get('f', '')) > 110: errs.append(f"Quiz Frage zu lang: {q.get('f','')[:40]}")
+                if not 2 <= len(q.get('o', [])) <= 3 or any(len(x) > 40 for x in q.get('o', [])): errs.append(f"Quiz Optionen 2-3, je max 40 Zeichen: {q.get('f','')[:40]}")
+                if q.get('r') not in range(len(q.get('o', []))): errs.append(f"Quiz r ungültig: {q.get('f','')[:40]}")
+                if len(q.get('e', '')) > 200 or not q.get('e'): errs.append(f"Quiz Erklärung fehlt/zu lang: {q.get('f','')[:40]}")
+                if q.get('k') not in ('Medizin', 'Ernährung', 'Training'): errs.append(f"Quiz Kategorie ungültig: {q.get('k')}")
+                if re.search(r'aufw[äa]rm|warm-?up', json.dumps(q, ensure_ascii=False), re.I): errs.append('Quiz: Aufwärmen ist tabu')
     for k in ('von', 'bis'):
         if a.get(k) and not re.fullmatch(r'\d{4}-\d\d-\d\d', a[k]): errs.append(f'Aktion {k} Format: {a[k]}')
 
@@ -182,6 +184,14 @@ with sync_playwright() as p:
                 if muss not in t: errs.append(f'Schließtage-Vorschau fehlt ({url.split("/")[-2]}, {muss})')
             except Exception as e:
                 errs.append(f'Schließtage-Vorschau: {e}')
+    # Wartebereich-TV: Quiz des Tages muss laufen, ohne Trainingslehre
+    for a in [a for a in c.get('aktionen', []) if a.get('quiz') and a.get('von')][:1]:
+        try:
+            pg.goto(base.replace('training/', 'physio/') + f"?sday={a['von'][5:]}&hold=1&manual=1", wait_until='load'); pg.wait_for_timeout(500)
+            n = pg.evaluate("document.querySelectorAll('.slide.qz2').length")
+            if n != 1: errs.append(f"Wartebereich-TV {a['von']}: Quiz-Folie fehlt ({n})")
+        except Exception as e:
+            errs.append(f'Wartebereich-TV Quiz: {e}')
     # Wartebereich-TV: Spruch der Titelfolie darf im Winter nicht im Schnee verschwinden
     try:
         pg.goto(base.replace('training/', 'physio/') + '?sday=12-14&season=xm&hw=0&hold=1&manual=1', wait_until='load')

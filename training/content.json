@@ -449,6 +449,100 @@
           "e": "Das Acetabulum ist die Pfanne am Becken, in der der Kopf des Oberschenkelknochens sitzt.",
           "stufe": 3
         }
+      ],
+      "quizPhysio": [
+        {
+          "k": "Medizin",
+          "f": "Wo sitzt das Gleichgewichtsorgan des Menschen?",
+          "o": [
+            "Im Auge",
+            "Im Innenohr",
+            "Im Kniegelenk"
+          ],
+          "r": 1,
+          "e": "Das Gleichgewichtsorgan liegt im Innenohr. Augen und Muskelsinn helfen beim Halten der Balance mit."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Aus welchem Gemüse wird klassisches Sauerkraut hergestellt?",
+          "o": [
+            "Kopfsalat",
+            "Spinat",
+            "Weißkohl"
+          ],
+          "r": 2,
+          "e": "Sauerkraut ist fein geschnittener Weißkohl, der durch Milchsäuregärung haltbar wird."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wo im Körper liegt der kleinste Knochen des Menschen?",
+          "o": [
+            "Im Ohr",
+            "In der Hand",
+            "Im Fuß"
+          ],
+          "r": 0,
+          "e": "Der Steigbügel im Mittelohr ist nur etwa drei Millimeter groß und damit der kleinste Knochen des Menschen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Was ist die wichtigste Zutat in klassischem Hummus?",
+          "o": [
+            "Linsen",
+            "Kichererbsen",
+            "Weiße Bohnen"
+          ],
+          "r": 1,
+          "e": "Hummus besteht vor allem aus pürierten Kichererbsen, meist mit Sesampaste und Zitrone."
+        },
+        {
+          "k": "Medizin",
+          "f": "Auf welchen Knochen des Beckens sitzen Sie hauptsächlich?",
+          "o": [
+            "Schambein",
+            "Darmbein",
+            "Sitzbein"
+          ],
+          "r": 2,
+          "e": "Beim aufrechten Sitzen ruht das Gewicht vor allem auf den beiden Sitzbeinhöckern.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welcher Zucker steckt von Natur aus in Milch?",
+          "o": [
+            "Saccharose",
+            "Laktose",
+            "Fruktose"
+          ],
+          "r": 1,
+          "e": "Milchzucker heißt Laktose. Der Körper spaltet ihn mit dem Enzym Laktase.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches Vitamin steckt besonders reichlich in Pflanzenölen?",
+          "o": [
+            "Vitamin C",
+            "Vitamin E",
+            "Vitamin B12"
+          ],
+          "r": 1,
+          "e": "Vitamin E ist fettlöslich und kommt vor allem in Pflanzenölen, Nüssen und Samen vor.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt die Hüftpfanne in der Fachsprache?",
+          "o": [
+            "Acetabulum",
+            "Akromion",
+            "Olekranon"
+          ],
+          "r": 0,
+          "e": "Das Acetabulum ist die Pfanne am Becken, in der der Kopf des Oberschenkelknochens sitzt.",
+          "stufe": 3
+        }
       ]
     },
     {
@@ -538,6 +632,100 @@
           ],
           "r": 1,
           "e": "Kraftausdauer ist die Fähigkeit, Kraft über längere Zeit oder viele Wiederholungen aufzubringen, ohne schnell zu ermüden.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "In welchem Organ wird das Stresshormon Cortisol gebildet?",
+          "o": [
+            "Schilddrüse",
+            "Nebenniere",
+            "Bauchspeicheldrüse"
+          ],
+          "r": 1,
+          "e": "Cortisol entsteht in der Nebennierenrinde. Es beeinflusst unter anderem Stoffwechsel und Energiebereitstellung.",
+          "stufe": 3
+        }
+      ],
+      "quizPhysio": [
+        {
+          "k": "Medizin",
+          "f": "Welches Gelenk enthält die beiden Menisken?",
+          "o": [
+            "Ellenbogen",
+            "Knie",
+            "Handgelenk"
+          ],
+          "r": 1,
+          "e": "Die Menisken sind Knorpelscheiben im Kniegelenk. Sie verteilen den Druck und dämpfen Stöße."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Wie heißt Traubenzucker in der Fachsprache?",
+          "o": [
+            "Glukose",
+            "Fruktose",
+            "Maltose"
+          ],
+          "r": 0,
+          "e": "Traubenzucker heißt Glukose. Sie ist der wichtigste Energielieferant für Gehirn und Muskeln."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welcher Stoff wird in Deutschland häufig dem Speisesalz zugesetzt?",
+          "o": [
+            "Eisen",
+            "Magnesium",
+            "Jod"
+          ],
+          "r": 2,
+          "e": "Jodsalz hilft, den Jodbedarf zu decken. Die Schilddrüse braucht Jod für ihre Hormone."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches Lebensmittel enthält pro 100 g am meisten Vitamin C?",
+          "o": [
+            "Rote Paprika",
+            "Orange",
+            "Apfel"
+          ],
+          "r": 0,
+          "e": "Rote Paprika enthält mehr Vitamin C als eine Orange. Äpfel enthalten vergleichsweise wenig."
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Nerv kribbelt, wenn Sie sich den „Musikantenknochen“ stoßen?",
+          "o": [
+            "Speichennerv",
+            "Ellennerv",
+            "Mittelnerv"
+          ],
+          "r": 1,
+          "e": "Am Ellenbogen verläuft der Ellennerv direkt unter der Haut. Ein Stoß dort kann bis in den kleinen Finger kribbeln.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Was gibt der glykämische Index an?",
+          "o": [
+            "Den Kaloriengehalt",
+            "Den Fettgehalt",
+            "Wie schnell Blutzucker steigt"
+          ],
+          "r": 2,
+          "e": "Der glykämische Index zeigt, wie stark und wie schnell ein Lebensmittel den Blutzuckerspiegel ansteigen lässt.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt der rote Blutfarbstoff, an den sich Sauerstoff bindet?",
+          "o": [
+            "Hämoglobin",
+            "Melanin",
+            "Keratin"
+          ],
+          "r": 0,
+          "e": "Hämoglobin steckt in den roten Blutkörperchen und transportiert Sauerstoff von der Lunge in den Körper.",
           "stufe": 2
         },
         {

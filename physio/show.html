@@ -676,6 +676,31 @@ tr.today td.closed{color:var(--d1)}
 .xm .motto{font-size:46px;max-width:none;white-space:nowrap}
 .xm .title .kicker{white-space:nowrap;letter-spacing:.1em}.xm .title .motto{margin-top:16px}
 @keyframes sdgust{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(1000px,-60px) rotate(calc(var(--r)*.5))}100%{transform:translate(var(--dx),40px) rotate(var(--r))}}
+/* Quiz des Tages (aus training/content.json, ohne Trainingslehre) */
+.slide.qz2{justify-content:flex-start;padding-top:200px;padding-bottom:110px}
+.slide.qz2 h2{font-size:68px;line-height:1.08;max-width:1450px;min-height:148px}
+.slide.qz2 .kicker{font-size:34px}
+.slide.qz2 .qzo{display:flex;flex-direction:column;gap:14px;margin:22px 0 18px;min-height:276px;align-items:flex-start}
+.slide.qz2 .qzo span{display:flex;align-items:center;gap:20px;padding:14px 38px 14px 16px;border-radius:999px;border:3px solid rgba(255,255,255,.45);font-size:38px;font-weight:700;line-height:1.1}
+.slide.qz2 .qzo b{display:inline-flex;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.2);align-items:center;justify-content:center;font-size:28px}
+.slide.qz2 .qzo span.ok{background:rgb(var(--lime-rgb));color:#10203a;border-color:transparent}
+.slide.qz2 .qzo span.ok b{background:rgba(16,32,58,.18)}
+.slide.qz2 .qzo span.no{opacity:.3}
+.slide.qz2 .qzt{display:flex;align-items:center;gap:22px;margin-bottom:10px}
+.slide.qz2 .qzt i{display:block;width:620px;height:10px;border-radius:5px;background:rgba(255,255,255,.18);overflow:hidden;position:relative}
+.slide.qz2 .qzt i u{position:absolute;left:0;top:0;height:100%;width:100%;background:rgb(var(--lime-rgb));transform-origin:0 50%}
+.slide.qz2 .qzt em{font-style:normal;font-size:44px;font-weight:800;min-width:70px}
+.slide.qz2 .lead{max-width:1250px;font-size:36px;line-height:1.3;margin-top:8px;min-height:96px}
+.slide.qz2 .qzv{display:none}
+.slide.qz2 .qzo:empty{display:none}
+.slide.qz2 .qzo:empty~.lead{min-height:0;margin-top:30px}
+.slide.qz2.qzh{--lime:#ffa23a;--lime-rgb:255,162,58}
+.slide.qz2.qzh .qzo span{border-color:rgba(255,162,58,.75);border-radius:22px}
+.slide.qz2.qzh .qzo b{border-radius:12px}
+.slide.qz2.qzh.qzx{--lime:#c39bff;--lime-rgb:195,155,255}
+.slide.qz2.qzx .qzo span{border-color:rgba(195,155,255,.8)}
+.slide.qz2.qzx .qzs{background:#c39bff}
+.slide.qz2 .qzs{display:inline-block;margin-left:24px;padding:6px 22px;border-radius:999px;background:#ffa23a;color:#10203a;font-size:28px;letter-spacing:.06em;vertical-align:middle}
 </style>
 
 <div id="stage">
@@ -1091,13 +1116,43 @@ function tick(){
     var t=(zu.length?'Die Physiotherapie ist geschlossen am '+und(zu):'')+(an.length?(zu.length?' ':'')+'Geänderte Zeiten: '+an.join(', ')+'.':'');
     CONFIG.aktionen=CONFIG.aktionen.concat([{kicker:'Öffnungszeiten',title:zu.length?'Demnächst geschlossen':'Geänderte Öffnungszeiten',text:t,sec:14}]);
   })();
+  /* Quiz des Tages: kommt aus training/content.json. Im Wartebereich ohne Trainingslehre: eigenes Feld quizPhysio, sonst die Fragen ohne Kategorie Training */
+  (function(){
+    var c=null;try{var x=new XMLHttpRequest();x.open('GET','../training/content.json?v='+Math.floor(Date.now()/6e5),false);x.send();if(x.status===200||(x.status===0&&x.responseText))c=JSON.parse(x.responseText)}catch(e){}
+    if(!c||!c.aktionen)return;
+    var n=new Date(),sm=location.search.match(/[?&]sday=(\d+)-(\d+)/);if(sm)n=new Date(n.getFullYear(),+sm[1]-1,+sm[2],12);
+    var a=c.aktionen.filter(function(a){return a.quiz&&(!a.von||n>=new Date(a.von+'T00:00:00'))&&(!a.bis||n<=new Date(a.bis+'T23:59:59'))})[0];if(!a)return;
+    var q=(a.quizPhysio&&a.quizPhysio.length?a.quizPhysio:a.quiz).filter(function(f){return f.k!=='Training'});
+    if(q.length<4)return;
+    CONFIG.aktionen=CONFIG.aktionen.concat([{kicker:'Quiz des Tages',title:'Quiz des Tages',text:'',quiz:q}]);
+  })();
+  function buildQuiz(s,a,k,h2,t){
+    var Q=a.quiz,N=Q.length,TH=10,RV=6,IN=4,OUT=5,BR=4,L='ABC',H=Q.filter(function(q){return q.stufe>=2}).length,X=Q.filter(function(q){return q.stufe===3}).length;s.classList.add('qz2');s.setAttribute('data-nofx','1');s.setAttribute('data-bodenfrei','1');s.dataset.sec=IN+N*(TH+RV)+OUT+(H&&H<N?BR:0);
+    var o=document.createElement('div');o.className='qzo';var tm=document.createElement('div');tm.className='qzt qzv';tm.innerHTML='<i><u></u></i><em></em>';
+    s.insertBefore(o,t);s.insertBefore(tm,t);var bar=tm.querySelector('u'),num=tm.querySelector('em'),tos=[],iv=0,anim=null;
+    function lg(m){if(window.bvLights)window.bvLights(m)}
+    function clr(){tos.forEach(clearTimeout);tos=[];clearInterval(iv);lg('');if(anim){try{anim.cancel()}catch(e){}anim=null}}
+    function at(ms,f){tos.push(setTimeout(f,ms))}
+    function hard(h){s.classList.toggle('qzh',h>=2);s.classList.toggle('qzx',h===3)}
+    function intro(){hard(0);k.textContent='Quiz des Tages · '+N+' Fragen';h2.textContent=a.title||'Quiz des Tages';o.innerHTML='';tm.className='qzt qzv';t.style.visibility='';t.textContent='Je Frage haben Sie '+TH+' Sekunden Zeit. '+(H&&H<N?'Erst '+(N-H)+' leichtere, dann '+(H-X)+' etwas schwerere'+(X?' und zum Schluss die Expertenfrage.':' Fragen.'):'Fragen zu Medizin und Ernährung.')}
+    function pause(){hard(2);k.textContent='Quiz des Tages · Runde 2';h2.textContent='Jetzt wird es etwas kniffliger.';o.innerHTML='';tm.className='qzt qzv';t.textContent='Noch '+H+' Fragen für alle, die es genau wissen wollen.'}
+    function ask(i){var q=Q[i];hard(q.stufe);k.textContent='Quiz des Tages · Frage '+(i+1)+' von '+N+' · '+q.k;if(q.stufe>=2){var b=document.createElement('span');b.className='qzs';b.textContent=q.stufe===3?'★★ Expertenfrage':'★ Etwas schwerer';k.appendChild(b)}h2.textContent=q.f;o.innerHTML=q.o.map(function(x,j){return '<span><b>'+L[j]+'</b>'+x+'</span>'}).join('');t.textContent='';
+      tm.className='qzt';num.textContent=TH;
+      if(bar.animate){anim=bar.animate([{transform:'scaleX(1)'},{transform:'scaleX(0)'}],{duration:TH*1000,easing:'linear',fill:'forwards'})}else bar.style.width='100%';
+      var left=TH;clearInterval(iv);lg('');iv=setInterval(function(){left--;num.textContent=Math.max(left,0);if(left===3)lg('lf');if(left<=0)clearInterval(iv)},1000)}
+    function reveal(i){var q=Q[i];clearInterval(iv);num.textContent='0';lg('lok');at(2800,function(){lg('')});[].forEach.call(o.children,function(c,j){c.className=j===q.r?'ok':'no'});t.textContent=q.e}
+    function outro(){hard(0);k.textContent='Quiz des Tages · Geschafft';h2.textContent='Das waren die '+N+' Fragen für heute.';o.innerHTML='';tm.className='qzt qzv';t.textContent='Morgen gibt es neue Fragen. Fragen Sie gern uns, wenn Sie mehr wissen möchten.'}
+    function run(){clr();intro();var T=IN*1000;for(var i=0;i<N;i++){if(i&&Q[i].stufe>=2&&!(Q[i-1].stufe>=2)){at(T,pause);T+=BR*1000}(function(i){at(T,function(){ask(i)});at(T+TH*1000,function(){reveal(i)})})(i);T+=(TH+RV)*1000}at(T,outro)}
+    new MutationObserver(function(){if(s.classList.contains('active')){if(!s._qa){s._qa=1;run()}}else if(s._qa){s._qa=0;clr();intro()}}).observe(s,{attributes:true,attributeFilter:['class']});
+    intro();
+  }
   var before=document.getElementById('s-weiter');
   CONFIG.aktionen.forEach(function(a){
     var s=document.createElement('section');s.className='slide';s.dataset.sec=a.sec||14;
     var k=document.createElement('p');k.className='kicker rv';k.textContent=a.kicker||'Aktion';
     var h2=document.createElement('h2');h2.className='rv';h2.textContent=a.title;
     var t=document.createElement('p');t.className='lead rv';t.textContent=a.text||'';
-    s.appendChild(k);s.appendChild(h2);s.appendChild(t);before.parentNode.insertBefore(s,before);
+    s.appendChild(k);s.appendChild(h2);s.appendChild(t);if(a.quiz&&a.quiz.length)buildQuiz(s,a,k,h2,t);before.parentNode.insertBefore(s,before);
   });
 })();
 buildWeek();tick();setInterval(tick,15000);
