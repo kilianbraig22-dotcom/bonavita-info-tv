@@ -1,4 +1,4 @@
-# Wochen-Redakteur (sonntags)
+# Wochen-Redakteur mit Wochenbericht (sonntags)
 
 Ziel: Die Präsentation soll sich jede Woche frisch anfühlen, ohne dass jemand etwas tun muss.
 
@@ -13,6 +13,7 @@ Ziel: Die Präsentation soll sich jede Woche frisch anfühlen, ohne dass jemand 
 4. `python3 tools/check.py` ausführen. Bei Fehlern korrigieren, bis es grün ist. Wenn es nach 3 Versuchen nicht klappt: nichts pushen, Grund im Bericht nennen.
 5. Commit „Redakteur KW<nr>: <kurz was>“ (mit den Attribution-Zeilen), `git push origin main`.
 6. In `agents/log.md` eine Zeile mit Datum und Änderungen anhängen.
+7. **Wochenbericht** (früher eigene Aufgabe): `git log --since="7 days ago" --oneline` und `agents/log.md` lesen, `agents/offen.md` ansehen. Antwort an Kilian, max. 8 Zeilen, deutsch, locker: was diese Woche neu lief, was nächste Woche dran ist, ob unter „Braucht Kilian“ etwas wartet. Fehler oder Abbrüche klar benennen.
 
 ## Grenzen
 - Nicht anfassen: `show.html`, Bilder, `physio/`, `test/`.

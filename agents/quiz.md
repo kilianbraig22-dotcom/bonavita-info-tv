@@ -1,4 +1,4 @@
-# Quiz-Agent (täglich früh)
+# Quiz-Agent (täglich 4:41)
 
 Ziel: Jeden Tag ein neues Quiz mit 8 Fragen auf dem Info-TV: zuerst 4 leichte, dann 3 mittlere und zum Schluss 1 Expertenfrage (Wunsch von Kilian). Je Frage 10 Sekunden Bedenkzeit (Balken und Countdown), danach leuchtet die richtige Antwort und eine kurze Erklärung erscheint. Das Quiz läuft als eine Folie von rund 2,5 Minuten. Vor den schwereren Fragen zeigt die Folie kurz „Runde 2“ und wechselt den Look (Orange, Stern „Etwas schwerer“). Die Expertenfrage hat einen eigenen Look (Violett, „Expertenfrage“).
 

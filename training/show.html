@@ -1459,7 +1459,33 @@ var CONFIG = {
   aktionen: []
 };
 /* ======================================== */
+/* Öffnungszeiten und Schließtage aus ../zeiten.json: EINE Quelle für beide TVs (training und physio). Bei Fehler gelten die Werte oben. */
+(function(){try{var x=new XMLHttpRequest();x.open('GET','../zeiten.json?v='+Math.floor(Date.now()/6e5),false);x.send();if(x.status===200||(x.status===0&&x.responseText)){var z=JSON.parse(x.responseText);if(z.hours)CONFIG.hours=z.hours;if(z.closed)CONFIG.closed=z.closed;if(z.special)CONFIG.special=z.special;if(z.vorschauTage)CONFIG.vorschauTage=z.vorschauTage}}catch(e){}})();
+/* Vorschau: Tage in den nächsten CONFIG.vorschauTage Tagen (Standard 14), an denen geschlossen ist oder andere Zeiten gelten. areas = betroffene Bereiche, main = dessen Zeiten angezeigt werden */
+function bvVorschau(areas,main){
+  var n=new Date(),sm=location.search.match(/[?&]sday=(\d+)-(\d+)/);if(sm)n=new Date(n.getFullYear(),+sm[1]-1,+sm[2],12);
+  var W=["So","Mo","Di","Mi","Do","Fr","Sa"],T=CONFIG.vorschauTage||14,out=[];
+  for(var i=0;i<T;i++){
+    var d=new Date(n.getFullYear(),n.getMonth(),n.getDate()+i,12),wd=d.getDay();
+    if(!isSpecialDay(d))continue;
+    var normal=areas.some(function(a){return(CONFIG.hours[a][wd]||[]).length}),offen=areas.some(function(a){return hoursFor(a,d).length});
+    var r=hoursFor(main,d),lbl=p2(d.getDate())+'.'+p2(d.getMonth()+1)+'.';
+    if(!offen){if(normal)out.push({w:W[wd],d:lbl,s:'Geschlossen',x:1});continue}
+    out.push({w:W[wd],d:lbl,s:r.length?r.map(function(q){return q[0].replace(/^0/,'')+'–'+q[1]}).join(', ')+' Uhr':'Geschlossen',x:r.length?0:1});
+  }
+  return out;
+}
 (function(){var c=window.BV_C;if(!c)return;if(c.motto)CONFIG.motto=c.motto;if(c.mottoAlt)CONFIG.mottoAlt=c.mottoAlt;if(c.aktionen)CONFIG.aktionen=c.aktionen;if(c.fakten&&c.fakten.length)window.BV_FACTS=c.fakten})();
+/* Automatische Folie „Demnächst geschlossen“ aus zeiten.json. Tage, die schon auf einer aktiven Öffnungszeiten-Folie von Kilian stehen, werden nicht wiederholt. */
+(function(){
+  var n=new Date(),sm=location.search.match(/[?&]sday=(\d+)-(\d+)/);if(sm)n=new Date(n.getFullYear(),+sm[1]-1,+sm[2],12);
+  var schon={};(CONFIG.aktionen||[]).forEach(function(a){if(!a.oez)return;if(a.bis&&n>new Date(a.bis+'T23:59:59'))return;if(a.von&&n<new Date(a.von+'T00:00:00'))return;a.oez.forEach(function(g){g.k.forEach(function(c){schon[c.d]=1})})});
+  var l=bvVorschau(['physio','training','reception'],'training').filter(function(c){return!schon[c.d]});
+  if(!l.length)return;
+  var zu=l.every(function(c){return c.x}),gr=[];
+  for(var i=0;i<l.length;i+=3)gr.push({g:i?'Außerdem':'Bitte vormerken',k:l.slice(i,i+3)});
+  CONFIG.aktionen=(CONFIG.aktionen||[]).concat([{kicker:'Öffnungszeiten',title:zu?'Demnächst geschlossen':'Geänderte Öffnungszeiten',text:l.map(function(c){return c.w+' '+c.d+' '+c.s}).join(', '),sec:14,lime:false,oez:gr.slice(0,2)}]);
+})();
 
 /* Neu laden ohne schwarzes Bild: in der Huelle (index.html) wird die neue Seite unsichtbar vorgeladen und erst eingeblendet, wenn sie fertig ist */
 window.bvReload=function(){var t=Date.now();if(window._bvRq&&t-window._bvRq<120000)return true;window._bvRq=t;try{if(window.parent&&window.parent!==window){window.parent.postMessage('bv-reload','*');return true}}catch(e){}location.replace(location.pathname+(location.search.replace(/[?&]_=\d+/g,'')||'?')+(location.search.replace(/[?&]_=\d+/g,'')?'&':'')+'_='+t);return false};

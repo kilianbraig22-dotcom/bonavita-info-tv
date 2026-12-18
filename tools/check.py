@@ -38,6 +38,22 @@ for a in c.get('aktionen', []):
     for k in ('von', 'bis'):
         if a.get(k) and not re.fullmatch(r'\d{4}-\d\d-\d\d', a[k]): errs.append(f'Aktion {k} Format: {a[k]}')
 
+# Größe: der Design-Agent soll aufräumen statt anhäufen (Fire TV lädt die ganze Datei)
+if (ROOT/'training/show.html').stat().st_size > 450_000: errs.append('training/show.html größer als 450 KB – erst aufräumen')
+# zeiten.json: eine Quelle für Öffnungszeiten und Schließtage beider TVs
+try:
+    z = json.load(open(ROOT/'zeiten.json', encoding='utf-8'))
+    for k in ('physio', 'training', 'reception'):
+        if set(z['hours'].get(k, {})) != set('0123456'): errs.append(f'zeiten.json: hours.{k} braucht die Tage 0-6')
+    for d in z.get('closed', []) + list(z.get('special', {})):
+        if not re.fullmatch(r'\d{4}-\d\d-\d\d', d): errs.append(f'zeiten.json: Datum {d} nicht JJJJ-MM-TT')
+    # Ersatzwerte in show.html (falls zeiten.json nicht lädt) müssen gleich sein
+    for tv in ('training', 'physio'):
+        m = re.search(r'closed: (\[[^\]]*\])', (ROOT/tv/'show.html').read_text(encoding='utf-8'))
+        if not m or json.loads(m.group(1)) != z.get('closed', []): errs.append(f'{tv}/show.html: Ersatz-Schließtage weichen von zeiten.json ab')
+except Exception as e:
+    errs.append(f'zeiten.json ungültig: {e}')
+
 # Gäste werden gesiezt
 rotierend = [t for k in '0123456' for t in [c.get('motto', {}).get(k, '')] + c.get('mottoAlt', {}).get(k, [])] + c.get('fakten', [])
 alle = rotierend + [a.get(k, '') for a in c.get('aktionen', []) for k in ('title', 'text')]
@@ -153,6 +169,15 @@ with sync_playwright() as p:
             for x in zu: errs.append(f'Kaminmoment {von}: Kamin verdeckt Text – {x}')
         except Exception as e:
             errs.append(f'Kaminmoment {von}: {e}')
+    # Schließtage-Vorschau: beide TVs zeigen kommende Schließtage aus zeiten.json (Testdaten nur für 2026/27)
+    if '2026-12-24' in z.get('closed', []) and '2027-01-06' in z.get('closed', []):
+        for url, muss in ((base.replace('training/', 'physio/') + '?sday=12-18&hold=1&manual=1', '24.12.'), (base + '?sday=12-28&hold=1&manual=1', '06.01.')):
+            try:
+                pg.goto(url, wait_until='load'); pg.wait_for_timeout(500)
+                t = pg.evaluate("[...document.querySelectorAll('.slide')].map(s=>s.textContent).filter(t=>/Demnächst geschlossen|Geänderte Öffnungszeiten/.test(t)).join(' ')")
+                if muss not in t: errs.append(f'Schließtage-Vorschau fehlt ({url.split("/")[-2]}, {muss})')
+            except Exception as e:
+                errs.append(f'Schließtage-Vorschau: {e}')
     # Wartebereich-TV: Spruch der Titelfolie darf im Winter nicht im Schnee verschwinden
     try:
         pg.goto(base.replace('training/', 'physio/') + '?sday=12-14&season=xm&hw=0&hold=1&manual=1', wait_until='load')

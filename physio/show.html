@@ -982,6 +982,22 @@ var CONFIG = {
   aktionen: []
 };
 /* ======================================== */
+/* Öffnungszeiten und Schließtage aus ../zeiten.json: EINE Quelle für beide TVs (training und physio). Bei Fehler gelten die Werte oben. */
+(function(){try{var x=new XMLHttpRequest();x.open('GET','../zeiten.json?v='+Math.floor(Date.now()/6e5),false);x.send();if(x.status===200||(x.status===0&&x.responseText)){var z=JSON.parse(x.responseText);if(z.hours)CONFIG.hours=z.hours;if(z.closed)CONFIG.closed=z.closed;if(z.special)CONFIG.special=z.special;if(z.vorschauTage)CONFIG.vorschauTage=z.vorschauTage}}catch(e){}})();
+/* Vorschau: Tage in den nächsten CONFIG.vorschauTage Tagen (Standard 14), an denen geschlossen ist oder andere Zeiten gelten. areas = betroffene Bereiche, main = dessen Zeiten angezeigt werden */
+function bvVorschau(areas,main){
+  var n=new Date(),sm=location.search.match(/[?&]sday=(\d+)-(\d+)/);if(sm)n=new Date(n.getFullYear(),+sm[1]-1,+sm[2],12);
+  var W=["So","Mo","Di","Mi","Do","Fr","Sa"],T=CONFIG.vorschauTage||14,out=[];
+  for(var i=0;i<T;i++){
+    var d=new Date(n.getFullYear(),n.getMonth(),n.getDate()+i,12),wd=d.getDay();
+    if(!isSpecialDay(d))continue;
+    var normal=areas.some(function(a){return(CONFIG.hours[a][wd]||[]).length}),offen=areas.some(function(a){return hoursFor(a,d).length});
+    var r=hoursFor(main,d),lbl=p2(d.getDate())+'.'+p2(d.getMonth()+1)+'.';
+    if(!offen){if(normal)out.push({w:W[wd],d:lbl,s:'Geschlossen',x:1});continue}
+    out.push({w:W[wd],d:lbl,s:r.length?r.map(function(q){return q[0].replace(/^0/,'')+'–'+q[1]}).join(', ')+' Uhr':'Geschlossen',x:r.length?0:1});
+  }
+  return out;
+}
 
 var DAYS=["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
 var stage=document.getElementById('stage');
@@ -1067,6 +1083,14 @@ function tick(){
     h+='<i style="--x:'+x+'px;--k:'+i+';width:'+sz+'px;height:'+sz+'px;top:'+y+'px;margin-left:'+(-sz/2)+'px"></i>';
   }
   sc.innerHTML=h;
+  /* Automatische Folie „Demnächst geschlossen“ aus zeiten.json (Physiotherapie) */
+  (function(){
+    var l=bvVorschau(['physio'],'physio');if(!l.length)return;
+    var zu=l.filter(function(c){return c.x}).map(function(c){return c.w+' '+c.d}),an=l.filter(function(c){return!c.x}).map(function(c){return c.w+' '+c.d+' '+c.s});
+    function und(a){return a.length>1?a.slice(0,-1).join(', ')+' und '+a[a.length-1]:a[0]}
+    var t=(zu.length?'Die Physiotherapie ist geschlossen am '+und(zu):'')+(an.length?(zu.length?' ':'')+'Geänderte Zeiten: '+an.join(', ')+'.':'');
+    CONFIG.aktionen=CONFIG.aktionen.concat([{kicker:'Öffnungszeiten',title:zu.length?'Demnächst geschlossen':'Geänderte Öffnungszeiten',text:t,sec:14}]);
+  })();
   var before=document.getElementById('s-weiter');
   CONFIG.aktionen.forEach(function(a){
     var s=document.createElement('section');s.className='slide';s.dataset.sec=a.sec||14;

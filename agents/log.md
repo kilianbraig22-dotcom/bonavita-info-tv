@@ -54,3 +54,4 @@
 - 2026-12-18 Quiz: 18.12. war vorhanden, 19.12. neu (Oberarmknochen, Theraband, Butter, Riechen, Skyr, Iris, Beinbeuger, Muskelfasertypen). Abgelaufenes Quiz 17.12. entfernt. Check grün.
 - 2026-12-18 Quiz 19.12. auf Kilians Rückmeldung («Fragen beantworten sich fast von selber») neu geschrieben: Menisken, Glukose, Mehrgelenkübung, Vitamin C in Paprika, Ellennerv, glykämischer Index, Kraftausdauer, Cortisol. Check grün.
 - 2026-12-18 Quiz-Regel ergänzt (agents/quiz.md): Frage darf Antwort nicht verraten, etwas anspruchsvoller, Aufteilung unverändert.
+- 2026-12-18 Auf Kilians Wunsch umgebaut: Öffnungszeiten/Schließtage für beide TVs nur noch in zeiten.json, automatische Folie „Demnächst geschlossen“ auf Training- und Wartebereich-TV (zeigt u. a. den 6.1.), Agenten ohne Ketten zu festen Zeiten, offene Punkte in agents/offen.md, Wochenbericht im Redakteur, Design Mo/Mi/Fr mit Aufräum-Regel. Check um zeiten.json, Vorschau und Größenlimit ergänzt. Check grün.
