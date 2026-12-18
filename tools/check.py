@@ -102,6 +102,10 @@ with sync_playwright() as p:
                 # 15-Sekunden-Takt darf keine Folie neu einhängen (sonst verschwindet ihr Inhalt kurz und blendet neu ein)
                 neu = pg.evaluate("()=>{const m=new MutationObserver(()=>{});m.observe(document.body,{childList:true,subtree:true});tick();const n=m.takeRecords().reduce((a,r)=>a+[...r.removedNodes].filter(e=>e.classList&&e.classList.contains('slide')).length,0);m.disconnect();return n}")
                 if neu: errs.append(f'{day}{" TV" if tv else ""}: tick() hängt {neu} Folie(n) neu ein – sichtbare Folie wird kurz leer')
+                # Außerhalb von Halloween keine Halloween-Figuren laden (Fire TV: Speicher), außerhalb vom Herbst keine Herbstfiguren
+                if day in ('12-24', '01-05'):
+                    zuviel = pg.evaluate("[...document.querySelectorAll('img.skel[src]:not(.xm-sk)')].map(e=>e.getAttribute('src'))")
+                    if zuviel: errs.append(f'{day}: {len(zuviel)} Saisonbilder außerhalb ihrer Saison geladen, z. B. {zuviel[0]}')
                 if shots and not tv and day in ('11-19','11-29','12-06','12-24'):
                     pg.wait_for_timeout(2500)
                     pg.screenshot(path=str(shots/f'{day}.png'))
