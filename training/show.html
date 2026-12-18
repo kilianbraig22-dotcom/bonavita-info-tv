@@ -1003,6 +1003,8 @@ html.tv .sdice{opacity:1}html.tv .sdice path{animation:none;stroke-dashoffset:0;
 @keyframes aurays{0%{opacity:0}30%{opacity:1}70%{opacity:1}100%{opacity:0}}
 @keyframes aubolt{0%{opacity:.7}15%{opacity:0}30%{opacity:.45}100%{opacity:0}}
 @keyframes sdgust{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(1000px,-60px) rotate(calc(var(--r)*.5))}100%{transform:translate(var(--dx),40px) rotate(var(--r))}}
+/* Fire TV: Animationen auf nicht sichtbaren Folien anhalten (spart Grafikleistung; die aktive Folie läuft normal) */
+.slide:not(.active),.slide:not(.active) *,.slide:not(.active) ::before,.slide:not(.active) ::after{animation-play-state:paused!important}
 </style>
 
 <div id="stage">
@@ -2320,8 +2322,8 @@ try{if(navigator.wakeLock)navigator.wakeLock.request('screen').catch(function(){
   get();setInterval(function(){if(!lock)get()},60000);
 })();
 
-// Auto-Update: alle 5 Min. prüfen, ob die Seite auf dem Server geändert wurde -> dann neu laden
-(function(){var last=null;function chk(){fetch(location.pathname+'?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){var h=t.length+':'+t.slice(0,400)+t.slice(-400);if(last!==null&&h!==last){if(window.parent===window)location.reload();else window.bvReload();}last=h;}).catch(function(){});}
+// Auto-Update: jede Minute nur die Kopfzeile (ETag) abfragen statt der ganzen Datei; hat sich die Seite geändert -> neu laden
+(function(){var last=null;function chk(){fetch(location.pathname+'?_='+Date.now(),{method:'HEAD',cache:'no-store'}).then(function(r){var h=r.ok&&(r.headers.get('etag')||r.headers.get('last-modified'));if(h)return h;return fetch(location.pathname+'?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){return t.length+':'+t.slice(0,400)+t.slice(-400)})}).then(function(h){if(last!==null&&h!==last){if(window.parent===window)location.reload();else window.bvReload();}last=h;}).catch(function(){});}
 chk();setInterval(chk,60000);})();
 /* Bereit: Buehne einblenden, Huelle informieren */
 document.documentElement.classList.add('rdy');
