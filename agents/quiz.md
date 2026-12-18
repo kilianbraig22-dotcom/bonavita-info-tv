@@ -13,6 +13,7 @@ Ziel: Jeden Tag ein neues Quiz mit 8 Fragen auf dem Info-TV: zuerst 4 leichte, d
    - `e` Erklärung höchstens 200 Zeichen, sachlich, ein bis zwei Sätze.
 4. Inhaltliche Regeln:
    - Frage 1–4 leicht (Alltagswissen). Frage 5–7 nur etwas schwerer, ohne Fachwörter wie Mitochondrien oder Glykogen (z. B. Trizeps, Schienbein, fettlösliche Vitamine). Frage 8 darf ein Fachbegriff sein (z. B. Osteoblasten, exzentrisch). Alles für Gäste einer Physiotherapie- und Trainingspraxis verständlich. Nur allgemein anerkanntes Wissen, Zahlen nur, wenn sie sicher stimmen (im Zweifel Frage umbauen).
+   - **Anspruch (Wunsch von Kilian):** Die Frage darf die Antwort nicht verraten. Kein Wort der richtigen Antwort steckt in der Frage (nicht „Welches elastische Band …?“ → Theraband, nicht „Welcher Knochen liegt im Oberarm?“ → Oberarmknochen). Falsche Antworten müssen plausibel sein, sodass man kurz nachdenken muss. Insgesamt etwas anspruchsvoller als reines Alltagswissen, aber weiter nur sicheres Wissen. Aufteilung 4 leicht, 3 mittel, 1 Experte bleibt.
    - Keine Diagnosen, keine Heilversprechen, keine Therapie- oder Dosierungsempfehlungen, keine Produktwerbung.
    - Sie-Form. Deutsch, kurz, freundlich.
    - **Nie** Aufwärmen/Warm-up als Thema (Wunsch von Kilian).
