@@ -139,3 +139,11 @@
 2026-12-18 Training: Was bedeutet beim Krafttraining das „Volumen“?
 2026-12-18 Ernährung: Welches Vitamin steckt besonders reichlich in Pflanzenölen?
 2026-12-18 Medizin: Wie heißt die Hüftpfanne in der Fachsprache?
+2026-12-19 Medizin: Welcher Knochen liegt im Oberarm?
+2026-12-19 Training: Welches Trainingsmittel ist ein elastisches Band für Kraftübungen?
+2026-12-19 Ernährung: Woraus wird Butter hergestellt?
+2026-12-19 Medizin: Welchen Sinn nutzen Sie mit der Nase?
+2026-12-19 Ernährung: Aus welchem Land stammt das Milchprodukt Skyr?
+2026-12-19 Medizin: Wie heißt der farbige Teil des Auges?
+2026-12-19 Training: Welche Muskeln liegen an der Rückseite des Oberschenkels?
+2026-12-19 Training: Welche Muskelfasern sind vor allem für Ausdauer zuständig?

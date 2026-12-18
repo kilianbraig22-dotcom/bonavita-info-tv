@@ -51,3 +51,4 @@
 - 2026-12-15 Wunsch Kilian: eigene Adresse für das Quiz von morgen: tv.bonavita-physiofit.de/quiz/morgen/ (wie /quiz/, zeigt immer das Quiz des Folgetags; am 31.12. noch nicht für den 1.1. ausgelegt). Check grün.
 - 2026-12-16 Quiz: 16.12. war vorhanden, 17.12. neu (Knochen der Hand, Tofu, Kettlebell, Rückenmark, Bulgur, Split-Training, Kugelgelenk, Einwiederholungsmaximum). Abgelaufenes Quiz 15.12. entfernt. Check grün.
 - 2026-12-17 Quiz: 17.12. war vorhanden, 18.12. neu (Gleichgewichtsorgan, Sauerkraut, Nordic Walking, Hummus, Sitzbein, Trainingsvolumen, Vitamin E, Hüftpfanne). Abgelaufenes Quiz 16.12. entfernt. Check grün.
+- 2026-12-18 Quiz: 18.12. war vorhanden, 19.12. neu (Oberarmknochen, Theraband, Butter, Riechen, Skyr, Iris, Beinbeuger, Muskelfasertypen). Abgelaufenes Quiz 17.12. entfernt. Check grün.

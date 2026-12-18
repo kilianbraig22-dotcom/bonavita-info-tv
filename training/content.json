@@ -349,109 +349,6 @@
       "lime": false
     },
     {
-      "von": "2026-12-17",
-      "bis": "2026-12-17",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Wo finden Sie die meisten Knochen?",
-          "o": [
-            "In einer Hand",
-            "Im Oberarm",
-            "Im Oberschenkel"
-          ],
-          "r": 0,
-          "e": "Eine Hand hat 27 Knochen. Oberarm und Oberschenkel haben jeweils nur einen."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Woraus wird klassischer Tofu hergestellt?",
-          "o": [
-            "Aus Kartoffeln",
-            "Aus Milch",
-            "Aus Sojabohnen"
-          ],
-          "r": 2,
-          "e": "Für Tofu wird Sojamilch zum Gerinnen gebracht und die feste Masse gepresst."
-        },
-        {
-          "k": "Training",
-          "f": "Wie heißt das kugelförmige Trainingsgewicht mit Griff?",
-          "o": [
-            "Langhantel",
-            "Kettlebell",
-            "Therapieband"
-          ],
-          "r": 1,
-          "e": "Die Kettlebell heißt auf Deutsch auch Kugelhantel. Ihr Schwerpunkt liegt außerhalb des Griffs."
-        },
-        {
-          "k": "Medizin",
-          "f": "Was verläuft gut geschützt im Inneren der Wirbelsäule?",
-          "o": [
-            "Die Luftröhre",
-            "Die Speiseröhre",
-            "Das Rückenmark"
-          ],
-          "r": 2,
-          "e": "Das Rückenmark liegt im Wirbelkanal. Es leitet Signale zwischen Gehirn und Körper."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Aus welchem Getreide wird Bulgur hergestellt?",
-          "o": [
-            "Aus Weizen",
-            "Aus Reis",
-            "Aus Mais"
-          ],
-          "r": 0,
-          "e": "Für Bulgur werden Weizenkörner vorgegart, getrocknet und zerkleinert.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Was bedeutet Split-Training?",
-          "o": [
-            "Training nur im Spagat",
-            "Muskelgruppen auf Tage verteilen",
-            "Training ganz ohne Pausen"
-          ],
-          "r": 1,
-          "e": "Beim Split-Training kommen an verschiedenen Tagen verschiedene Muskelgruppen an die Reihe.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welches dieser Gelenke ist ein Kugelgelenk?",
-          "o": [
-            "Kniegelenk",
-            "Oberes Sprunggelenk",
-            "Hüftgelenk"
-          ],
-          "r": 2,
-          "e": "Im Hüftgelenk sitzt der runde Kopf des Oberschenkelknochens in der Hüftpfanne.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Wie heißt das Gewicht, das Sie genau einmal sauber bewegen können?",
-          "o": [
-            "Einwiederholungsmaximum",
-            "Grundumsatz",
-            "Herzminutenvolumen"
-          ],
-          "r": 0,
-          "e": "Das Einwiederholungsmaximum, kurz 1RM, dient in der Trainingslehre als Maß für die Maximalkraft.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
       "von": "2026-12-18",
       "bis": "2026-12-18",
       "kicker": "Quiz des Tages",
@@ -550,6 +447,109 @@
           ],
           "r": 0,
           "e": "Das Acetabulum ist die Pfanne am Becken, in der der Kopf des Oberschenkelknochens sitzt.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2026-12-19",
+      "bis": "2026-12-19",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Welcher Knochen liegt im Oberarm?",
+          "o": [
+            "Schlüsselbein",
+            "Oberarmknochen",
+            "Speiche"
+          ],
+          "r": 1,
+          "e": "Der Oberarmknochen (Humerus) reicht vom Schultergelenk bis zum Ellenbogen."
+        },
+        {
+          "k": "Training",
+          "f": "Welches Trainingsmittel ist ein elastisches Band für Kraftübungen?",
+          "o": [
+            "Theraband",
+            "Sprungseil",
+            "Gymnastikball"
+          ],
+          "r": 0,
+          "e": "Das Theraband liefert einen dehnbaren Widerstand, mit dem sich viele Muskeln trainieren lassen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Woraus wird Butter hergestellt?",
+          "o": [
+            "Aus Sojabohnen",
+            "Aus Eiklar",
+            "Aus dem Rahm der Milch"
+          ],
+          "r": 2,
+          "e": "Butter entsteht durch Schlagen von Sahne (Rahm) und besteht überwiegend aus Milchfett."
+        },
+        {
+          "k": "Medizin",
+          "f": "Welchen Sinn nutzen Sie mit der Nase?",
+          "o": [
+            "Riechen",
+            "Hören",
+            "Sehen"
+          ],
+          "r": 0,
+          "e": "Die Riechschleimhaut in der Nase nimmt Duftstoffe aus der Luft wahr."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Aus welchem Land stammt das Milchprodukt Skyr?",
+          "o": [
+            "Schweden",
+            "Finnland",
+            "Island"
+          ],
+          "r": 2,
+          "e": "Skyr kommt aus Island. Er ähnelt Quark und enthält verhältnismäßig viel Eiweiß.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt der farbige Teil des Auges?",
+          "o": [
+            "Hornhaut",
+            "Iris",
+            "Netzhaut"
+          ],
+          "r": 1,
+          "e": "Die Iris (Regenbogenhaut) gibt dem Auge seine Farbe und regelt über die Pupille den Lichteinfall.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Welche Muskeln liegen an der Rückseite des Oberschenkels?",
+          "o": [
+            "Quadrizeps",
+            "Wadenmuskeln",
+            "Beinbeuger"
+          ],
+          "r": 2,
+          "e": "Die Beinbeuger an der Oberschenkelrückseite beugen das Knie und strecken die Hüfte.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Welche Muskelfasern sind vor allem für Ausdauer zuständig?",
+          "o": [
+            "Schnelle Fasern (Typ II)",
+            "Langsame Fasern (Typ I)",
+            "Bindegewebsfasern"
+          ],
+          "r": 1,
+          "e": "Langsame Typ-I-Fasern ermüden spät und tragen vor allem Ausdauerleistungen.",
           "stufe": 3
         }
       ]
