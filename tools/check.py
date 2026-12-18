@@ -37,6 +37,19 @@ for a in c.get('aktionen', []):
                 if len(q.get('e', '')) > 200 or not q.get('e'): errs.append(f"Quiz Erklärung fehlt/zu lang: {q.get('f','')[:40]}")
                 if q.get('k') not in ('Medizin', 'Ernährung', 'Training'): errs.append(f"Quiz Kategorie ungültig: {q.get('k')}")
                 if re.search(r'aufw[äa]rm|warm-?up', json.dumps(q, ensure_ascii=False), re.I): errs.append('Quiz: Aufwärmen ist tabu')
+    for m in a.get('mitmachen') or []:
+        typ, f = m.get('typ'), m.get('f', '')
+        if typ not in ('mythos', 'schaetzen', 'muskel'): errs.append(f"Mitmachen {a.get('von')}: typ ungültig: {typ}")
+        if m.get('k') not in ('Medizin', 'Ernährung', 'Training'): errs.append(f"Mitmachen Kategorie ungültig: {m.get('k')}")
+        if not f or len(f) > 90: errs.append(f"Mitmachen Frage/Aussage fehlt oder zu lang: {f[:40]}")
+        if not m.get('e') or len(m['e']) > 200: errs.append(f"Mitmachen Erklärung fehlt/zu lang: {f[:40]}")
+        if typ == 'mythos' and not isinstance(m.get('fakt'), bool): errs.append(f"Mitmachen Mythos braucht fakt true/false: {f[:40]}")
+        if typ == 'schaetzen' and (not m.get('a') or len(m['a']) > 22): errs.append(f"Mitmachen Schätzantwort fehlt/zu lang (max 22): {f[:40]}")
+        if typ == 'muskel':
+            if m.get('m') not in ('deltamuskel','brustmuskel','bauchmuskel','bizeps','quadrizeps','schienbeinmuskel','trapezmuskel','latissimus','trizeps','gesaessmuskel','beinbeuger','wadenmuskel'): errs.append(f"Mitmachen Muskel unbekannt: {m.get('m')}")
+            if not 2 <= len(m.get('o', [])) <= 3 or any(len(x) > 40 for x in m.get('o', [])) or m.get('r') not in range(len(m.get('o', []))): errs.append(f"Mitmachen Muskel-Optionen/r ungültig: {m.get('m')}")
+        if re.search(r'aufw[äa]rm|warm-?up', json.dumps(m, ensure_ascii=False), re.I): errs.append('Mitmachen: Aufwärmen ist tabu')
+        if re.search(r'\b(du|dich|dir|dein\w*)\b', json.dumps(m, ensure_ascii=False), re.I): errs.append(f'Mitmachen: Du-Form: {f[:40]}')
     for k in ('von', 'bis'):
         if a.get(k) and not re.fullmatch(r'\d{4}-\d\d-\d\d', a[k]): errs.append(f'Aktion {k} Format: {a[k]}')
 
@@ -192,6 +205,14 @@ with sync_playwright() as p:
             if n != 1: errs.append(f"Wartebereich-TV {a['von']}: Quiz-Folie fehlt ({n})")
         except Exception as e:
             errs.append(f'Wartebereich-TV Quiz: {e}')
+    # Mitmach-Folie: auf beiden TVs vorhanden, wenn es für den Tag Inhalte gibt
+    for a in [a for a in c.get('aktionen', []) if a.get('mitmachen') and a.get('von')][:1]:
+        for tv in ('training', 'physio'):
+            try:
+                pg.goto(base.replace('training/', tv + '/') + f"?sday={a['von'][5:]}&hold=1&manual=1", wait_until='load'); pg.wait_for_timeout(500)
+                if pg.evaluate("document.querySelectorAll('.slide.mm').length") != 1: errs.append(f"{tv} {a['von']}: Mitmach-Folie fehlt")
+            except Exception as e:
+                errs.append(f'Mitmach-Folie {tv}: {e}')
     # Wartebereich-TV: Spruch der Titelfolie darf im Winter nicht im Schnee verschwinden
     try:
         pg.goto(base.replace('training/', 'physio/') + '?sday=12-14&season=xm&hw=0&hold=1&manual=1', wait_until='load')

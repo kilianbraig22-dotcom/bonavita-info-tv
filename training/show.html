@@ -1431,6 +1431,7 @@ html.tv .sdice{opacity:1}html.tv .sdice path{animation:none;stroke-dashoffset:0;
   </section>
 </div>
 
+<script src="../mitmachen.js"></script>
 <script>
 /* ===== Inhalte aus content.json (von den Agenten gepflegt; bei Fehler gelten die Werte darunter) ===== */
 (function(){try{var x=new XMLHttpRequest();x.open('GET','content.json?v='+Math.floor(Date.now()/6e5),false);x.send();if(x.status===200||(x.status===0&&x.responseText)){window.BV_C=JSON.parse(x.responseText)}}catch(e){}})();
@@ -1638,6 +1639,7 @@ function tick(){
     s.appendChild(k);s.appendChild(h2);s.appendChild(t);var tm=(a.kicker||'').match(/^Türchen (\d+)/);if(tm){var dr=document.createElement('div');dr.className='tdoor';dr.innerHTML='<i class="l"></i><i class="r"></i><b>'+tm[1]+'</b>';s.appendChild(dr)}if(a.quiz&&a.quiz.length){buildQuiz(s,a,k,h2,t)}
     if(a.oez){s.classList.add('oez');t.style.display='none';var oz=document.createElement('div');oz.className='oz';var ni=0;oz.innerHTML=a.oez.map(function(g){return '<div class="ozg rv" style="--i:'+(ni++)+'"><div class="ozh"><i></i>'+g.g+'<i></i></div><div class="ozr">'+g.k.map(function(c){return '<div class="ozc '+(c.x?'x':'o')+'"><em>'+c.w+'</em><b>'+c.d+'</b><span>'+c.s+'</span></div>'}).join('')+'</div></div>'}).join('');s.appendChild(oz)}
     if(/^Kamin/.test(a.kicker||'')){s.classList.add('kam');var kf=document.createElement('div');kf.className='kamf';kf.innerHTML=KAMIN;s.appendChild(kf)}
+    if(a.mitmachen&&a.mitmachen.length&&window.bvMitmachen){bvMitmachen(s,a.mitmachen,k,h2,t);var al=before.parentNode.querySelectorAll('.slide');before.parentNode.insertBefore(s,al[Math.floor(al.length/2)]);return}
     before.parentNode.insertBefore(s,before);
   });
 })();

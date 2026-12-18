@@ -151,3 +151,15 @@
 2026-12-18 Ernährung: Welcher Zucker steckt von Natur aus in Milch? (Wartebereich)
 2026-12-19 Ernährung: Welcher Stoff wird in Deutschland häufig dem Speisesalz zugesetzt? (Wartebereich)
 2026-12-19 Medizin: Wie heißt der rote Blutfarbstoff, an den sich Sauerstoff bindet? (Wartebereich)
+2026-12-18 Mitmachen Mythos: Dehnen vor dem Sport verhindert Muskelkater.
+2026-12-18 Mitmachen Schätzen: Wie viele Skelettmuskeln hat der Mensch ungefähr?
+2026-12-18 Mitmachen Muskel: Bizeps
+2026-12-18 Mitmachen Mythos: Wer abends Kohlenhydrate isst, nimmt automatisch zu.
+2026-12-18 Mitmachen Schätzen: Wie oft schlägt ein Herz an einem Tag ungefähr?
+2026-12-18 Mitmachen Muskel: Großer Gesäßmuskel
+2026-12-19 Mitmachen Mythos: Fingerknacken verursacht Arthrose.
+2026-12-19 Mitmachen Schätzen: Wie oft atmet ein Erwachsener in Ruhe pro Minute?
+2026-12-19 Mitmachen Muskel: Quadrizeps
+2026-12-19 Mitmachen Mythos: Muskeln wachsen vor allem in der Erholung nach dem Training.
+2026-12-19 Mitmachen Schätzen: Wie viel Speichel bildet ein Mensch am Tag ungefähr?
+2026-12-19 Mitmachen Muskel: Trapezmuskel

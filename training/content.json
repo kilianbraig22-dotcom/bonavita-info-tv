@@ -798,6 +798,136 @@
           ]
         }
       ]
+    },
+    {
+      "von": "2026-12-18",
+      "bis": "2026-12-18",
+      "kicker": "Mitmachen",
+      "title": "Mitmachen",
+      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
+      "sec": 24,
+      "lime": false,
+      "mitmachen": [
+        {
+          "typ": "mythos",
+          "k": "Training",
+          "f": "Dehnen vor dem Sport verhindert Muskelkater.",
+          "fakt": false,
+          "e": "Studien zeigen: Dehnen verringert Muskelkater kaum. Er entsteht durch feine Verletzungen in ungewohnt belasteten Muskeln."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie viele Skelettmuskeln hat der Mensch ungefähr?",
+          "a": "Rund 650",
+          "e": "Je nach Zählweise sind es etwa 650. Zusammen machen sie bei Erwachsenen rund 30 bis 40 Prozent des Körpergewichts aus."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "bizeps",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Trizeps",
+            "Bizeps",
+            "Deltamuskel"
+          ],
+          "r": 1,
+          "e": "Der Bizeps beugt den Ellenbogen und dreht den Unterarm nach außen."
+        },
+        {
+          "typ": "mythos",
+          "k": "Ernährung",
+          "f": "Wer abends Kohlenhydrate isst, nimmt automatisch zu.",
+          "fakt": false,
+          "e": "Entscheidend ist, wie viel Energie Sie über den ganzen Tag aufnehmen und verbrauchen, nicht die Uhrzeit."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie oft schlägt ein Herz an einem Tag ungefähr?",
+          "a": "Rund 100.000-mal",
+          "e": "Bei etwa 70 Schlägen pro Minute sind das rund 100.000 Herzschläge am Tag."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "gesaessmuskel",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Großer Gesäßmuskel",
+            "Beinbeuger",
+            "Rückenstrecker"
+          ],
+          "r": 0,
+          "e": "Der große Gesäßmuskel streckt die Hüfte, etwa beim Aufstehen und beim Treppensteigen."
+        }
+      ]
+    },
+    {
+      "von": "2026-12-19",
+      "bis": "2026-12-19",
+      "kicker": "Mitmachen",
+      "title": "Mitmachen",
+      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
+      "sec": 24,
+      "lime": false,
+      "mitmachen": [
+        {
+          "typ": "mythos",
+          "k": "Medizin",
+          "f": "Fingerknacken verursacht Arthrose.",
+          "fakt": false,
+          "e": "Untersuchungen fanden keinen Zusammenhang. Das Knacken entsteht durch Gasbläschen in der Gelenkflüssigkeit."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie oft atmet ein Erwachsener in Ruhe pro Minute?",
+          "a": "12- bis 18-mal",
+          "e": "In Ruhe atmen Erwachsene etwa 12- bis 18-mal pro Minute, bei Belastung deutlich öfter."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "quadrizeps",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Quadrizeps",
+            "Schneidermuskel",
+            "Schienbeinmuskel"
+          ],
+          "r": 0,
+          "e": "Der vierköpfige Oberschenkelmuskel streckt das Knie, zum Beispiel beim Aufstehen."
+        },
+        {
+          "typ": "mythos",
+          "k": "Training",
+          "f": "Muskeln wachsen vor allem in der Erholung nach dem Training.",
+          "fakt": true,
+          "e": "Das Training setzt den Reiz, aufgebaut wird in den Pausen danach. Ausreichend Schlaf und Eiweiß unterstützen das."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Ernährung",
+          "f": "Wie viel Speichel bildet ein Mensch am Tag ungefähr?",
+          "a": "0,5 bis 1,5 Liter",
+          "e": "Speichel befeuchtet die Nahrung und beginnt schon im Mund mit der Verdauung von Stärke."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "trapezmuskel",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Breiter Rückenmuskel",
+            "Deltamuskel",
+            "Trapezmuskel"
+          ],
+          "r": 2,
+          "e": "Der Trapezmuskel bewegt und stabilisiert die Schulterblätter, etwa beim Hochziehen der Schultern."
+        }
+      ]
     }
   ],
   "themenwoche": null

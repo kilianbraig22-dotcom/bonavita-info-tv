@@ -11,7 +11,7 @@ Alle laufen als geplante Aufgaben im Claude-Projekt „Info tv“, jede in einer
 ## Zeitplan (Europe/Berlin)
 | Agent | Wann | Datei | Darf auf main pushen? |
 |---|---|---|---|
-| Quiz-Agent | täglich 4:41 | quiz.md | ja, nur Quiz-Einträge, nach grünem Check |
+| Quiz-Agent | täglich 4:41 | quiz.md | ja, nur Quiz- und Mitmach-Einträge, nach grünem Check |
 | Wetter-Tipps | täglich 5:23 | wetter.md | ja, nur Wetter-Tipp, nach grünem Check |
 | Design-Agent | Mo, Mi, Fr 5:07 | design.md | ja, nur Design, nach grünem Check |
 | Prüf-Agent | täglich 5:51 und 22:51 | waechter.md | ja: Texte, Darstellungsfehler, Reverts von Agent-Commits |

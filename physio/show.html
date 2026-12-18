@@ -982,6 +982,7 @@ tr.today td.closed{color:var(--d1)}
   </section>
 </div>
 
+<script src="../mitmachen.js"></script>
 <script>
 /* ===== Einstellungen: hier anpassen ===== */
 var CONFIG = {
@@ -1123,10 +1124,12 @@ function tick(){
     var c=null;try{var x=new XMLHttpRequest();x.open('GET','../training/content.json?v='+Math.floor(Date.now()/6e5),false);x.send();if(x.status===200||(x.status===0&&x.responseText))c=JSON.parse(x.responseText)}catch(e){}
     if(!c||!c.aktionen)return;
     var n=new Date(),sm=location.search.match(/[?&]sday=(\d+)-(\d+)/);if(sm)n=new Date(n.getFullYear(),+sm[1]-1,+sm[2],12);
-    var a=c.aktionen.filter(function(a){return a.quiz&&(!a.von||n>=new Date(a.von+'T00:00:00'))&&(!a.bis||n<=new Date(a.bis+'T23:59:59'))})[0];if(!a)return;
-    var q=(a.quizPhysio&&a.quizPhysio.length?a.quizPhysio:a.quiz).filter(function(f){return f.k!=='Training'});
-    if(q.length<4)return;
-    CONFIG.aktionen=CONFIG.aktionen.concat([{kicker:'Quiz des Tages',title:'Quiz des Tages',text:'',quiz:q}]);
+    var a=c.aktionen.filter(function(a){return a.quiz&&(!a.von||n>=new Date(a.von+'T00:00:00'))&&(!a.bis||n<=new Date(a.bis+'T23:59:59'))})[0];
+    var q=a?(a.quizPhysio&&a.quizPhysio.length?a.quizPhysio:a.quiz).filter(function(f){return f.k!=='Training'}):[];
+    if(q.length>=4)CONFIG.aktionen=CONFIG.aktionen.concat([{kicker:'Quiz des Tages',title:'Quiz des Tages',text:'',quiz:q}]);
+    var mm=c.aktionen.filter(function(a){return a.mitmachen&&(!a.von||n>=new Date(a.von+'T00:00:00'))&&(!a.bis||n<=new Date(a.bis+'T23:59:59'))})[0];
+    var mi=mm?mm.mitmachen.filter(function(x){return x.k!=='Training'}):[];
+    if(mi.length)CONFIG.aktionen=CONFIG.aktionen.concat([{kicker:'Mitmachen',title:'Mitmachen',text:'',mitmachen:mi}]);
   })();
   function buildQuiz(s,a,k,h2,t){
     var Q=a.quiz,N=Q.length,TH=10,RV=6,IN=4,OUT=5,BR=4,L='ABC',H=Q.filter(function(q){return q.stufe>=2}).length,X=Q.filter(function(q){return q.stufe===3}).length;s.classList.add('qz2');s.setAttribute('data-nofx','1');s.setAttribute('data-bodenfrei','1');s.dataset.sec=IN+N*(TH+RV)+OUT+(H&&H<N?BR:0);
@@ -1154,7 +1157,9 @@ function tick(){
     var k=document.createElement('p');k.className='kicker rv';k.textContent=a.kicker||'Aktion';
     var h2=document.createElement('h2');h2.className='rv';h2.textContent=a.title;
     var t=document.createElement('p');t.className='lead rv';t.textContent=a.text||'';
-    s.appendChild(k);s.appendChild(h2);s.appendChild(t);if(a.quiz&&a.quiz.length)buildQuiz(s,a,k,h2,t);before.parentNode.insertBefore(s,before);
+    s.appendChild(k);s.appendChild(h2);s.appendChild(t);if(a.quiz&&a.quiz.length)buildQuiz(s,a,k,h2,t);
+    if(a.mitmachen&&a.mitmachen.length&&window.bvMitmachen){bvMitmachen(s,a.mitmachen,k,h2,t);var al=before.parentNode.querySelectorAll('.slide');before.parentNode.insertBefore(s,al[Math.floor(al.length/2)]);return}
+    before.parentNode.insertBefore(s,before);
   });
 })();
 buildWeek();tick();setInterval(tick,15000);
