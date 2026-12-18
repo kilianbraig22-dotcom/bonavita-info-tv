@@ -462,94 +462,94 @@
       "quiz": [
         {
           "k": "Medizin",
-          "f": "Welcher Knochen liegt im Oberarm?",
+          "f": "Welches Gelenk enthält die beiden Menisken?",
           "o": [
-            "Schlüsselbein",
-            "Oberarmknochen",
-            "Speiche"
+            "Ellenbogen",
+            "Knie",
+            "Handgelenk"
           ],
           "r": 1,
-          "e": "Der Oberarmknochen (Humerus) reicht vom Schultergelenk bis zum Ellenbogen."
-        },
-        {
-          "k": "Training",
-          "f": "Welches Trainingsmittel ist ein elastisches Band für Kraftübungen?",
-          "o": [
-            "Theraband",
-            "Sprungseil",
-            "Gymnastikball"
-          ],
-          "r": 0,
-          "e": "Das Theraband liefert einen dehnbaren Widerstand, mit dem sich viele Muskeln trainieren lassen."
+          "e": "Die Menisken sind Knorpelscheiben im Kniegelenk. Sie verteilen den Druck und dämpfen Stöße."
         },
         {
           "k": "Ernährung",
-          "f": "Woraus wird Butter hergestellt?",
+          "f": "Wie heißt Traubenzucker in der Fachsprache?",
           "o": [
-            "Aus Sojabohnen",
-            "Aus Eiklar",
-            "Aus dem Rahm der Milch"
-          ],
-          "r": 2,
-          "e": "Butter entsteht durch Schlagen von Sahne (Rahm) und besteht überwiegend aus Milchfett."
-        },
-        {
-          "k": "Medizin",
-          "f": "Welchen Sinn nutzen Sie mit der Nase?",
-          "o": [
-            "Riechen",
-            "Hören",
-            "Sehen"
+            "Glukose",
+            "Fruktose",
+            "Maltose"
           ],
           "r": 0,
-          "e": "Die Riechschleimhaut in der Nase nimmt Duftstoffe aus der Luft wahr."
+          "e": "Traubenzucker heißt Glukose. Sie ist der wichtigste Energielieferant für Gehirn und Muskeln."
+        },
+        {
+          "k": "Training",
+          "f": "Welche Übung beansprucht mehrere Gelenke gleichzeitig?",
+          "o": [
+            "Bizepscurl",
+            "Beinstrecker",
+            "Kniebeuge"
+          ],
+          "r": 2,
+          "e": "Bei der Kniebeuge bewegen sich Hüfte, Knie und Sprunggelenk gemeinsam. Solche Übungen nennt man Mehrgelenkübungen."
         },
         {
           "k": "Ernährung",
-          "f": "Aus welchem Land stammt das Milchprodukt Skyr?",
+          "f": "Welches Lebensmittel enthält pro 100 g am meisten Vitamin C?",
           "o": [
-            "Schweden",
-            "Finnland",
-            "Island"
+            "Rote Paprika",
+            "Orange",
+            "Apfel"
+          ],
+          "r": 0,
+          "e": "Rote Paprika enthält mehr Vitamin C als eine Orange. Äpfel enthalten vergleichsweise wenig."
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Nerv kribbelt, wenn Sie sich den „Musikantenknochen“ stoßen?",
+          "o": [
+            "Speichennerv",
+            "Ellennerv",
+            "Mittelnerv"
+          ],
+          "r": 1,
+          "e": "Am Ellenbogen verläuft der Ellennerv direkt unter der Haut. Ein Stoß dort kann bis in den kleinen Finger kribbeln.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Was gibt der glykämische Index an?",
+          "o": [
+            "Den Kaloriengehalt",
+            "Den Fettgehalt",
+            "Wie schnell Blutzucker steigt"
           ],
           "r": 2,
-          "e": "Skyr kommt aus Island. Er ähnelt Quark und enthält verhältnismäßig viel Eiweiß.",
+          "e": "Der glykämische Index zeigt, wie stark und wie schnell ein Lebensmittel den Blutzuckerspiegel ansteigen lässt.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Was beschreibt der Begriff Kraftausdauer?",
+          "o": [
+            "Einmal maximal schwer heben",
+            "Kraft über viele Wiederholungen halten",
+            "Besonders schnell antreten"
+          ],
+          "r": 1,
+          "e": "Kraftausdauer ist die Fähigkeit, Kraft über längere Zeit oder viele Wiederholungen aufzubringen, ohne schnell zu ermüden.",
           "stufe": 2
         },
         {
           "k": "Medizin",
-          "f": "Wie heißt der farbige Teil des Auges?",
+          "f": "In welchem Organ wird das Stresshormon Cortisol gebildet?",
           "o": [
-            "Hornhaut",
-            "Iris",
-            "Netzhaut"
+            "Schilddrüse",
+            "Nebenniere",
+            "Bauchspeicheldrüse"
           ],
           "r": 1,
-          "e": "Die Iris (Regenbogenhaut) gibt dem Auge seine Farbe und regelt über die Pupille den Lichteinfall.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Welche Muskeln liegen an der Rückseite des Oberschenkels?",
-          "o": [
-            "Quadrizeps",
-            "Wadenmuskeln",
-            "Beinbeuger"
-          ],
-          "r": 2,
-          "e": "Die Beinbeuger an der Oberschenkelrückseite beugen das Knie und strecken die Hüfte.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Welche Muskelfasern sind vor allem für Ausdauer zuständig?",
-          "o": [
-            "Schnelle Fasern (Typ II)",
-            "Langsame Fasern (Typ I)",
-            "Bindegewebsfasern"
-          ],
-          "r": 1,
-          "e": "Langsame Typ-I-Fasern ermüden spät und tragen vor allem Ausdauerleistungen.",
+          "e": "Cortisol entsteht in der Nebennierenrinde. Es beeinflusst unter anderem Stoffwechsel und Energiebereitstellung.",
           "stufe": 3
         }
       ]

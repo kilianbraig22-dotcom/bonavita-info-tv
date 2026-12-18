@@ -52,3 +52,4 @@
 - 2026-12-16 Quiz: 16.12. war vorhanden, 17.12. neu (Knochen der Hand, Tofu, Kettlebell, Rückenmark, Bulgur, Split-Training, Kugelgelenk, Einwiederholungsmaximum). Abgelaufenes Quiz 15.12. entfernt. Check grün.
 - 2026-12-17 Quiz: 17.12. war vorhanden, 18.12. neu (Gleichgewichtsorgan, Sauerkraut, Nordic Walking, Hummus, Sitzbein, Trainingsvolumen, Vitamin E, Hüftpfanne). Abgelaufenes Quiz 16.12. entfernt. Check grün.
 - 2026-12-18 Quiz: 18.12. war vorhanden, 19.12. neu (Oberarmknochen, Theraband, Butter, Riechen, Skyr, Iris, Beinbeuger, Muskelfasertypen). Abgelaufenes Quiz 17.12. entfernt. Check grün.
+- 2026-12-18 Quiz 19.12. auf Kilians Rückmeldung («Fragen beantworten sich fast von selber») neu geschrieben: Menisken, Glukose, Mehrgelenkübung, Vitamin C in Paprika, Ellennerv, glykämischer Index, Kraftausdauer, Cortisol. Check grün.
