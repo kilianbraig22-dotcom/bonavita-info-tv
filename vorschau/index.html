@@ -4,121 +4,50 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Info-TV Vorschau</title>
+<title>bonaVITA Vorschau</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f3f4f2;color:#1d2320}
-header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #dde1dc;padding:10px 14px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
-header h1{font-size:17px;margin:0 6px 0 0}
-.grp{display:flex;border:1px solid #c9cfc8;border-radius:10px;overflow:hidden}
-.grp button{border:0;background:#fff;padding:9px 14px;font-size:15px;cursor:pointer;color:#1d2320}
-.grp button+button{border-left:1px solid #c9cfc8}
-.grp button.on{background:#2f6b3a;color:#fff;font-weight:600}
-main{max-width:1280px;margin:0 auto;padding:14px}
-.view{display:flex;gap:10px;align-items:center}
-.nav{flex:none;width:56px;height:120px;border:0;border-radius:12px;background:#2f6b3a;color:#fff;font-size:30px;cursor:pointer}
-.nav:active{transform:scale(.96)}
-.screen{flex:1;position:relative;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.18)}
-.screen iframe{position:absolute;left:0;top:0;width:1920px;height:1080px;border:0;transform-origin:0 0}
-.info{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:10px 66px 6px;font-size:15px}
-.info b{font-size:17px}
-.info small{color:#5d665f}
-.strip{display:flex;flex-wrap:wrap;gap:6px;margin:6px 66px 0}
-.strip button{border:1px solid #c9cfc8;background:#fff;border-radius:8px;padding:6px 9px;font-size:13px;cursor:pointer;max-width:220px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.strip button.on{background:#2f6b3a;color:#fff;border-color:#2f6b3a}
-section{background:#fff;border:1px solid #dde1dc;border-radius:12px;padding:14px 18px;margin-top:18px}
-section h2{font-size:18px;margin:0 0 10px}
-ol{margin:0;padding-left:22px}
-li{margin:0 0 10px}
-.a{color:#2f6b3a;font-weight:600}
-.e{color:#5d665f;font-size:14px}
-.tag{display:inline-block;font-size:12px;border-radius:6px;padding:1px 7px;background:#eef1ed;color:#46504a;margin-right:6px}
-.leer{color:#8a928b}
-@media(max-width:800px){.nav{width:40px;height:80px;font-size:22px}.info,.strip{margin-left:0;margin-right:0}}
+html,body{margin:0;height:100%;background:#10130e;overflow:hidden;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0}
+#bar{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:5;display:flex;gap:10px;align-items:center;padding:8px;border-radius:999px;background:rgba(16,19,14,.82);box-shadow:0 6px 24px rgba(0,0,0,.4);transition:opacity .4s}
+#bar.weg{opacity:0;pointer-events:none}
+.grp{display:flex;border-radius:999px;overflow:hidden;border:1px solid rgba(255,255,255,.25)}
+.grp button{border:0;background:transparent;color:#fff;font-size:15px;padding:8px 14px;cursor:pointer}
+.grp button.on{background:#b9e34a;color:#10203a;font-weight:700}
+#pos{color:#fff;font-size:14px;opacity:.8;padding:0 10px 0 4px;white-space:nowrap}
 </style>
 </head>
 <body>
-<header>
-  <h1>Info-TV Vorschau</h1>
+<iframe id="tv" title="Vorschau"></iframe>
+<div id="bar">
   <div class="grp" id="tage"></div>
-  <div class="grp" id="tvs">
-    <button data-tv="training">Training</button>
-    <button data-tv="physio">Wartebereich</button>
-  </div>
-</header>
-<main>
-  <div class="view">
-    <button class="nav" id="zur" title="Vorherige Folie (Pfeil links)">‹</button>
-    <div class="screen" id="screen"><iframe id="tv" title="TV-Vorschau"></iframe></div>
-    <button class="nav" id="vor" title="Nächste Folie (Pfeil rechts)">›</button>
-  </div>
-  <div class="info"><span id="pos">Lädt …</span><small>Klicken oder Pfeiltasten. Die Mitmach-Folie zeigt bei jedem Aufruf die nächste Aufgabe.</small></div>
-  <div class="strip" id="strip"></div>
-  <section><h2 id="qh">Quiz des Tages</h2><div id="quiz"></div></section>
-  <section><h2 id="mh">Mitmachen</h2><div id="mm"></div></section>
-</main>
+  <div class="grp" id="tvs"><button data-tv="training">Training</button><button data-tv="physio">Wartebereich</button></div>
+  <span id="pos"></span>
+</div>
 <script>
+/* Vorschau wie /quiz: ohne Zeit, Klick oder Pfeil rechts = weiter (Quiz und Mitmachen Schritt für Schritt mit Lösung), Pfeil links = zurück.
+   Lädt show.html mit ?sday=MM-TT&hold=1&manual=1&vorschau=1. */
 (function(){
-  var p2=function(x){return(x<10?'0':'')+x};
-  var WT=['So','Mo','Di','Mi','Do','Fr','Sa'];
-  var heute=new Date();heute.setHours(12,0,0,0);
-  var tage=[0,1].map(function(i){var d=new Date(heute);d.setDate(d.getDate()+i);return d});
-  var st={tag:0,tv:/tv=physio/.test(location.search)?'physio':'training'};
-  var C=null,fr=document.getElementById('tv'),scr=document.getElementById('screen');
-  var tg=document.getElementById('tage');
-  tage.forEach(function(d,i){var b=document.createElement('button');b.dataset.tag=i;b.textContent=(i?'Morgen':'Heute')+', '+WT[d.getDay()]+' '+p2(d.getDate())+'.'+p2(d.getMonth()+1)+'.';tg.appendChild(b)});
-  function key(d){return d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate())}
-  function marks(){
+  var p2=function(x){return(x<10?'0':'')+x},WT=['So','Mo','Di','Mi','Do','Fr','Sa'];
+  var h=new Date();h.setHours(12,0,0,0);
+  var tage=[0,1].map(function(i){var d=new Date(h);d.setDate(d.getDate()+i);return d});
+  var q=location.search,st={tag:/[?&]tag=morgen/.test(q)?1:0,tv:/[?&]tv=physio/.test(q)?'physio':'training'};
+  var fr=document.getElementById('tv'),bar=document.getElementById('bar'),tg=document.getElementById('tage');
+  tage.forEach(function(d,i){var b=document.createElement('button');b.dataset.tag=i;b.textContent=(i?'Morgen ':'Heute ')+WT[d.getDay()]+' '+p2(d.getDate())+'.'+p2(d.getMonth()+1)+'.';tg.appendChild(b)});
+  function laden(){
     [].forEach.call(document.querySelectorAll('#tage button'),function(b){b.classList.toggle('on',+b.dataset.tag===st.tag)});
     [].forEach.call(document.querySelectorAll('#tvs button'),function(b){b.classList.toggle('on',b.dataset.tv===st.tv)});
+    var d=tage[st.tag];
+    fr.src='../'+st.tv+'/show.html?sday='+p2(d.getMonth()+1)+'-'+p2(d.getDate())+'&hold=1&manual=1&vorschau=1&_='+Date.now();
+    history.replaceState(null,'','?tv='+st.tv+(st.tag?'&tag=morgen':''));zeigen();
   }
-  function laden(){
-    marks();var d=tage[st.tag];
-    document.getElementById('pos').textContent='Lädt …';document.getElementById('strip').innerHTML='';
-    fr.src='../'+st.tv+'/show.html?sday='+p2(d.getMonth()+1)+'-'+p2(d.getDate())+'&hold=1&manual=1&_='+Date.now();
-    texte();
-  }
-  function skal(){fr.style.transform='scale('+(scr.clientWidth/1920)+')'}
-  addEventListener('resize',skal);skal();
-  function w(){try{return fr.contentWindow}catch(e){return null}}
-  function titel(s){var h=s.querySelector('h1,h2,h3');var t=(h&&h.textContent||'').trim();if(!t){var k=s.querySelector('.kicker,.k');t=(k&&k.textContent||'').trim()}return t.replace(/\s+/g,' ').slice(0,60)||'Folie'}
-  var lastIdx=-1,lastN=0;
-  function sync(){
-    var x=w();if(!x||!x.slides||typeof x.idx!=='number')return;
-    var n=x.slides.length,strip=document.getElementById('strip');
-    if(n!==lastN||!strip.children.length){
-      strip.innerHTML='';x.slides.forEach(function(s,i){var b=document.createElement('button');b.textContent=(i+1)+'. '+titel(s);b.onclick=function(){x.show(i)};strip.appendChild(b)});lastN=n;lastIdx=-1;
-    }
-    if(x.idx!==lastIdx){lastIdx=x.idx;
-      [].forEach.call(strip.children,function(b,i){b.classList.toggle('on',i===x.idx)});
-      document.getElementById('pos').innerHTML='<b>Folie '+(x.idx+1)+' von '+n+'</b> · '+titel(x.slides[x.idx]).replace(/</g,'&lt;');
-    }
-  }
-  setInterval(sync,300);
-  fr.addEventListener('load',function(){lastN=0;setTimeout(sync,200);try{fr.contentWindow.addEventListener('keydown',function(){setTimeout(sync,50)})}catch(e){}});
-  function schritt(r){var x=w();if(x&&x.show){x.show(x.idx+r);sync()}}
-  document.getElementById('vor').onclick=function(){schritt(1)};
-  document.getElementById('zur').onclick=function(){schritt(-1)};
-  addEventListener('keydown',function(e){if(e.key==='ArrowRight')schritt(1);else if(e.key==='ArrowLeft')schritt(-1)});
   tg.onclick=function(e){var b=e.target.closest('button');if(b){st.tag=+b.dataset.tag;laden()}};
   document.getElementById('tvs').onclick=function(e){var b=e.target.closest('button');if(b){st.tv=b.dataset.tv;laden()}};
-  function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
-  function aktiv(a,d){return(!a.von||key(d)>=a.von)&&(!a.bis||key(d)<=a.bis)}
-  function texte(){
-    var q=document.getElementById('quiz'),m=document.getElementById('mm'),d=tage[st.tag];
-    if(!C){q.innerHTML=m.innerHTML='<p class="leer">Lädt …</p>';return}
-    var phys=st.tv==='physio';
-    var qa=C.aktionen.filter(function(a){return a.quiz&&aktiv(a,d)})[0];
-    var fr2=qa?(phys&&qa.quizPhysio&&qa.quizPhysio.length?qa.quizPhysio:qa.quiz):[];
-    if(phys)fr2=fr2.filter(function(f){return f.k!=='Training'});
-    document.getElementById('qh').textContent='Quiz des Tages'+(phys?' (Wartebereich)':'');
-    q.innerHTML=fr2.length?'<ol>'+fr2.map(function(f){return'<li><span class="tag">'+esc(f.k)+'</span>'+esc(f.f)+'<br>'+(f.o||[]).map(function(o,i){return i===f.r?'<span class="a">'+esc(o)+' ✓</span>':esc(o)}).join(' · ')+'<div class="e">'+esc(f.e)+'</div></li>'}).join('')+'</ol>':'<p class="leer">Für diesen Tag ist noch kein Quiz eingetragen. Der Quiz-Agent schreibt es morgens um 4:41 Uhr.</p>';
-    var ma=C.aktionen.filter(function(a){return a.mitmachen&&aktiv(a,d)})[0];
-    var it=ma?ma.mitmachen:[];if(phys)it=it.filter(function(f){return f.k!=='Training'});
-    var TY={mythos:'Mythos oder Fakt',schaetzen:'Schätzfrage',muskel:'Welcher Muskel?'};
-    m.innerHTML=it.length?'<ol>'+it.map(function(f){var l;if(f.typ==='mythos')l=f.fakt?'Fakt':'Mythos';else if(f.typ==='schaetzen')l=f.a;else l=(f.o||[])[f.r];return'<li><span class="tag">'+esc(TY[f.typ]||f.typ)+'</span>'+esc(f.f)+'<br><span class="a">'+esc(l)+'</span><div class="e">'+esc(f.e)+'</div></li>'}).join('')+'</ol>':'<p class="leer">Für diesen Tag sind noch keine Mitmach-Aufgaben eingetragen. Der Quiz-Agent schreibt sie morgens um 4:41 Uhr.</p>';
-  }
-  fetch('../training/content.json?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(c){C=c;texte()}).catch(function(){document.getElementById('quiz').innerHTML='<p class="leer">Inhalte konnten nicht geladen werden.</p>'});
+  var to=0;function zeigen(){bar.classList.remove('weg');clearTimeout(to);to=setTimeout(function(){bar.classList.add('weg')},4000)}
+  addEventListener('mousemove',zeigen);addEventListener('touchstart',zeigen);
+  function w(){try{return fr.contentWindow}catch(e){return null}}
+  setInterval(function(){var x=w();if(x&&x.slides&&typeof x.idx==='number')document.getElementById('pos').textContent='Folie '+(x.idx+1)+' von '+x.slides.length},300);
+  fr.addEventListener('load',function(){try{var x=fr.contentWindow;x.focus();x.addEventListener('mousemove',zeigen);x.addEventListener('keydown',function(e){if(e.key==='Escape')zeigen()})}catch(e){}});
+  addEventListener('keydown',function(e){var x=w();if(!x||!x.bvNav)return;if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();x.bvNav(1)}else if(e.key==='ArrowLeft')x.bvNav(-1)});
   laden();
 })();
 </script>

@@ -46,7 +46,7 @@ for a in c.get('aktionen', []):
         if typ == 'mythos' and not isinstance(m.get('fakt'), bool): errs.append(f"Mitmachen Mythos braucht fakt true/false: {f[:40]}")
         if typ == 'schaetzen' and (not m.get('a') or len(m['a']) > 22): errs.append(f"Mitmachen Schätzantwort fehlt/zu lang (max 22): {f[:40]}")
         if typ == 'muskel':
-            if m.get('m') not in ('deltamuskel','brustmuskel','bauchmuskel','bizeps','quadrizeps','schienbeinmuskel','trapezmuskel','latissimus','trizeps','gesaessmuskel','beinbeuger','wadenmuskel'): errs.append(f"Mitmachen Muskel unbekannt: {m.get('m')}")
+            if m.get('m') not in ('deltamuskel','hinterer_deltamuskel','brustmuskel','bauchmuskel','schraege_bauchmuskeln','bizeps','quadrizeps','adduktoren','schienbeinmuskel','trapezmuskel','latissimus','trizeps','rueckenstrecker','gesaessmuskel','beinbeuger','wadenmuskel'): errs.append(f"Mitmachen Muskel unbekannt: {m.get('m')}")
             if not 2 <= len(m.get('o', [])) <= 3 or any(len(x) > 40 for x in m.get('o', [])) or m.get('r') not in range(len(m.get('o', []))): errs.append(f"Mitmachen Muskel-Optionen/r ungültig: {m.get('m')}")
         if re.search(r'aufw[äa]rm|warm-?up', json.dumps(m, ensure_ascii=False), re.I): errs.append('Mitmachen: Aufwärmen ist tabu')
         if re.search(r'\b(du|dich|dir|dein\w*)\b', json.dumps(m, ensure_ascii=False), re.I): errs.append(f'Mitmachen: Du-Form: {f[:40]}')

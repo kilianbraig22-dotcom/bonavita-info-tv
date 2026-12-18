@@ -1607,9 +1607,9 @@ function tick(){
     function hard(h){s.classList.toggle('qzh',h>=2);s.classList.toggle('qzx',h===3)}
     function intro(){hard(0);k.textContent='Quiz des Tages · '+N+' Fragen';h2.textContent=a.title||'Quiz des Tages';o.innerHTML='';tm.className='qzt qzv';t.style.visibility='';t.textContent='Je Frage haben Sie '+TH+' Sekunden Zeit. '+(H&&H<N?'Erst '+(N-H)+' leichtere, dann '+(H-X)+' etwas schwerere'+(X?' und zum Schluss die Expertenfrage.':' Fragen.'):'Medizin, Ernährung und Trainingslehre.')}
     function pause(){hard(2);k.textContent='Quiz des Tages · Runde 2';h2.textContent='Jetzt wird es etwas kniffliger.';o.innerHTML='';tm.className='qzt qzv';t.textContent='Noch '+H+' Fragen für alle, die es genau wissen wollen.'}
-    var MAN=/[?&]nur=quiz/.test(location.search);
+    var MAN=/[?&]nur=quiz/.test(location.search),VS=/[?&]vorschau=1/.test(location.search);
     function ask(i){var q=Q[i];hard(q.stufe);k.textContent='Quiz des Tages · Frage '+(i+1)+' von '+N+' · '+q.k;if(q.stufe>=2){var b=document.createElement('span');b.className='qzs';b.textContent=q.stufe===3?'★★ Expertenfrage':'★ Etwas schwerer';k.appendChild(b)}h2.textContent=q.f;o.innerHTML=q.o.map(function(x,j){return '<span><b>'+L[j]+'</b>'+x+'</span>'}).join('');t.textContent='';
-      if(MAN){t.textContent='Klicken Sie für die Lösung.';return}
+      if(MAN||VS){t.textContent='Klicken Sie für die Lösung.';return}
       tm.className='qzt';num.textContent=TH;
       if(bar.animate){anim=bar.animate([{transform:'scaleX(1)'},{transform:'scaleX(0)'}],{duration:TH*1000,easing:'linear',fill:'forwards'})}else bar.style.width='100%';
       var left=TH;clearInterval(iv);lg('');iv=setInterval(function(){left--;num.textContent=Math.max(left,0);if(left===3)lg('lf');if(left<=0)clearInterval(iv)},1000)}
@@ -1626,6 +1626,13 @@ function tick(){
       document.addEventListener('keydown',function(e){if(e.repeat)return;if(e.key==='ArrowRight'||e.key==='Enter'||e.key===' '||e.key==='PageDown')go(p+1);else if(e.key==='ArrowLeft'||e.key==='PageUp')go(p-1)});
       setInterval(function(){if(p===0&&new Date().toDateString()!==tag)location.reload()},60000);
       document.body.style.cursor='pointer';steps[0]();return;
+    }
+    /* Vorschau-Seite (?vorschau=1): ohne Zeit, Klick = Frage, Lösung, nächste Frage; am Ende geht es zur nächsten Folie */
+    if(/[?&]vorschau=1/.test(location.search)){
+      var vs=[intro];Q.forEach(function(q,i){if(i&&q.stufe>=2&&!(Q[i-1].stufe>=2))vs.push(pause);vs.push(function(){ask(i)});vs.push(function(){ask(i);reveal(i)})});vs.push(outro);var vp=0;
+      s._step=function(d){var n=vp+d;if(n<0||n>=vs.length)return false;vp=n;clr();vs[vp]();return true};
+      new MutationObserver(function(){if(s.classList.contains('active')&&!s._qa){s._qa=1;vp=0;clr();vs[0]()}else if(!s.classList.contains('active'))s._qa=0}).observe(s,{attributes:true,attributeFilter:['class']});
+      intro();return;
     }
     new MutationObserver(function(){if(s.classList.contains('active')){if(!s._qa){s._qa=1;run()}}else if(s._qa){s._qa=0;clr();intro()}}).observe(s,{attributes:true,attributeFilter:['class']});
     intro();
@@ -1714,13 +1721,15 @@ function show(i){
   fill.className='';fill.style.setProperty('--dur',sec+'s');void fill.offsetWidth;if(!paused&&!nurQuiz)fill.className='run';
   clearTimeout(timer);if(!paused&&!nurQuiz)timer=setTimeout(function(){show(idx+1)},sec*1000);
 }
+function bvNav(d){var s=slides[idx];if(s&&s._step&&s._step(d))return;show(idx+d)}
 addEventListener('keydown',function(e){
-  if(e.key==='ArrowRight')show(idx+1);
-  else if(e.key==='ArrowLeft')show(idx-1);
+  if(e.key==='ArrowRight')bvNav(1);
+  else if(e.key==='ArrowLeft')bvNav(-1);
+  else if(e.key===' '&&/[?&]vorschau=1/.test(location.search))bvNav(1);
   else if(e.key===' '||e.key==='p'){paused=!paused;show(idx)}
   else if(e.key==='f'){try{var fd=(window.parent!==window?window.parent.document:document).documentElement;(fd.requestFullscreen||function(){}).call(fd)}catch(x){}}
 });
-addEventListener('click',function(){show(idx+1)});
+addEventListener('click',function(){bvNav(1)});
 /* Vollbild beim ersten Druck auf OK / Klick (Fernbedienung) */
 var fsTried=false;
 function goFS(){if(fsTried)return;fsTried=true;var d=(window.parent!==window?window.parent.document:document).documentElement,f=d.requestFullscreen||d.webkitRequestFullscreen;try{if(f){var r=f.call(d);if(r&&r.catch)r.catch(function(){})}}catch(x){}}
