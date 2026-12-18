@@ -1175,6 +1175,8 @@ buildWeek();tick();setInterval(tick,15000);
 
 (function(){var n=new Date(),m=location.search.match(/[?&]sday=(\d+)-(\d+)/);if(m)n=new Date(n.getFullYear(),+m[1]-1,+m[2],12);[].forEach.call(document.querySelectorAll('.slide[data-hide-from]'),function(s){var p=s.getAttribute('data-hide-from').split('-');if(n>=new Date(+p[0],+p[1]-1,+p[2],0))s.parentNode.removeChild(s)})})();
 var slides=Array.prototype.slice.call(document.querySelectorAll('.slide')),idx=0;
+/* Vorschau-Seite: nur Quiz und Mitmachen */
+if(/[?&]vorschau=1/.test(location.search)){var _vs=slides.filter(function(s){return s.classList.contains('qz2')||s.classList.contains('mm')});_vs.sort(function(a,b){return b.classList.contains('qz2')-a.classList.contains('qz2')});if(_vs.length){slides.forEach(function(s){if(_vs.indexOf(s)<0)s.classList.remove('active')});slides=_vs}}
 /* Staffel-Einblendung: --i je Folie */
 slides.forEach(function(s){
   var i=0;Array.prototype.forEach.call(s.querySelectorAll('.rv'),function(el){if(!el.style.getPropertyValue('--i')||!el.classList.contains('rule'))el.style.setProperty('--i',i);i++});

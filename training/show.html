@@ -1665,6 +1665,8 @@ buildWeek();tick();setInterval(tick,15000);
   window.bvFeat=function(k){return /[?&]feat=all/.test(q)||!!fs[k]};window.bvFeatList=function(){return ORD.filter(function(k){return fs[k]})};
 })();
 var slides=Array.prototype.slice.call(document.querySelectorAll('.slide')),idx=0;
+/* Vorschau-Seite: nur Quiz und Mitmachen */
+if(/[?&]vorschau=1/.test(location.search)){var _vs=slides.filter(function(s){return s.classList.contains('qz2')||s.classList.contains('mm')});_vs.sort(function(a,b){return b.classList.contains('qz2')-a.classList.contains('qz2')});if(_vs.length){slides.forEach(function(s){if(_vs.indexOf(s)<0)s.classList.remove('active')});slides=_vs}}
 /* ?nur=quiz (Adresse /quiz/): nur das Quiz des Tages. Ohne Quiz läuft die normale Folge. */
 var nurQuiz=false;if(/[?&]nur=quiz/.test(location.search)){var qz=document.querySelector('.slide.qz2');if(qz){slides=[qz];nurQuiz=true}}
 /* Staffel-Einblendung: --i je Folie */
