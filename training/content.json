@@ -349,203 +349,6 @@
       "lime": false
     },
     {
-      "von": "2026-12-18",
-      "bis": "2026-12-18",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Wo sitzt das Gleichgewichtsorgan des Menschen?",
-          "o": [
-            "Im Auge",
-            "Im Innenohr",
-            "Im Kniegelenk"
-          ],
-          "r": 1,
-          "e": "Das Gleichgewichtsorgan liegt im Innenohr. Augen und Muskelsinn helfen beim Halten der Balance mit."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Aus welchem Gemüse wird klassisches Sauerkraut hergestellt?",
-          "o": [
-            "Kopfsalat",
-            "Spinat",
-            "Weißkohl"
-          ],
-          "r": 2,
-          "e": "Sauerkraut ist fein geschnittener Weißkohl, der durch Milchsäuregärung haltbar wird."
-        },
-        {
-          "k": "Training",
-          "f": "Wie heißt das zügige Gehen mit zwei Stöcken?",
-          "o": [
-            "Nordic Walking",
-            "Aquajogging",
-            "Bouldern"
-          ],
-          "r": 0,
-          "e": "Beim Nordic Walking schwingen die Arme mit Stöcken kräftig mit."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Was ist die wichtigste Zutat in klassischem Hummus?",
-          "o": [
-            "Linsen",
-            "Kichererbsen",
-            "Weiße Bohnen"
-          ],
-          "r": 1,
-          "e": "Hummus besteht vor allem aus pürierten Kichererbsen, meist mit Sesampaste und Zitrone."
-        },
-        {
-          "k": "Medizin",
-          "f": "Auf welchen Knochen des Beckens sitzen Sie hauptsächlich?",
-          "o": [
-            "Schambein",
-            "Darmbein",
-            "Sitzbein"
-          ],
-          "r": 2,
-          "e": "Beim aufrechten Sitzen ruht das Gewicht vor allem auf den beiden Sitzbeinhöckern.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Was bedeutet beim Krafttraining das „Volumen“?",
-          "o": [
-            "Die gesamte Menge an Trainingsarbeit",
-            "Der Umfang des Oberarms",
-            "Die Länge der Pausen"
-          ],
-          "r": 0,
-          "e": "Das Volumen beschreibt, wie viel Sie insgesamt trainieren, zum Beispiel Durchgänge mal Wiederholungen.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Vitamin steckt besonders reichlich in Pflanzenölen?",
-          "o": [
-            "Vitamin C",
-            "Vitamin E",
-            "Vitamin B12"
-          ],
-          "r": 1,
-          "e": "Vitamin E ist fettlöslich und kommt vor allem in Pflanzenölen, Nüssen und Samen vor.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt die Hüftpfanne in der Fachsprache?",
-          "o": [
-            "Acetabulum",
-            "Akromion",
-            "Olekranon"
-          ],
-          "r": 0,
-          "e": "Das Acetabulum ist die Pfanne am Becken, in der der Kopf des Oberschenkelknochens sitzt.",
-          "stufe": 3
-        }
-      ],
-      "quizPhysio": [
-        {
-          "k": "Medizin",
-          "f": "Wo sitzt das Gleichgewichtsorgan des Menschen?",
-          "o": [
-            "Im Auge",
-            "Im Innenohr",
-            "Im Kniegelenk"
-          ],
-          "r": 1,
-          "e": "Das Gleichgewichtsorgan liegt im Innenohr. Augen und Muskelsinn helfen beim Halten der Balance mit."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Aus welchem Gemüse wird klassisches Sauerkraut hergestellt?",
-          "o": [
-            "Kopfsalat",
-            "Spinat",
-            "Weißkohl"
-          ],
-          "r": 2,
-          "e": "Sauerkraut ist fein geschnittener Weißkohl, der durch Milchsäuregärung haltbar wird."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wo im Körper liegt der kleinste Knochen des Menschen?",
-          "o": [
-            "Im Ohr",
-            "In der Hand",
-            "Im Fuß"
-          ],
-          "r": 0,
-          "e": "Der Steigbügel im Mittelohr ist nur etwa drei Millimeter groß und damit der kleinste Knochen des Menschen."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Was ist die wichtigste Zutat in klassischem Hummus?",
-          "o": [
-            "Linsen",
-            "Kichererbsen",
-            "Weiße Bohnen"
-          ],
-          "r": 1,
-          "e": "Hummus besteht vor allem aus pürierten Kichererbsen, meist mit Sesampaste und Zitrone."
-        },
-        {
-          "k": "Medizin",
-          "f": "Auf welchen Knochen des Beckens sitzen Sie hauptsächlich?",
-          "o": [
-            "Schambein",
-            "Darmbein",
-            "Sitzbein"
-          ],
-          "r": 2,
-          "e": "Beim aufrechten Sitzen ruht das Gewicht vor allem auf den beiden Sitzbeinhöckern.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welcher Zucker steckt von Natur aus in Milch?",
-          "o": [
-            "Saccharose",
-            "Laktose",
-            "Fruktose"
-          ],
-          "r": 1,
-          "e": "Milchzucker heißt Laktose. Der Körper spaltet ihn mit dem Enzym Laktase.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Vitamin steckt besonders reichlich in Pflanzenölen?",
-          "o": [
-            "Vitamin C",
-            "Vitamin E",
-            "Vitamin B12"
-          ],
-          "r": 1,
-          "e": "Vitamin E ist fettlöslich und kommt vor allem in Pflanzenölen, Nüssen und Samen vor.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt die Hüftpfanne in der Fachsprache?",
-          "o": [
-            "Acetabulum",
-            "Akromion",
-            "Olekranon"
-          ],
-          "r": 0,
-          "e": "Das Acetabulum ist die Pfanne am Becken, in der der Kopf des Oberschenkelknochens sitzt.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
       "von": "2026-12-19",
       "bis": "2026-12-19",
       "kicker": "Quiz des Tages",
@@ -743,6 +546,203 @@
       ]
     },
     {
+      "von": "2026-12-20",
+      "bis": "2026-12-20",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Welches Organ baut Alkohol im Körper hauptsächlich ab?",
+          "o": [
+            "Niere",
+            "Magen",
+            "Leber"
+          ],
+          "r": 2,
+          "e": "Den größten Teil des Alkohols baut die Leber ab. Das geht nur langsam und lässt sich nicht beschleunigen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Aus welcher Getreideart wird Popcorn hergestellt?",
+          "o": [
+            "Weizen",
+            "Mais",
+            "Reis"
+          ],
+          "r": 1,
+          "e": "Popcorn entsteht aus speziellem Puffmais. Beim Erhitzen verdampft das Wasser im Korn und sprengt die Schale."
+        },
+        {
+          "k": "Training",
+          "f": "Wie heißt die Halteübung, bei der Sie den Körper gestreckt auf Unterarmen und Zehen halten?",
+          "o": [
+            "Plank",
+            "Crunch",
+            "Burpee"
+          ],
+          "r": 0,
+          "e": "Die Plank kräftigt vor allem die Rumpfmuskulatur. Der Körper bildet dabei eine gerade Linie von Kopf bis Fuß."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welche dieser „Nüsse“ ist botanisch eine Hülsenfrucht?",
+          "o": [
+            "Walnuss",
+            "Haselnuss",
+            "Erdnuss"
+          ],
+          "r": 2,
+          "e": "Die Erdnuss ist mit Erbsen und Bohnen verwandt. Ihre Hülsen reifen im Boden heran."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welcher Mineralstoff steckt besonders reichlich in Bananen?",
+          "o": [
+            "Jod",
+            "Kalium",
+            "Fluorid"
+          ],
+          "r": 1,
+          "e": "Bananen sind für ihren hohen Kaliumgehalt bekannt. Kalium ist unter anderem wichtig für Nerven und Muskeln.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Was bedeutet ein Supersatz im Krafttraining?",
+          "o": [
+            "Ein Satz bis zur Erschöpfung",
+            "Ein besonders schwerer Satz",
+            "Zwei Übungen direkt nacheinander"
+          ],
+          "r": 2,
+          "e": "Beim Supersatz folgen zwei Übungen ohne Pause aufeinander, oft für Muskel und Gegenspieler. Das spart Zeit.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "In welchen Blutgefäßen findet der Austausch von Sauerstoff mit dem Gewebe statt?",
+          "o": [
+            "Kapillaren",
+            "Venen",
+            "Arterien"
+          ],
+          "r": 0,
+          "e": "Kapillaren sind haarfeine Gefäße mit sehr dünner Wand. Dort gelangen Sauerstoff und Nährstoffe ins Gewebe.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt ein Band, das Knochen mit Knochen verbindet, in der Fachsprache?",
+          "o": [
+            "Tendo",
+            "Ligamentum",
+            "Fascia"
+          ],
+          "r": 1,
+          "e": "Ligamentum ist der Fachbegriff für ein Band. Tendo bezeichnet die Sehne, Fascia die bindegewebige Hülle.",
+          "stufe": 3
+        }
+      ],
+      "quizPhysio": [
+        {
+          "k": "Medizin",
+          "f": "Welches Organ baut Alkohol im Körper hauptsächlich ab?",
+          "o": [
+            "Niere",
+            "Magen",
+            "Leber"
+          ],
+          "r": 2,
+          "e": "Den größten Teil des Alkohols baut die Leber ab. Das geht nur langsam und lässt sich nicht beschleunigen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Aus welcher Getreideart wird Popcorn hergestellt?",
+          "o": [
+            "Weizen",
+            "Mais",
+            "Reis"
+          ],
+          "r": 1,
+          "e": "Popcorn entsteht aus speziellem Puffmais. Beim Erhitzen verdampft das Wasser im Korn und sprengt die Schale."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wo im Körper sitzen die Stimmbänder?",
+          "o": [
+            "Kehlkopf",
+            "Nasennebenhöhle",
+            "Speiseröhre"
+          ],
+          "r": 0,
+          "e": "Die Stimmbänder liegen im Kehlkopf. Strömt Luft vorbei, schwingen sie und erzeugen so die Stimme."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welche dieser „Nüsse“ ist botanisch eine Hülsenfrucht?",
+          "o": [
+            "Walnuss",
+            "Haselnuss",
+            "Erdnuss"
+          ],
+          "r": 2,
+          "e": "Die Erdnuss ist mit Erbsen und Bohnen verwandt. Ihre Hülsen reifen im Boden heran."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welcher Mineralstoff steckt besonders reichlich in Bananen?",
+          "o": [
+            "Jod",
+            "Kalium",
+            "Fluorid"
+          ],
+          "r": 1,
+          "e": "Bananen sind für ihren hohen Kaliumgehalt bekannt. Kalium ist unter anderem wichtig für Nerven und Muskeln.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches Gemüse gehört botanisch zu den Kürbisgewächsen?",
+          "o": [
+            "Paprika",
+            "Gurke",
+            "Aubergine"
+          ],
+          "r": 1,
+          "e": "Die Gurke ist mit Kürbis und Zucchini verwandt. Paprika und Aubergine gehören zu den Nachtschattengewächsen.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "In welchen Blutgefäßen findet der Austausch von Sauerstoff mit dem Gewebe statt?",
+          "o": [
+            "Kapillaren",
+            "Venen",
+            "Arterien"
+          ],
+          "r": 0,
+          "e": "Kapillaren sind haarfeine Gefäße mit sehr dünner Wand. Dort gelangen Sauerstoff und Nährstoffe ins Gewebe.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt ein Band, das Knochen mit Knochen verbindet, in der Fachsprache?",
+          "o": [
+            "Tendo",
+            "Ligamentum",
+            "Fascia"
+          ],
+          "r": 1,
+          "e": "Ligamentum ist der Fachbegriff für ein Band. Tendo bezeichnet die Sehne, Fascia die bindegewebige Hülle.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
       "von": "2026-12-10",
       "bis": "2027-01-02",
       "kicker": "Öffnungszeiten",
@@ -796,71 +796,6 @@
               "x": 0
             }
           ]
-        }
-      ]
-    },
-    {
-      "von": "2026-12-18",
-      "bis": "2026-12-18",
-      "kicker": "Mitmachen",
-      "title": "Mitmachen",
-      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
-      "sec": 24,
-      "lime": false,
-      "mitmachen": [
-        {
-          "typ": "mythos",
-          "k": "Training",
-          "f": "Dehnen vor dem Sport verhindert Muskelkater.",
-          "fakt": false,
-          "e": "Studien zeigen: Dehnen verringert Muskelkater kaum. Er entsteht durch feine Verletzungen in ungewohnt belasteten Muskeln."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie viele Skelettmuskeln hat der Mensch ungefähr?",
-          "a": "Rund 650",
-          "e": "Je nach Zählweise sind es etwa 650. Zusammen machen sie bei Erwachsenen rund 30 bis 40 Prozent des Körpergewichts aus."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "bizeps",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Trizeps",
-            "Bizeps",
-            "Deltamuskel"
-          ],
-          "r": 1,
-          "e": "Der Bizeps beugt den Ellenbogen und dreht den Unterarm nach außen."
-        },
-        {
-          "typ": "mythos",
-          "k": "Ernährung",
-          "f": "Wer abends Kohlenhydrate isst, nimmt automatisch zu.",
-          "fakt": false,
-          "e": "Entscheidend ist, wie viel Energie Sie über den ganzen Tag aufnehmen und verbrauchen, nicht die Uhrzeit."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie oft schlägt ein Herz an einem Tag ungefähr?",
-          "a": "Rund 100.000-mal",
-          "e": "Bei etwa 70 Schlägen pro Minute sind das rund 100.000 Herzschläge am Tag."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "gesaessmuskel",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Großer Gesäßmuskel",
-            "Beinbeuger",
-            "Rückenstrecker"
-          ],
-          "r": 0,
-          "e": "Der große Gesäßmuskel streckt die Hüfte, etwa beim Aufstehen und beim Treppensteigen."
         }
       ]
     },
@@ -926,6 +861,71 @@
           ],
           "r": 2,
           "e": "Der Trapezmuskel bewegt und stabilisiert die Schulterblätter, etwa beim Hochziehen der Schultern."
+        }
+      ]
+    },
+    {
+      "von": "2026-12-20",
+      "bis": "2026-12-20",
+      "kicker": "Mitmachen",
+      "title": "Mitmachen",
+      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
+      "sec": 24,
+      "lime": false,
+      "mitmachen": [
+        {
+          "typ": "mythos",
+          "k": "Ernährung",
+          "f": "Braune Eier sind gesünder als weiße.",
+          "fakt": false,
+          "e": "Die Schalenfarbe hängt von der Hühnerrasse ab. Auf die Nährstoffe im Ei hat sie keinen Einfluss."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie viel Blut hat ein Erwachsener ungefähr im Körper?",
+          "a": "4 bis 6 Liter",
+          "e": "Bei Erwachsenen macht das Blut etwa 7 bis 8 Prozent des Körpergewichts aus."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "wadenmuskel",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Schienbeinmuskel",
+            "Wadenmuskel",
+            "Beinbeuger"
+          ],
+          "r": 1,
+          "e": "Der Wadenmuskel hebt die Ferse an, etwa beim Zehenstand oder beim Abdrücken im Gehen."
+        },
+        {
+          "typ": "mythos",
+          "k": "Medizin",
+          "f": "Wer mit nassen Haaren hinausgeht, bekommt davon eine Erkältung.",
+          "fakt": false,
+          "e": "Erkältungen werden durch Viren ausgelöst. Nasse Haare allein machen ohne Viren keine Erkältung."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Training",
+          "f": "Wie viele Schritte gehen Sie ungefähr für einen Kilometer?",
+          "a": "etwa 1250 bis 1450",
+          "e": "Bei einer üblichen Schrittlänge von 70 bis 80 Zentimetern sind es rund 1250 bis 1450 Schritte."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "brustmuskel",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Großer Brustmuskel",
+            "Deltamuskel",
+            "Breiter Rückenmuskel"
+          ],
+          "r": 0,
+          "e": "Der große Brustmuskel zieht den Arm nach vorn und zur Körpermitte, etwa beim Umarmen oder Liegestütz."
         }
       ]
     }

@@ -163,3 +163,19 @@
 2026-12-19 Mitmachen Mythos: Muskeln wachsen vor allem in der Erholung nach dem Training.
 2026-12-19 Mitmachen Schätzen: Wie viel Speichel bildet ein Mensch am Tag ungefähr?
 2026-12-19 Mitmachen Muskel: Trapezmuskel
+2026-12-20 Medizin: Welches Organ baut Alkohol im Körper hauptsächlich ab?
+2026-12-20 Ernährung: Aus welcher Getreideart wird Popcorn hergestellt?
+2026-12-20 Training: Wie heißt die Halteübung, bei der Sie den Körper gestreckt auf Unterarmen und Zehen halten?
+2026-12-20 Ernährung: Welche dieser „Nüsse“ ist botanisch eine Hülsenfrucht?
+2026-12-20 Ernährung: Welcher Mineralstoff steckt besonders reichlich in Bananen?
+2026-12-20 Training: Was bedeutet ein Supersatz im Krafttraining?
+2026-12-20 Medizin: In welchen Blutgefäßen findet der Austausch von Sauerstoff mit dem Gewebe statt?
+2026-12-20 Medizin: Wie heißt ein Band, das Knochen mit Knochen verbindet, in der Fachsprache?
+2026-12-20 Medizin: Wo im Körper sitzen die Stimmbänder? (Wartebereich)
+2026-12-20 Ernährung: Welches Gemüse gehört botanisch zu den Kürbisgewächsen? (Wartebereich)
+2026-12-20 Mitmachen Mythos: Braune Eier sind gesünder als weiße.
+2026-12-20 Mitmachen Schätzen: Wie viel Blut hat ein Erwachsener ungefähr im Körper?
+2026-12-20 Mitmachen Muskel: Wadenmuskel
+2026-12-20 Mitmachen Mythos: Wer mit nassen Haaren hinausgeht, bekommt davon eine Erkältung.
+2026-12-20 Mitmachen Schätzen: Wie viele Schritte gehen Sie ungefähr für einen Kilometer?
+2026-12-20 Mitmachen Muskel: Großer Brustmuskel
