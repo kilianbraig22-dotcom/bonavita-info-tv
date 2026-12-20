@@ -11,39 +11,39 @@
   },
   "mottoAlt": {
     "0": [
-      "Genießen Sie Ihre Zeit bei uns.",
-      "Bewegung tut auch am Sonntag gut.",
-      "Ein ruhiger Sonntag und eine bewegte Woche."
+      "Erholsame Feiertage und einen ruhigen Sonntag.",
+      "Zwischen den Jahren: Zeit für einen Spaziergang.",
+      "Schön, dass Sie da sind."
     ],
     "1": [
-      "Die Woche beginnt – Sie sind schon dabei.",
-      "Mit Ruhe und Schwung in die neue Woche.",
-      "Neue Woche, neuer Schwung für Sie."
+      "Die Tage werden wieder länger. Schön!",
+      "Weihnachtswoche: Gönnen Sie sich Bewegung.",
+      "Entspannt in die Festwoche starten."
     ],
     "2": [
-      "Regelmäßigkeit schlägt Perfektion.",
-      "Heute etwas Gutes für den Rücken.",
-      "Schritt für Schritt zu mehr Kraft."
+      "Bewegung schafft Ruhe im Vorweihnachtstrubel.",
+      "Noch einmal Kraft tanken vor dem Fest.",
+      "Ein starker Rücken trägt auch Geschenke."
     ],
     "3": [
-      "Gut für Sie: Sie nehmen sich heute Zeit.",
-      "Mitte der Woche: Zeit für Bewegung.",
-      "Bewegung bringt Abwechslung in die Woche."
+      "Letztes Training vor Weihnachten. Stark!",
+      "Erst bewegen, dann genießen.",
+      "Frohe Weihnachten – schön, dass Sie da sind."
     ],
     "4": [
-      "Noch ein Training, dann ist es fast Wochenende.",
-      "Frische Kraft für den Donnerstag.",
-      "Schön, dass Sie drangeblieben sind."
+      "Frohes Fest und erholsame Tage!",
+      "Fröhliche Weihnachten von Ihrem BonaVITA-Team.",
+      "Ein Spaziergang tut auch an Heiligabend gut."
     ],
     "5": [
-      "Ein guter Abschluss der Woche.",
-      "Mit gutem Gefühl ins Wochenende.",
-      "Mit Bewegung entspannt ins Wochenende."
+      "Genießen Sie die Feiertage.",
+      "Frische Luft zwischen Braten und Plätzchen.",
+      "Frohe Weihnachten und schöne Stunden."
     ],
     "6": [
-      "Ausgeschlafen und aktiv in den Samstag.",
-      "Ein aktiver Samstag macht gute Laune.",
-      "Samstag: Zeit nur für Sie."
+      "Einen schönen zweiten Weihnachtsfeiertag!",
+      "Nach dem Festessen: ab an die frische Luft.",
+      "Ruhe genießen und neue Kraft sammeln."
     ]
   },
   "fakten": [
@@ -94,72 +94,14 @@
     "Auch im Winter braucht Ihr Körper Flüssigkeit. Wasser und ungesüßter Tee sind gute Begleiter.",
     "Nüsse liefern ungesättigte Fettsäuren. Eine kleine Handvoll reicht, denn sie sind energiereich.",
     "Krafttraining lohnt sich in jedem Alter. Muskeln reagieren auch später noch auf Trainingsreize.",
-    "Das Gleichgewicht lässt sich im Alltag üben, etwa im Einbeinstand mit einem Halt in Griffweite."
+    "Das Gleichgewicht lässt sich im Alltag üben, etwa im Einbeinstand mit einem Halt in Griffweite.",
+    "Ein kurzer Spaziergang nach dem Essen hilft dem Körper, den Blutzucker zu verarbeiten.",
+    "Wer langsam isst, bemerkt das Sättigungsgefühl rechtzeitig.",
+    "Die seitlichen Hüftmuskeln halten bei jedem Schritt das Becken stabil.",
+    "Nach einer Trainingspause lohnt der Wiedereinstieg mit etwas weniger Gewicht als zuvor.",
+    "Kohl, Äpfel und Zitrusfrüchte liefern auch im Winter Vitamin C."
   ],
   "aktionen": [
-    {
-      "von": "2026-12-13",
-      "bis": "2026-12-13",
-      "kicker": "Türchen 13",
-      "title": "Kraft hält jung",
-      "text": "Zweimal pro Woche Krafttraining erhält Muskeln und Knochen bis ins hohe Alter. Wir zeigen Ihnen, wie Sie anfangen.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-14",
-      "bis": "2026-12-14",
-      "kicker": "Türchen 14",
-      "title": "Bewegung gegen den Winterblues",
-      "text": "Tageslicht und Bewegung heben die Stimmung. Schon 20 Minuten draußen machen einen Unterschied.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-15",
-      "bis": "2026-12-15",
-      "kicker": "Türchen 15",
-      "title": "Pausen gehören zum Plan",
-      "text": "Muskeln wachsen in der Pause, nicht beim Training. Planen Sie Ruhetage bewusst ein.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-16",
-      "bis": "2026-12-16",
-      "kicker": "Türchen 16",
-      "title": "Haltung checken",
-      "text": "Aufrecht sitzen, Füße flach, Bildschirm auf Augenhöhe: Ihr Nacken wird es Ihnen danken.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-17",
-      "bis": "2026-12-17",
-      "kicker": "Türchen 17",
-      "title": "Tee statt Glühwein",
-      "text": "Ingwer- oder Kamillentee wärmt von innen, hydriert und macht abends nicht müde.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-18",
-      "bis": "2026-12-18",
-      "kicker": "Türchen 18",
-      "title": "Kleine Einheiten zählen",
-      "text": "Zehn Minuten Bewegung sind besser als gar keine. Kniebeugen beim Zähneputzen zählen auch.",
-      "sec": 14,
-      "lime": true
-    },
-    {
-      "von": "2026-12-19",
-      "bis": "2026-12-19",
-      "kicker": "Türchen 19",
-      "title": "Jede Stunde kurz strecken",
-      "text": "Stehen Sie einmal pro Stunde auf und strecken Sie sich. Ihr Rücken freut sich über jede Unterbrechung.",
-      "sec": 14,
-      "lime": false
-    },
     {
       "von": "2026-12-20",
       "bis": "2026-12-20",
@@ -232,69 +174,6 @@
       "lime": false
     },
     {
-      "von": "2026-12-13",
-      "bis": "2026-12-13",
-      "kicker": "Kaminmoment",
-      "title": "Kiefer entspannen",
-      "text": "Lassen Sie den Unterkiefer locker hängen, die Zunge liegt weich im Mund. Atmen Sie fünfmal ruhig aus.",
-      "sec": 16,
-      "lime": false
-    },
-    {
-      "von": "2026-12-14",
-      "bis": "2026-12-14",
-      "kicker": "Kaminmoment",
-      "title": "Katzenbuckel im Sitzen",
-      "text": "Hände auf die Knie, den Rücken im Wechsel rund und aufrecht machen. Zehn ruhige Wiederholungen.",
-      "sec": 16,
-      "lime": false
-    },
-    {
-      "von": "2026-12-15",
-      "bis": "2026-12-15",
-      "kicker": "Kaminmoment",
-      "title": "Handgelenke lösen",
-      "text": "Kreisen Sie beide Handgelenke und schütteln Sie die Hände locker aus. Gut nach viel Handyzeit.",
-      "sec": 16,
-      "lime": false
-    },
-    {
-      "von": "2026-12-16",
-      "bis": "2026-12-16",
-      "kicker": "Kaminmoment",
-      "title": "Augen ausruhen",
-      "text": "Blicken Sie 20 Sekunden in die Ferne und blinzeln Sie dabei bewusst. Das entspannt nach Bildschirmzeit.",
-      "sec": 16,
-      "lime": false
-    },
-    {
-      "von": "2026-12-17",
-      "bis": "2026-12-17",
-      "kicker": "Kaminmoment",
-      "title": "Wärme spüren",
-      "text": "Schließen Sie die Augen und stellen Sie sich das Kaminfeuer vor. Spüren Sie die Wärme in den Händen. Drei Atemzüge.",
-      "sec": 16,
-      "lime": false
-    },
-    {
-      "von": "2026-12-18",
-      "bis": "2026-12-18",
-      "kicker": "Kaminmoment",
-      "title": "Seitliche Dehnung",
-      "text": "Im Sitzen einen Arm über den Kopf führen und sich sanft zur Seite neigen. Drei Atemzüge, dann die andere Seite.",
-      "sec": 16,
-      "lime": false
-    },
-    {
-      "von": "2026-12-19",
-      "bis": "2026-12-19",
-      "kicker": "Kaminmoment",
-      "title": "Ein schöner Moment",
-      "text": "Denken Sie an etwas Schönes von heute und atmen Sie dabei langsam aus. Ein kleiner Moment, der ruhig macht.",
-      "sec": 16,
-      "lime": false
-    },
-    {
       "von": "2026-12-20",
       "bis": "2026-12-20",
       "kicker": "Kaminmoment",
@@ -328,15 +207,6 @@
       "title": "Ankommen",
       "text": "Atmen Sie tief ein und lang aus. Weihnachten darf ruhig sein: Gönnen Sie sich heute einen Moment nur für sich.",
       "sec": 16,
-      "lime": false
-    },
-    {
-      "von": "2026-12-12",
-      "bis": "2026-12-13",
-      "kicker": "3. Advent",
-      "title": "Einen schönen 3. Advent!",
-      "text": "Am dritten Adventssonntag brennen drei Kerzen. Wir wünschen Ihnen ein ruhiges und gemütliches Adventswochenende.",
-      "sec": 12,
       "lime": false
     },
     {
