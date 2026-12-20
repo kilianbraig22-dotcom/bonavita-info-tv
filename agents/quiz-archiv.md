@@ -179,3 +179,19 @@
 2026-12-20 Mitmachen Mythos: Wer mit nassen Haaren hinausgeht, bekommt davon eine Erkältung.
 2026-12-20 Mitmachen Schätzen: Wie viele Schritte gehen Sie ungefähr für einen Kilometer?
 2026-12-20 Mitmachen Muskel: Großer Brustmuskel
+2026-12-21 Ernährung: Aus welcher Frucht wird Guacamole hauptsächlich zubereitet?
+2026-12-21 Medizin: Wo werden beim Erwachsenen die roten Blutkörperchen gebildet?
+2026-12-21 Training: Wie heißt die Übung, bei der Sie an einer Stange hängend das Kinn über die Stange bringen?
+2026-12-21 Medizin: Wie viele Lungenflügel hat der Mensch?
+2026-12-21 Ernährung: Welcher Stoff sorgt dafür, dass Chilischoten scharf schmecken?
+2026-12-21 Training: Was kennzeichnet das Pyramidentraining im Krafttraining?
+2026-12-21 Medizin: Welcher Knochen verbindet das Schulterblatt mit dem Brustbein?
+2026-12-21 Ernährung: Wie heißt das Enzym im Speichel, das schon im Mund mit der Stärkeverdauung beginnt?
+2026-12-21 Ernährung: Welches Gewürz gibt Currypulver vor allem seine gelbe Farbe? (Wartebereich)
+2026-12-21 Medizin: Welcher Teil des Auges regelt, wie viel Licht ins Auge fällt? (Wartebereich)
+2026-12-21 Mitmachen Mythos: Spinat ist der Spitzenreiter unter den eisenreichen Lebensmitteln.
+2026-12-21 Mitmachen Schätzen: Wie lange lebt ein rotes Blutkörperchen ungefähr?
+2026-12-21 Mitmachen Muskel: Beinbeuger
+2026-12-21 Mitmachen Mythos: Wir nutzen nur zehn Prozent unseres Gehirns.
+2026-12-21 Mitmachen Schätzen: Wie viele Kilokalorien liefert ein Gramm Kohlenhydrate?
+2026-12-21 Mitmachen Muskel: Schräge Bauchmuskeln

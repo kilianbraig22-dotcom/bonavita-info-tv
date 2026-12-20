@@ -349,203 +349,6 @@
       "lime": false
     },
     {
-      "von": "2026-12-19",
-      "bis": "2026-12-19",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Welches Gelenk enthält die beiden Menisken?",
-          "o": [
-            "Ellenbogen",
-            "Knie",
-            "Handgelenk"
-          ],
-          "r": 1,
-          "e": "Die Menisken sind Knorpelscheiben im Kniegelenk. Sie verteilen den Druck und dämpfen Stöße."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Wie heißt Traubenzucker in der Fachsprache?",
-          "o": [
-            "Glukose",
-            "Fruktose",
-            "Maltose"
-          ],
-          "r": 0,
-          "e": "Traubenzucker heißt Glukose. Sie ist der wichtigste Energielieferant für Gehirn und Muskeln."
-        },
-        {
-          "k": "Training",
-          "f": "Welche Übung beansprucht mehrere Gelenke gleichzeitig?",
-          "o": [
-            "Bizepscurl",
-            "Beinstrecker",
-            "Kniebeuge"
-          ],
-          "r": 2,
-          "e": "Bei der Kniebeuge bewegen sich Hüfte, Knie und Sprunggelenk gemeinsam. Solche Übungen nennt man Mehrgelenkübungen."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Lebensmittel enthält pro 100 g am meisten Vitamin C?",
-          "o": [
-            "Rote Paprika",
-            "Orange",
-            "Apfel"
-          ],
-          "r": 0,
-          "e": "Rote Paprika enthält mehr Vitamin C als eine Orange. Äpfel enthalten vergleichsweise wenig."
-        },
-        {
-          "k": "Medizin",
-          "f": "Welcher Nerv kribbelt, wenn Sie sich den „Musikantenknochen“ stoßen?",
-          "o": [
-            "Speichennerv",
-            "Ellennerv",
-            "Mittelnerv"
-          ],
-          "r": 1,
-          "e": "Am Ellenbogen verläuft der Ellennerv direkt unter der Haut. Ein Stoß dort kann bis in den kleinen Finger kribbeln.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Was gibt der glykämische Index an?",
-          "o": [
-            "Den Kaloriengehalt",
-            "Den Fettgehalt",
-            "Wie schnell Blutzucker steigt"
-          ],
-          "r": 2,
-          "e": "Der glykämische Index zeigt, wie stark und wie schnell ein Lebensmittel den Blutzuckerspiegel ansteigen lässt.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Was beschreibt der Begriff Kraftausdauer?",
-          "o": [
-            "Einmal maximal schwer heben",
-            "Kraft über viele Wiederholungen halten",
-            "Besonders schnell antreten"
-          ],
-          "r": 1,
-          "e": "Kraftausdauer ist die Fähigkeit, Kraft über längere Zeit oder viele Wiederholungen aufzubringen, ohne schnell zu ermüden.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "In welchem Organ wird das Stresshormon Cortisol gebildet?",
-          "o": [
-            "Schilddrüse",
-            "Nebenniere",
-            "Bauchspeicheldrüse"
-          ],
-          "r": 1,
-          "e": "Cortisol entsteht in der Nebennierenrinde. Es beeinflusst unter anderem Stoffwechsel und Energiebereitstellung.",
-          "stufe": 3
-        }
-      ],
-      "quizPhysio": [
-        {
-          "k": "Medizin",
-          "f": "Welches Gelenk enthält die beiden Menisken?",
-          "o": [
-            "Ellenbogen",
-            "Knie",
-            "Handgelenk"
-          ],
-          "r": 1,
-          "e": "Die Menisken sind Knorpelscheiben im Kniegelenk. Sie verteilen den Druck und dämpfen Stöße."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Wie heißt Traubenzucker in der Fachsprache?",
-          "o": [
-            "Glukose",
-            "Fruktose",
-            "Maltose"
-          ],
-          "r": 0,
-          "e": "Traubenzucker heißt Glukose. Sie ist der wichtigste Energielieferant für Gehirn und Muskeln."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welcher Stoff wird in Deutschland häufig dem Speisesalz zugesetzt?",
-          "o": [
-            "Eisen",
-            "Magnesium",
-            "Jod"
-          ],
-          "r": 2,
-          "e": "Jodsalz hilft, den Jodbedarf zu decken. Die Schilddrüse braucht Jod für ihre Hormone."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Lebensmittel enthält pro 100 g am meisten Vitamin C?",
-          "o": [
-            "Rote Paprika",
-            "Orange",
-            "Apfel"
-          ],
-          "r": 0,
-          "e": "Rote Paprika enthält mehr Vitamin C als eine Orange. Äpfel enthalten vergleichsweise wenig."
-        },
-        {
-          "k": "Medizin",
-          "f": "Welcher Nerv kribbelt, wenn Sie sich den „Musikantenknochen“ stoßen?",
-          "o": [
-            "Speichennerv",
-            "Ellennerv",
-            "Mittelnerv"
-          ],
-          "r": 1,
-          "e": "Am Ellenbogen verläuft der Ellennerv direkt unter der Haut. Ein Stoß dort kann bis in den kleinen Finger kribbeln.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Was gibt der glykämische Index an?",
-          "o": [
-            "Den Kaloriengehalt",
-            "Den Fettgehalt",
-            "Wie schnell Blutzucker steigt"
-          ],
-          "r": 2,
-          "e": "Der glykämische Index zeigt, wie stark und wie schnell ein Lebensmittel den Blutzuckerspiegel ansteigen lässt.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt der rote Blutfarbstoff, an den sich Sauerstoff bindet?",
-          "o": [
-            "Hämoglobin",
-            "Melanin",
-            "Keratin"
-          ],
-          "r": 0,
-          "e": "Hämoglobin steckt in den roten Blutkörperchen und transportiert Sauerstoff von der Lunge in den Körper.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "In welchem Organ wird das Stresshormon Cortisol gebildet?",
-          "o": [
-            "Schilddrüse",
-            "Nebenniere",
-            "Bauchspeicheldrüse"
-          ],
-          "r": 1,
-          "e": "Cortisol entsteht in der Nebennierenrinde. Es beeinflusst unter anderem Stoffwechsel und Energiebereitstellung.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
       "von": "2026-12-20",
       "bis": "2026-12-20",
       "kicker": "Quiz des Tages",
@@ -800,71 +603,6 @@
       ]
     },
     {
-      "von": "2026-12-19",
-      "bis": "2026-12-19",
-      "kicker": "Mitmachen",
-      "title": "Mitmachen",
-      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
-      "sec": 24,
-      "lime": false,
-      "mitmachen": [
-        {
-          "typ": "mythos",
-          "k": "Medizin",
-          "f": "Fingerknacken verursacht Arthrose.",
-          "fakt": false,
-          "e": "Untersuchungen fanden keinen Zusammenhang. Das Knacken entsteht durch Gasbläschen in der Gelenkflüssigkeit."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie oft atmet ein Erwachsener in Ruhe pro Minute?",
-          "a": "12- bis 18-mal",
-          "e": "In Ruhe atmen Erwachsene etwa 12- bis 18-mal pro Minute, bei Belastung deutlich öfter."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "quadrizeps",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Quadrizeps",
-            "Schneidermuskel",
-            "Schienbeinmuskel"
-          ],
-          "r": 0,
-          "e": "Der vierköpfige Oberschenkelmuskel streckt das Knie, zum Beispiel beim Aufstehen."
-        },
-        {
-          "typ": "mythos",
-          "k": "Training",
-          "f": "Muskeln wachsen vor allem in der Erholung nach dem Training.",
-          "fakt": true,
-          "e": "Das Training setzt den Reiz, aufgebaut wird in den Pausen danach. Ausreichend Schlaf und Eiweiß unterstützen das."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Ernährung",
-          "f": "Wie viel Speichel bildet ein Mensch am Tag ungefähr?",
-          "a": "0,5 bis 1,5 Liter",
-          "e": "Speichel befeuchtet die Nahrung und beginnt schon im Mund mit der Verdauung von Stärke."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "trapezmuskel",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Breiter Rückenmuskel",
-            "Deltamuskel",
-            "Trapezmuskel"
-          ],
-          "r": 2,
-          "e": "Der Trapezmuskel bewegt und stabilisiert die Schulterblätter, etwa beim Hochziehen der Schultern."
-        }
-      ]
-    },
-    {
       "von": "2026-12-20",
       "bis": "2026-12-20",
       "kicker": "Mitmachen",
@@ -926,6 +664,268 @@
           ],
           "r": 0,
           "e": "Der große Brustmuskel zieht den Arm nach vorn und zur Körpermitte, etwa beim Umarmen oder Liegestütz."
+        }
+      ]
+    },
+    {
+      "von": "2026-12-21",
+      "bis": "2026-12-21",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Ernährung",
+          "f": "Aus welcher Frucht wird Guacamole hauptsächlich zubereitet?",
+          "o": [
+            "Avocado",
+            "Limette",
+            "Tomate"
+          ],
+          "r": 0,
+          "e": "Guacamole ist ein mexikanischer Dip aus zerdrückter Avocado, meist verfeinert mit Limettensaft, Salz und Zwiebeln."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wo werden beim Erwachsenen die roten Blutkörperchen gebildet?",
+          "o": [
+            "Milz",
+            "Leber",
+            "Knochenmark"
+          ],
+          "r": 2,
+          "e": "Rote Blutkörperchen entstehen im roten Knochenmark, beim Erwachsenen vor allem in Becken, Wirbeln, Rippen und Brustbein."
+        },
+        {
+          "k": "Training",
+          "f": "Wie heißt die Übung, bei der Sie an einer Stange hängend das Kinn über die Stange bringen?",
+          "o": [
+            "Dips",
+            "Klimmzug",
+            "Kreuzheben"
+          ],
+          "r": 1,
+          "e": "Der Klimmzug kräftigt vor allem den breiten Rückenmuskel und die Armbeuger. Er gilt als anspruchsvolle Übung mit dem eigenen Körpergewicht."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie viele Lungenflügel hat der Mensch?",
+          "o": [
+            "Einen",
+            "Zwei",
+            "Drei"
+          ],
+          "r": 1,
+          "e": "Der Mensch hat einen rechten und einen linken Lungenflügel. Der linke ist etwas kleiner, weil dort das Herz Platz braucht."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welcher Stoff sorgt dafür, dass Chilischoten scharf schmecken?",
+          "o": [
+            "Piperin",
+            "Capsaicin",
+            "Koffein"
+          ],
+          "r": 1,
+          "e": "Capsaicin reizt Schmerz- und Wärmerezeptoren im Mund. Piperin ist dagegen der Scharfstoff im Pfeffer.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Was kennzeichnet das Pyramidentraining im Krafttraining?",
+          "o": [
+            "Drei Übungen ohne Pause",
+            "Training an drei Tagen",
+            "Mehr Gewicht, weniger Wiederholungen"
+          ],
+          "r": 2,
+          "e": "Bei der Pyramide steigt das Gewicht von Satz zu Satz, während die Zahl der Wiederholungen sinkt.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Knochen verbindet das Schulterblatt mit dem Brustbein?",
+          "o": [
+            "Schlüsselbein",
+            "Oberarmknochen",
+            "Erste Rippe"
+          ],
+          "r": 0,
+          "e": "Das Schlüsselbein ist die einzige knöcherne Verbindung zwischen Schultergürtel und Rumpf.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Wie heißt das Enzym im Speichel, das schon im Mund mit der Stärkeverdauung beginnt?",
+          "o": [
+            "Pepsin",
+            "Lipase",
+            "Amylase"
+          ],
+          "r": 2,
+          "e": "Die Amylase spaltet Stärke in kleinere Zuckerbausteine. Deshalb schmeckt Brot nach längerem Kauen leicht süß.",
+          "stufe": 3
+        }
+      ],
+      "quizPhysio": [
+        {
+          "k": "Ernährung",
+          "f": "Aus welcher Frucht wird Guacamole hauptsächlich zubereitet?",
+          "o": [
+            "Avocado",
+            "Limette",
+            "Tomate"
+          ],
+          "r": 0,
+          "e": "Guacamole ist ein mexikanischer Dip aus zerdrückter Avocado, meist verfeinert mit Limettensaft, Salz und Zwiebeln."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wo werden beim Erwachsenen die roten Blutkörperchen gebildet?",
+          "o": [
+            "Milz",
+            "Leber",
+            "Knochenmark"
+          ],
+          "r": 2,
+          "e": "Rote Blutkörperchen entstehen im roten Knochenmark, beim Erwachsenen vor allem in Becken, Wirbeln, Rippen und Brustbein."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches Gewürz gibt Currypulver vor allem seine gelbe Farbe?",
+          "o": [
+            "Safran",
+            "Paprika",
+            "Kurkuma"
+          ],
+          "r": 2,
+          "e": "Kurkuma, auch Gelbwurz genannt, enthält den gelben Farbstoff Curcumin. Es ist ein Hauptbestandteil vieler Currymischungen."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie viele Lungenflügel hat der Mensch?",
+          "o": [
+            "Einen",
+            "Zwei",
+            "Drei"
+          ],
+          "r": 1,
+          "e": "Der Mensch hat einen rechten und einen linken Lungenflügel. Der linke ist etwas kleiner, weil dort das Herz Platz braucht."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welcher Stoff sorgt dafür, dass Chilischoten scharf schmecken?",
+          "o": [
+            "Piperin",
+            "Capsaicin",
+            "Koffein"
+          ],
+          "r": 1,
+          "e": "Capsaicin reizt Schmerz- und Wärmerezeptoren im Mund. Piperin ist dagegen der Scharfstoff im Pfeffer.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Teil des Auges regelt, wie viel Licht ins Auge fällt?",
+          "o": [
+            "Linse",
+            "Regenbogenhaut",
+            "Netzhaut"
+          ],
+          "r": 1,
+          "e": "Die Regenbogenhaut (Iris) verengt oder weitet die Pupille. So fällt bei Helligkeit weniger und bei Dunkelheit mehr Licht ein.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Knochen verbindet das Schulterblatt mit dem Brustbein?",
+          "o": [
+            "Schlüsselbein",
+            "Oberarmknochen",
+            "Erste Rippe"
+          ],
+          "r": 0,
+          "e": "Das Schlüsselbein ist die einzige knöcherne Verbindung zwischen Schultergürtel und Rumpf.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Wie heißt das Enzym im Speichel, das schon im Mund mit der Stärkeverdauung beginnt?",
+          "o": [
+            "Pepsin",
+            "Lipase",
+            "Amylase"
+          ],
+          "r": 2,
+          "e": "Die Amylase spaltet Stärke in kleinere Zuckerbausteine. Deshalb schmeckt Brot nach längerem Kauen leicht süß.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2026-12-21",
+      "bis": "2026-12-21",
+      "kicker": "Mitmachen",
+      "title": "Mitmachen",
+      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
+      "sec": 24,
+      "lime": false,
+      "mitmachen": [
+        {
+          "typ": "mythos",
+          "k": "Ernährung",
+          "f": "Spinat ist der Spitzenreiter unter den eisenreichen Lebensmitteln.",
+          "fakt": false,
+          "e": "Spinat enthält Eisen, aber nicht außergewöhnlich viel. Hülsenfrüchte oder Fleisch liefern teils mehr, und aus Fleisch nimmt der Körper Eisen besser auf."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie lange lebt ein rotes Blutkörperchen ungefähr?",
+          "a": "etwa 120 Tage",
+          "e": "Danach werden die roten Blutkörperchen vor allem in Milz und Leber abgebaut und laufend durch neue ersetzt."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "beinbeuger",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Beinbeuger",
+            "Gesäßmuskel",
+            "Wadenmuskel"
+          ],
+          "r": 0,
+          "e": "Die Beinbeuger an der Rückseite des Oberschenkels beugen das Knie und strecken die Hüfte."
+        },
+        {
+          "typ": "mythos",
+          "k": "Medizin",
+          "f": "Wir nutzen nur zehn Prozent unseres Gehirns.",
+          "fakt": false,
+          "e": "Bildgebende Verfahren zeigen, dass im Laufe eines Tages praktisch alle Bereiche des Gehirns aktiv sind."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Ernährung",
+          "f": "Wie viele Kilokalorien liefert ein Gramm Kohlenhydrate?",
+          "a": "etwa 4 kcal",
+          "e": "Kohlenhydrate und Eiweiß liefern je rund 4 kcal pro Gramm, Fett dagegen etwa 9 kcal."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "schraege_bauchmuskeln",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Gerader Bauchmuskel",
+            "Schräge Bauchmuskeln",
+            "Breiter Rückenmuskel"
+          ],
+          "r": 1,
+          "e": "Die schrägen Bauchmuskeln drehen und neigen den Rumpf zur Seite und stabilisieren ihn."
         }
       ]
     }
