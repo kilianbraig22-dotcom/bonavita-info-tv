@@ -127,7 +127,7 @@ canvas{display:block}
 .tl-now::before{content:attr(data-t);position:absolute;top:-6px;left:50%;transform:translate(-50%,-100%);background:var(--fg);color:var(--ink);font-size:30px;padding:2px 14px;border-radius:14px;font-variant-numeric:tabular-nums;font-weight:700}
 .tl-now::after{content:"";position:absolute;bottom:-9px;left:50%;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:var(--fg);animation:blink 1.6s ease-in-out infinite}
 @keyframes blink{50%{opacity:.35;transform:scale(.7)}}
-.pill{justify-self:start;display:inline-flex;align-items:center;gap:14px;font-size:33px;white-space:nowrap;padding:12px 26px;border-radius:99px;background:#2a2e24;color:var(--mute)}
+.pill{justify-self:start;display:inline-flex;align-items:center;gap:12px;font-size:28px;white-space:nowrap;padding:12px 18px;border-radius:99px;background:#2a2e24;color:var(--mute)}
 .pill::before{content:"";width:20px;height:20px;border-radius:50%;background:#6c7262}
 .pill.on{background:var(--lime);color:var(--lime-ink)}
 .pill.on::before{background:var(--lime-ink);animation:blink 1.4s ease-in-out infinite}
@@ -192,7 +192,7 @@ tr.today td.closed{color:var(--d1)}
 .slide.active .breath .h1{animation:br 8s ease-in-out .18s infinite}
 .slide.active .breath .h2{animation:br 8s ease-in-out .36s infinite}
 @keyframes br{0%,100%{transform:scale(.5)}44%{transform:scale(1)}}
-.blabel{position:relative;height:86px;margin-top:40px;text-align:center;font-family:var(--f-display);font-weight:800;font-size:76px}
+.blabel{position:relative;align-self:stretch;height:86px;margin-top:40px;text-align:center;font-family:var(--f-display);font-weight:800;font-size:76px}
 .blabel span{position:absolute;left:0;right:0;opacity:0}
 .slide.active .blabel .in{animation:lin 8s infinite}
 .slide.active .blabel .out{animation:lout 8s infinite}

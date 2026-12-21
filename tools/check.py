@@ -205,6 +205,19 @@ with sync_playwright() as p:
             if n != 1: errs.append(f"Wartebereich-TV {a['von']}: Quiz-Folie fehlt ({n})")
         except Exception as e:
             errs.append(f'Wartebereich-TV Quiz: {e}')
+    # „Heute geöffnet“ auf beiden TVs: Status-Schild darf nicht über den Zeilenrand laufen (sonst verdeckt der Schneemann den Text).
+    # Atem-Beschriftung: muss auch im Wartebereich mittig unter dem Kreis stehen
+    for tv in ('training', 'physio'):
+        try:
+            pg.goto(base.replace('training/', tv + '/') + '?sday=12-14&season=xm&hw=0&hold=1&manual=1', wait_until='load'); pg.wait_for_timeout(500)
+            for on in (False, True):
+                for txt in ('Für heute geschlossen', 'Heute geschlossen', 'Jetzt geöffnet', 'Öffnet um 13:00 Uhr'):
+                    ueber = pg.evaluate("([t,on])=>{const s=document.getElementById('tl').closest('.slide');show([...document.querySelectorAll('.slide')].indexOf(s));return Math.max(...[...document.querySelectorAll('#tl .tl-row')].map(r=>{const p=r.querySelector('.pill');p.textContent=t;p.className='pill'+(on?' on':'');return p.offsetLeft+p.offsetWidth-r.offsetLeft-r.offsetWidth}))}", [txt, on])
+                    if ueber > 1: errs.append(f'{tv} Heute geöffnet: Schild „{txt}“ ragt {round(ueber)}px über den Rand')
+            schief = pg.evaluate("[...document.querySelectorAll('.slide .blabel span')].filter(e=>!e.offsetWidth).map(e=>e.textContent)")
+            for x in schief: errs.append(f'{tv}: Atem-Beschriftung nicht unter dem Kreis zentriert – {x}')
+        except Exception as e:
+            errs.append(f'{tv} Heute geöffnet: {e}')
     # Mitmach-Folie: auf beiden TVs vorhanden, wenn es für den Tag Inhalte gibt
     for a in [a for a in c.get('aktionen', []) if a.get('mitmachen') and a.get('von')][:1]:
         for tv in ('training', 'physio'):
