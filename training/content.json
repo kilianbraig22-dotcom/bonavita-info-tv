@@ -219,203 +219,6 @@
       "lime": false
     },
     {
-      "von": "2026-12-20",
-      "bis": "2026-12-20",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Welches Organ baut Alkohol im Körper hauptsächlich ab?",
-          "o": [
-            "Niere",
-            "Magen",
-            "Leber"
-          ],
-          "r": 2,
-          "e": "Den größten Teil des Alkohols baut die Leber ab. Das geht nur langsam und lässt sich nicht beschleunigen."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Aus welcher Getreideart wird Popcorn hergestellt?",
-          "o": [
-            "Weizen",
-            "Mais",
-            "Reis"
-          ],
-          "r": 1,
-          "e": "Popcorn entsteht aus speziellem Puffmais. Beim Erhitzen verdampft das Wasser im Korn und sprengt die Schale."
-        },
-        {
-          "k": "Training",
-          "f": "Wie heißt die Halteübung, bei der Sie den Körper gestreckt auf Unterarmen und Zehen halten?",
-          "o": [
-            "Plank",
-            "Crunch",
-            "Burpee"
-          ],
-          "r": 0,
-          "e": "Die Plank kräftigt vor allem die Rumpfmuskulatur. Der Körper bildet dabei eine gerade Linie von Kopf bis Fuß."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welche dieser „Nüsse“ ist botanisch eine Hülsenfrucht?",
-          "o": [
-            "Walnuss",
-            "Haselnuss",
-            "Erdnuss"
-          ],
-          "r": 2,
-          "e": "Die Erdnuss ist mit Erbsen und Bohnen verwandt. Ihre Hülsen reifen im Boden heran."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welcher Mineralstoff steckt besonders reichlich in Bananen?",
-          "o": [
-            "Jod",
-            "Kalium",
-            "Fluorid"
-          ],
-          "r": 1,
-          "e": "Bananen sind für ihren hohen Kaliumgehalt bekannt. Kalium ist unter anderem wichtig für Nerven und Muskeln.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Was bedeutet ein Supersatz im Krafttraining?",
-          "o": [
-            "Ein Satz bis zur Erschöpfung",
-            "Ein besonders schwerer Satz",
-            "Zwei Übungen direkt nacheinander"
-          ],
-          "r": 2,
-          "e": "Beim Supersatz folgen zwei Übungen ohne Pause aufeinander, oft für Muskel und Gegenspieler. Das spart Zeit.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "In welchen Blutgefäßen findet der Austausch von Sauerstoff mit dem Gewebe statt?",
-          "o": [
-            "Kapillaren",
-            "Venen",
-            "Arterien"
-          ],
-          "r": 0,
-          "e": "Kapillaren sind haarfeine Gefäße mit sehr dünner Wand. Dort gelangen Sauerstoff und Nährstoffe ins Gewebe.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt ein Band, das Knochen mit Knochen verbindet, in der Fachsprache?",
-          "o": [
-            "Tendo",
-            "Ligamentum",
-            "Fascia"
-          ],
-          "r": 1,
-          "e": "Ligamentum ist der Fachbegriff für ein Band. Tendo bezeichnet die Sehne, Fascia die bindegewebige Hülle.",
-          "stufe": 3
-        }
-      ],
-      "quizPhysio": [
-        {
-          "k": "Medizin",
-          "f": "Welches Organ baut Alkohol im Körper hauptsächlich ab?",
-          "o": [
-            "Niere",
-            "Magen",
-            "Leber"
-          ],
-          "r": 2,
-          "e": "Den größten Teil des Alkohols baut die Leber ab. Das geht nur langsam und lässt sich nicht beschleunigen."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Aus welcher Getreideart wird Popcorn hergestellt?",
-          "o": [
-            "Weizen",
-            "Mais",
-            "Reis"
-          ],
-          "r": 1,
-          "e": "Popcorn entsteht aus speziellem Puffmais. Beim Erhitzen verdampft das Wasser im Korn und sprengt die Schale."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wo im Körper sitzen die Stimmbänder?",
-          "o": [
-            "Kehlkopf",
-            "Nasennebenhöhle",
-            "Speiseröhre"
-          ],
-          "r": 0,
-          "e": "Die Stimmbänder liegen im Kehlkopf. Strömt Luft vorbei, schwingen sie und erzeugen so die Stimme."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welche dieser „Nüsse“ ist botanisch eine Hülsenfrucht?",
-          "o": [
-            "Walnuss",
-            "Haselnuss",
-            "Erdnuss"
-          ],
-          "r": 2,
-          "e": "Die Erdnuss ist mit Erbsen und Bohnen verwandt. Ihre Hülsen reifen im Boden heran."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welcher Mineralstoff steckt besonders reichlich in Bananen?",
-          "o": [
-            "Jod",
-            "Kalium",
-            "Fluorid"
-          ],
-          "r": 1,
-          "e": "Bananen sind für ihren hohen Kaliumgehalt bekannt. Kalium ist unter anderem wichtig für Nerven und Muskeln.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Gemüse gehört botanisch zu den Kürbisgewächsen?",
-          "o": [
-            "Paprika",
-            "Gurke",
-            "Aubergine"
-          ],
-          "r": 1,
-          "e": "Die Gurke ist mit Kürbis und Zucchini verwandt. Paprika und Aubergine gehören zu den Nachtschattengewächsen.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "In welchen Blutgefäßen findet der Austausch von Sauerstoff mit dem Gewebe statt?",
-          "o": [
-            "Kapillaren",
-            "Venen",
-            "Arterien"
-          ],
-          "r": 0,
-          "e": "Kapillaren sind haarfeine Gefäße mit sehr dünner Wand. Dort gelangen Sauerstoff und Nährstoffe ins Gewebe.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt ein Band, das Knochen mit Knochen verbindet, in der Fachsprache?",
-          "o": [
-            "Tendo",
-            "Ligamentum",
-            "Fascia"
-          ],
-          "r": 1,
-          "e": "Ligamentum ist der Fachbegriff für ein Band. Tendo bezeichnet die Sehne, Fascia die bindegewebige Hülle.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
       "von": "2026-12-10",
       "bis": "2027-01-02",
       "kicker": "Öffnungszeiten",
@@ -469,71 +272,6 @@
               "x": 0
             }
           ]
-        }
-      ]
-    },
-    {
-      "von": "2026-12-20",
-      "bis": "2026-12-20",
-      "kicker": "Mitmachen",
-      "title": "Mitmachen",
-      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
-      "sec": 24,
-      "lime": false,
-      "mitmachen": [
-        {
-          "typ": "mythos",
-          "k": "Ernährung",
-          "f": "Braune Eier sind gesünder als weiße.",
-          "fakt": false,
-          "e": "Die Schalenfarbe hängt von der Hühnerrasse ab. Auf die Nährstoffe im Ei hat sie keinen Einfluss."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie viel Blut hat ein Erwachsener ungefähr im Körper?",
-          "a": "4 bis 6 Liter",
-          "e": "Bei Erwachsenen macht das Blut etwa 7 bis 8 Prozent des Körpergewichts aus."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "wadenmuskel",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Schienbeinmuskel",
-            "Wadenmuskel",
-            "Beinbeuger"
-          ],
-          "r": 1,
-          "e": "Der Wadenmuskel hebt die Ferse an, etwa beim Zehenstand oder beim Abdrücken im Gehen."
-        },
-        {
-          "typ": "mythos",
-          "k": "Medizin",
-          "f": "Wer mit nassen Haaren hinausgeht, bekommt davon eine Erkältung.",
-          "fakt": false,
-          "e": "Erkältungen werden durch Viren ausgelöst. Nasse Haare allein machen ohne Viren keine Erkältung."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Training",
-          "f": "Wie viele Schritte gehen Sie ungefähr für einen Kilometer?",
-          "a": "etwa 1250 bis 1450",
-          "e": "Bei einer üblichen Schrittlänge von 70 bis 80 Zentimetern sind es rund 1250 bis 1450 Schritte."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "brustmuskel",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Großer Brustmuskel",
-            "Deltamuskel",
-            "Breiter Rückenmuskel"
-          ],
-          "r": 0,
-          "e": "Der große Brustmuskel zieht den Arm nach vorn und zur Körpermitte, etwa beim Umarmen oder Liegestütz."
         }
       ]
     },
@@ -796,6 +534,268 @@
           ],
           "r": 1,
           "e": "Die schrägen Bauchmuskeln drehen und neigen den Rumpf zur Seite und stabilisieren ihn."
+        }
+      ]
+    },
+    {
+      "von": "2026-12-22",
+      "bis": "2026-12-22",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Welcher Sinn leidet bei starkem Schnupfen oft deutlich mit?",
+          "o": [
+            "Tastsinn",
+            "Geschmackssinn",
+            "Gleichgewichtssinn"
+          ],
+          "r": 1,
+          "e": "Viel von dem, was wir als Geschmack erleben, ist eigentlich Geruch. Ist die Nase zu, schmeckt Essen oft fade."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Woraus wird Marzipan vor allem hergestellt?",
+          "o": [
+            "Haselnüsse",
+            "Walnüsse",
+            "Mandeln"
+          ],
+          "r": 2,
+          "e": "Marzipan besteht aus fein gemahlenen Mandeln und Zucker. Ein ähnliches Produkt aus Aprikosenkernen heißt Persipan."
+        },
+        {
+          "k": "Training",
+          "f": "Wie heißt die Übung, bei der Sie im Liegen den Oberkörper Richtung Knie einrollen?",
+          "o": [
+            "Crunch",
+            "Plank",
+            "Superman"
+          ],
+          "r": 0,
+          "e": "Der Crunch kräftigt vor allem den geraden Bauchmuskel. Die Bewegung ist klein: Nur der obere Rücken hebt sich vom Boden ab."
+        },
+        {
+          "k": "Medizin",
+          "f": "Welche Farbe hat sauerstoffarmes Blut in Wirklichkeit?",
+          "o": [
+            "Blau",
+            "Dunkelrot",
+            "Grünlich"
+          ],
+          "r": 1,
+          "e": "Blut ist immer rot. Sauerstoffarmes Blut ist nur dunkler. Venen wirken durch die Haut bläulich, weil Licht unterschiedlich gestreut wird."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Aus welchem Teil einer Pflanze wird Zimt gewonnen?",
+          "o": [
+            "Samen",
+            "Blüte",
+            "Rinde"
+          ],
+          "r": 2,
+          "e": "Zimt ist die getrocknete Innenrinde von Zimtbäumen. Beim Trocknen rollt sie sich zu den typischen Stangen ein.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Wie nennt man die Fähigkeit, auf ein Signal möglichst rasch zu antworten?",
+          "o": [
+            "Beweglichkeit",
+            "Reaktionsfähigkeit",
+            "Kraftausdauer"
+          ],
+          "r": 1,
+          "e": "Die Reaktionsfähigkeit zählt zu den koordinativen Fähigkeiten. Sie lässt sich zum Beispiel mit Ballspielen oder Startübungen schulen.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welches Hormon hilft dem Körper, abends müde zu werden?",
+          "o": [
+            "Adrenalin",
+            "Insulin",
+            "Melatonin"
+          ],
+          "r": 2,
+          "e": "Melatonin wird vor allem bei Dunkelheit gebildet und steuert den Schlaf-Wach-Rhythmus mit. Helles Licht am Abend kann es bremsen.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Wie heißt der höchste Sauerstoffverbrauch, den Sie bei voller Belastung erreichen?",
+          "o": [
+            "VO2max",
+            "Laktatschwelle",
+            "Grundumsatz"
+          ],
+          "r": 0,
+          "e": "Die VO2max gibt an, wie viel Sauerstoff der Körper pro Minute höchstens aufnehmen und verwerten kann. Sie gilt als Maß der Ausdauer.",
+          "stufe": 3
+        }
+      ],
+      "quizPhysio": [
+        {
+          "k": "Medizin",
+          "f": "Welcher Sinn leidet bei starkem Schnupfen oft deutlich mit?",
+          "o": [
+            "Tastsinn",
+            "Geschmackssinn",
+            "Gleichgewichtssinn"
+          ],
+          "r": 1,
+          "e": "Viel von dem, was wir als Geschmack erleben, ist eigentlich Geruch. Ist die Nase zu, schmeckt Essen oft fade."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Woraus wird Marzipan vor allem hergestellt?",
+          "o": [
+            "Haselnüsse",
+            "Walnüsse",
+            "Mandeln"
+          ],
+          "r": 2,
+          "e": "Marzipan besteht aus fein gemahlenen Mandeln und Zucker. Ein ähnliches Produkt aus Aprikosenkernen heißt Persipan."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Was entsteht, wenn Milchsäurebakterien Milch dicklegen?",
+          "o": [
+            "Joghurt",
+            "Butter",
+            "Sahne"
+          ],
+          "r": 0,
+          "e": "Milchsäurebakterien wandeln Milchzucker in Milchsäure um. Dadurch wird die Milch dick und leicht säuerlich: Es entsteht Joghurt."
+        },
+        {
+          "k": "Medizin",
+          "f": "Welche Farbe hat sauerstoffarmes Blut in Wirklichkeit?",
+          "o": [
+            "Blau",
+            "Dunkelrot",
+            "Grünlich"
+          ],
+          "r": 1,
+          "e": "Blut ist immer rot. Sauerstoffarmes Blut ist nur dunkler. Venen wirken durch die Haut bläulich, weil Licht unterschiedlich gestreut wird."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Aus welchem Teil einer Pflanze wird Zimt gewonnen?",
+          "o": [
+            "Samen",
+            "Blüte",
+            "Rinde"
+          ],
+          "r": 2,
+          "e": "Zimt ist die getrocknete Innenrinde von Zimtbäumen. Beim Trocknen rollt sie sich zu den typischen Stangen ein.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Abschnitt des Verdauungstrakts ist der längste?",
+          "o": [
+            "Dünndarm",
+            "Dickdarm",
+            "Speiseröhre"
+          ],
+          "r": 0,
+          "e": "Der Dünndarm ist mehrere Meter lang. Dort werden die meisten Nährstoffe aus der Nahrung ins Blut aufgenommen.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welches Hormon hilft dem Körper, abends müde zu werden?",
+          "o": [
+            "Adrenalin",
+            "Insulin",
+            "Melatonin"
+          ],
+          "r": 2,
+          "e": "Melatonin wird vor allem bei Dunkelheit gebildet und steuert den Schlaf-Wach-Rhythmus mit. Helles Licht am Abend kann es bremsen.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches Hormon aus dem Fettgewebe meldet dem Gehirn, dass genug Energie gespeichert ist?",
+          "o": [
+            "Ghrelin",
+            "Glukagon",
+            "Leptin"
+          ],
+          "r": 2,
+          "e": "Leptin wird von Fettzellen gebildet und dämpft das Hungergefühl. Ghrelin aus dem Magen wirkt dagegen appetitanregend.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2026-12-22",
+      "bis": "2026-12-22",
+      "kicker": "Mitmachen",
+      "title": "Mitmachen",
+      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
+      "sec": 24,
+      "lime": false,
+      "mitmachen": [
+        {
+          "typ": "mythos",
+          "k": "Ernährung",
+          "f": "Zucker macht Kinder hyperaktiv.",
+          "fakt": false,
+          "e": "Kontrollierte Studien fanden keinen solchen Zusammenhang. Oft ist eher die aufregende Situation schuld, etwa eine Feier."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie viele Haare verliert ein Mensch pro Tag ungefähr?",
+          "a": "etwa 50 bis 100",
+          "e": "Das ist normal: Haare wachsen in Zyklen, fallen am Ende ihrer Wachstumsphase aus und wachsen nach."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "deltamuskel",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Trapezmuskel",
+            "Deltamuskel",
+            "Bizeps"
+          ],
+          "r": 1,
+          "e": "Der Deltamuskel umhüllt die Schulter wie eine Kappe und hebt den Arm zur Seite, nach vorn und nach hinten."
+        },
+        {
+          "typ": "mythos",
+          "k": "Training",
+          "f": "Nur ein Training mit Muskelkater ist ein gutes Training.",
+          "fakt": false,
+          "e": "Muskelkater zeigt vor allem eine ungewohnte Belastung an. Auch ganz ohne Muskelkater kann ein Training sehr wirksam sein."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie viel wiegt das Gehirn eines Erwachsenen ungefähr?",
+          "a": "etwa 1,3 bis 1,4 kg",
+          "e": "Das sind nur rund 2 Prozent des Körpergewichts. In Ruhe verbraucht das Gehirn aber etwa ein Fünftel der Energie."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "trizeps",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Bizeps",
+            "Latissimus",
+            "Trizeps"
+          ],
+          "r": 2,
+          "e": "Der dreiköpfige Oberarmmuskel an der Rückseite streckt den Ellenbogen, etwa beim Abstützen oder bei Liegestützen."
         }
       ]
     }

@@ -195,3 +195,20 @@
 2026-12-21 Mitmachen Mythos: Wir nutzen nur zehn Prozent unseres Gehirns.
 2026-12-21 Mitmachen Schätzen: Wie viele Kilokalorien liefert ein Gramm Kohlenhydrate?
 2026-12-21 Mitmachen Muskel: Schräge Bauchmuskeln
+2026-12-22 Medizin: Welcher Sinn leidet bei starkem Schnupfen oft deutlich mit?
+2026-12-22 Ernährung: Woraus wird Marzipan vor allem hergestellt?
+2026-12-22 Training: Wie heißt die Übung, bei der Sie im Liegen den Oberkörper Richtung Knie einrollen?
+2026-12-22 Medizin: Welche Farbe hat sauerstoffarmes Blut in Wirklichkeit?
+2026-12-22 Ernährung: Aus welchem Teil einer Pflanze wird Zimt gewonnen?
+2026-12-22 Training: Wie nennt man die Fähigkeit, auf ein Signal möglichst rasch zu antworten?
+2026-12-22 Medizin: Welches Hormon hilft dem Körper, abends müde zu werden?
+2026-12-22 Training: Wie heißt der höchste Sauerstoffverbrauch, den Sie bei voller Belastung erreichen?
+2026-12-22 Ernährung: Was entsteht, wenn Milchsäurebakterien Milch dicklegen? (Wartebereich)
+2026-12-22 Medizin: Welcher Abschnitt des Verdauungstrakts ist der längste? (Wartebereich)
+2026-12-22 Ernährung: Welches Hormon aus dem Fettgewebe meldet dem Gehirn, dass genug Energie gespeichert ist? (Wartebereich)
+2026-12-22 Mitmachen Mythos: Zucker macht Kinder hyperaktiv.
+2026-12-22 Mitmachen Schätzen: Wie viele Haare verliert ein Mensch pro Tag ungefähr?
+2026-12-22 Mitmachen Muskel: Deltamuskel
+2026-12-22 Mitmachen Mythos: Nur ein Training mit Muskelkater ist ein gutes Training.
+2026-12-22 Mitmachen Schätzen: Wie viel wiegt das Gehirn eines Erwachsenen ungefähr?
+2026-12-22 Mitmachen Muskel: Trizeps
