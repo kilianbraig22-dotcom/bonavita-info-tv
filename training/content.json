@@ -276,268 +276,6 @@
       ]
     },
     {
-      "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Ernährung",
-          "f": "Aus welcher Frucht wird Guacamole hauptsächlich zubereitet?",
-          "o": [
-            "Avocado",
-            "Limette",
-            "Tomate"
-          ],
-          "r": 0,
-          "e": "Guacamole ist ein mexikanischer Dip aus zerdrückter Avocado, meist verfeinert mit Limettensaft, Salz und Zwiebeln."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wo werden beim Erwachsenen die roten Blutkörperchen gebildet?",
-          "o": [
-            "Milz",
-            "Leber",
-            "Knochenmark"
-          ],
-          "r": 2,
-          "e": "Rote Blutkörperchen entstehen im roten Knochenmark, beim Erwachsenen vor allem in Becken, Wirbeln, Rippen und Brustbein."
-        },
-        {
-          "k": "Training",
-          "f": "Wie heißt die Übung, bei der Sie an einer Stange hängend das Kinn über die Stange bringen?",
-          "o": [
-            "Dips",
-            "Klimmzug",
-            "Kreuzheben"
-          ],
-          "r": 1,
-          "e": "Der Klimmzug kräftigt vor allem den breiten Rückenmuskel und die Armbeuger. Er gilt als anspruchsvolle Übung mit dem eigenen Körpergewicht."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie viele Lungenflügel hat der Mensch?",
-          "o": [
-            "Einen",
-            "Zwei",
-            "Drei"
-          ],
-          "r": 1,
-          "e": "Der Mensch hat einen rechten und einen linken Lungenflügel. Der linke ist etwas kleiner, weil dort das Herz Platz braucht."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welcher Stoff sorgt dafür, dass Chilischoten scharf schmecken?",
-          "o": [
-            "Piperin",
-            "Capsaicin",
-            "Koffein"
-          ],
-          "r": 1,
-          "e": "Capsaicin reizt Schmerz- und Wärmerezeptoren im Mund. Piperin ist dagegen der Scharfstoff im Pfeffer.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Was kennzeichnet das Pyramidentraining im Krafttraining?",
-          "o": [
-            "Drei Übungen ohne Pause",
-            "Training an drei Tagen",
-            "Mehr Gewicht, weniger Wiederholungen"
-          ],
-          "r": 2,
-          "e": "Bei der Pyramide steigt das Gewicht von Satz zu Satz, während die Zahl der Wiederholungen sinkt.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welcher Knochen verbindet das Schulterblatt mit dem Brustbein?",
-          "o": [
-            "Schlüsselbein",
-            "Oberarmknochen",
-            "Erste Rippe"
-          ],
-          "r": 0,
-          "e": "Das Schlüsselbein ist die einzige knöcherne Verbindung zwischen Schultergürtel und Rumpf.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Wie heißt das Enzym im Speichel, das schon im Mund mit der Stärkeverdauung beginnt?",
-          "o": [
-            "Pepsin",
-            "Lipase",
-            "Amylase"
-          ],
-          "r": 2,
-          "e": "Die Amylase spaltet Stärke in kleinere Zuckerbausteine. Deshalb schmeckt Brot nach längerem Kauen leicht süß.",
-          "stufe": 3
-        }
-      ],
-      "quizPhysio": [
-        {
-          "k": "Ernährung",
-          "f": "Aus welcher Frucht wird Guacamole hauptsächlich zubereitet?",
-          "o": [
-            "Avocado",
-            "Limette",
-            "Tomate"
-          ],
-          "r": 0,
-          "e": "Guacamole ist ein mexikanischer Dip aus zerdrückter Avocado, meist verfeinert mit Limettensaft, Salz und Zwiebeln."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wo werden beim Erwachsenen die roten Blutkörperchen gebildet?",
-          "o": [
-            "Milz",
-            "Leber",
-            "Knochenmark"
-          ],
-          "r": 2,
-          "e": "Rote Blutkörperchen entstehen im roten Knochenmark, beim Erwachsenen vor allem in Becken, Wirbeln, Rippen und Brustbein."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Gewürz gibt Currypulver vor allem seine gelbe Farbe?",
-          "o": [
-            "Safran",
-            "Paprika",
-            "Kurkuma"
-          ],
-          "r": 2,
-          "e": "Kurkuma, auch Gelbwurz genannt, enthält den gelben Farbstoff Curcumin. Es ist ein Hauptbestandteil vieler Currymischungen."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie viele Lungenflügel hat der Mensch?",
-          "o": [
-            "Einen",
-            "Zwei",
-            "Drei"
-          ],
-          "r": 1,
-          "e": "Der Mensch hat einen rechten und einen linken Lungenflügel. Der linke ist etwas kleiner, weil dort das Herz Platz braucht."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welcher Stoff sorgt dafür, dass Chilischoten scharf schmecken?",
-          "o": [
-            "Piperin",
-            "Capsaicin",
-            "Koffein"
-          ],
-          "r": 1,
-          "e": "Capsaicin reizt Schmerz- und Wärmerezeptoren im Mund. Piperin ist dagegen der Scharfstoff im Pfeffer.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welcher Teil des Auges regelt, wie viel Licht ins Auge fällt?",
-          "o": [
-            "Linse",
-            "Regenbogenhaut",
-            "Netzhaut"
-          ],
-          "r": 1,
-          "e": "Die Regenbogenhaut (Iris) verengt oder weitet die Pupille. So fällt bei Helligkeit weniger und bei Dunkelheit mehr Licht ein.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welcher Knochen verbindet das Schulterblatt mit dem Brustbein?",
-          "o": [
-            "Schlüsselbein",
-            "Oberarmknochen",
-            "Erste Rippe"
-          ],
-          "r": 0,
-          "e": "Das Schlüsselbein ist die einzige knöcherne Verbindung zwischen Schultergürtel und Rumpf.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Wie heißt das Enzym im Speichel, das schon im Mund mit der Stärkeverdauung beginnt?",
-          "o": [
-            "Pepsin",
-            "Lipase",
-            "Amylase"
-          ],
-          "r": 2,
-          "e": "Die Amylase spaltet Stärke in kleinere Zuckerbausteine. Deshalb schmeckt Brot nach längerem Kauen leicht süß.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
-      "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "kicker": "Mitmachen",
-      "title": "Mitmachen",
-      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
-      "sec": 24,
-      "lime": false,
-      "mitmachen": [
-        {
-          "typ": "mythos",
-          "k": "Ernährung",
-          "f": "Spinat ist der Spitzenreiter unter den eisenreichen Lebensmitteln.",
-          "fakt": false,
-          "e": "Spinat enthält Eisen, aber nicht außergewöhnlich viel. Hülsenfrüchte oder Fleisch liefern teils mehr, und aus Fleisch nimmt der Körper Eisen besser auf."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie lange lebt ein rotes Blutkörperchen ungefähr?",
-          "a": "etwa 120 Tage",
-          "e": "Danach werden die roten Blutkörperchen vor allem in Milz und Leber abgebaut und laufend durch neue ersetzt."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "beinbeuger",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Beinbeuger",
-            "Gesäßmuskel",
-            "Wadenmuskel"
-          ],
-          "r": 0,
-          "e": "Die Beinbeuger an der Rückseite des Oberschenkels beugen das Knie und strecken die Hüfte."
-        },
-        {
-          "typ": "mythos",
-          "k": "Medizin",
-          "f": "Wir nutzen nur zehn Prozent unseres Gehirns.",
-          "fakt": false,
-          "e": "Bildgebende Verfahren zeigen, dass im Laufe eines Tages praktisch alle Bereiche des Gehirns aktiv sind."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Ernährung",
-          "f": "Wie viele Kilokalorien liefert ein Gramm Kohlenhydrate?",
-          "a": "etwa 4 kcal",
-          "e": "Kohlenhydrate und Eiweiß liefern je rund 4 kcal pro Gramm, Fett dagegen etwa 9 kcal."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "schraege_bauchmuskeln",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Gerader Bauchmuskel",
-            "Schräge Bauchmuskeln",
-            "Breiter Rückenmuskel"
-          ],
-          "r": 1,
-          "e": "Die schrägen Bauchmuskeln drehen und neigen den Rumpf zur Seite und stabilisieren ihn."
-        }
-      ]
-    },
-    {
       "von": "2026-12-22",
       "bis": "2026-12-22",
       "kicker": "Quiz des Tages",
@@ -796,6 +534,268 @@
           ],
           "r": 2,
           "e": "Der dreiköpfige Oberarmmuskel an der Rückseite streckt den Ellenbogen, etwa beim Abstützen oder bei Liegestützen."
+        }
+      ]
+    },
+    {
+      "von": "2026-12-23",
+      "bis": "2026-12-23",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Was ist die Hauptaufgabe der weißen Blutkörperchen?",
+          "o": [
+            "Sauerstoff transportieren",
+            "Krankheitserreger abwehren",
+            "Wunden verschließen"
+          ],
+          "r": 1,
+          "e": "Weiße Blutkörperchen gehören zum Immunsystem. Den Sauerstoff transportieren die roten, beim Wundverschluss helfen die Blutplättchen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches Gewürz gilt als das teuerste der Welt?",
+          "o": [
+            "Safran",
+            "Vanille",
+            "Kardamom"
+          ],
+          "r": 0,
+          "e": "Safran besteht aus den Blütennarben einer Krokusart. Sie werden von Hand geerntet, für ein Kilogramm braucht es weit über 100.000 Blüten."
+        },
+        {
+          "k": "Training",
+          "f": "Sie heben in Rückenlage das Becken an. Welche Muskeln arbeiten besonders?",
+          "o": [
+            "Brust und Arme",
+            "Waden und Schienbein",
+            "Gesäß und hintere Oberschenkel"
+          ],
+          "r": 2,
+          "e": "Die Übung heißt Brücke. Gesäß und hintere Oberschenkel strecken die Hüfte, der Rumpf hält die Position stabil."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wodurch entsteht eine Gänsehaut?",
+          "o": [
+            "Die Haut verliert Wasser",
+            "Kleine Muskeln richten die Haare auf",
+            "Fettzellen ziehen sich zusammen"
+          ],
+          "r": 1,
+          "e": "An den Haarwurzeln sitzen winzige Muskeln. Bei Kälte oder starken Gefühlen ziehen sie sich unwillkürlich zusammen."
+        },
+        {
+          "k": "Training",
+          "f": "Was fordern freie Hanteln stärker als geführte Geräte?",
+          "o": [
+            "Das Stabilisieren der Bewegung",
+            "Die Ausdauer des Herzens",
+            "Die Dehnung der Sehnen"
+          ],
+          "r": 0,
+          "e": "Am Gerät ist die Bewegungsbahn vorgegeben, mit Hanteln führen Sie das Gewicht selbst. Kräftigen können Sie Ihre Muskeln mit beidem.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Finger verdankt seine große Beweglichkeit einem Sattelgelenk?",
+          "o": [
+            "Zeigefinger",
+            "Kleiner Finger",
+            "Daumen"
+          ],
+          "r": 2,
+          "e": "Das Sattelgelenk liegt an der Handwurzel. Dank ihm kann der Daumen den anderen Fingern gegenübergestellt werden, etwa beim Greifen.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches Gas lässt einen Hefeteig aufgehen?",
+          "o": [
+            "Sauerstoff",
+            "Kohlendioxid",
+            "Stickstoff"
+          ],
+          "r": 1,
+          "e": "Hefe vergärt Zucker aus dem Teig und bildet dabei Kohlendioxid. Die Gasbläschen machen den Teig locker.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt der oberste Halswirbel, der den Kopf trägt?",
+          "o": [
+            "Atlas",
+            "Axis",
+            "Sakrum"
+          ],
+          "r": 0,
+          "e": "Er ist nach dem Titanen benannt, der in der griechischen Sage den Himmel trägt. Der zweite Halswirbel heißt Axis.",
+          "stufe": 3
+        }
+      ],
+      "quizPhysio": [
+        {
+          "k": "Medizin",
+          "f": "Was ist die Hauptaufgabe der weißen Blutkörperchen?",
+          "o": [
+            "Sauerstoff transportieren",
+            "Krankheitserreger abwehren",
+            "Wunden verschließen"
+          ],
+          "r": 1,
+          "e": "Weiße Blutkörperchen gehören zum Immunsystem. Den Sauerstoff transportieren die roten, beim Wundverschluss helfen die Blutplättchen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches Gewürz gilt als das teuerste der Welt?",
+          "o": [
+            "Safran",
+            "Vanille",
+            "Kardamom"
+          ],
+          "r": 0,
+          "e": "Safran besteht aus den Blütennarben einer Krokusart. Sie werden von Hand geerntet, für ein Kilogramm braucht es weit über 100.000 Blüten."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welche Früchte werden getrocknet, um Rosinen herzustellen?",
+          "o": [
+            "Pflaumen",
+            "Johannisbeeren",
+            "Weintrauben"
+          ],
+          "r": 2,
+          "e": "Rosinen sind getrocknete Weintrauben. Beim Trocknen verlieren sie Wasser, dadurch schmecken sie besonders süß."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wodurch entsteht eine Gänsehaut?",
+          "o": [
+            "Die Haut verliert Wasser",
+            "Kleine Muskeln richten die Haare auf",
+            "Fettzellen ziehen sich zusammen"
+          ],
+          "r": 1,
+          "e": "An den Haarwurzeln sitzen winzige Muskeln. Bei Kälte oder starken Gefühlen ziehen sie sich unwillkürlich zusammen."
+        },
+        {
+          "k": "Medizin",
+          "f": "Welche Aufgabe hat der Kehldeckel beim Schlucken?",
+          "o": [
+            "Er schützt die Atemwege",
+            "Er erzeugt die Stimme",
+            "Er zerkleinert die Nahrung"
+          ],
+          "r": 0,
+          "e": "Beim Schlucken legt er sich über den Eingang des Kehlkopfs. So gelangt Nahrung in die Speiseröhre und nicht in die Luftröhre.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Finger verdankt seine große Beweglichkeit einem Sattelgelenk?",
+          "o": [
+            "Zeigefinger",
+            "Kleiner Finger",
+            "Daumen"
+          ],
+          "r": 2,
+          "e": "Das Sattelgelenk liegt an der Handwurzel. Dank ihm kann der Daumen den anderen Fingern gegenübergestellt werden, etwa beim Greifen.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches Gas lässt einen Hefeteig aufgehen?",
+          "o": [
+            "Sauerstoff",
+            "Kohlendioxid",
+            "Stickstoff"
+          ],
+          "r": 1,
+          "e": "Hefe vergärt Zucker aus dem Teig und bildet dabei Kohlendioxid. Die Gasbläschen machen den Teig locker.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt der oberste Halswirbel, der den Kopf trägt?",
+          "o": [
+            "Atlas",
+            "Axis",
+            "Sakrum"
+          ],
+          "r": 0,
+          "e": "Er ist nach dem Titanen benannt, der in der griechischen Sage den Himmel trägt. Der zweite Halswirbel heißt Axis.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2026-12-23",
+      "bis": "2026-12-23",
+      "kicker": "Mitmachen",
+      "title": "Mitmachen",
+      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
+      "sec": 24,
+      "lime": false,
+      "mitmachen": [
+        {
+          "typ": "mythos",
+          "k": "Medizin",
+          "f": "Fingernägel wachsen schneller als Fußnägel.",
+          "fakt": true,
+          "e": "Fingernägel wachsen rund 3 Millimeter im Monat, Fußnägel nur etwa halb so schnell."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Ernährung",
+          "f": "Wie viele Ballaststoffe am Tag gelten für Erwachsene als Richtwert?",
+          "a": "mindestens 30 g",
+          "e": "Diesen Richtwert nennt die Deutsche Gesellschaft für Ernährung. Gute Quellen sind Vollkorn, Hülsenfrüchte, Gemüse und Nüsse."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "latissimus",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Latissimus",
+            "Rückenstrecker",
+            "Trapezmuskel"
+          ],
+          "r": 0,
+          "e": "Der breite Rückenmuskel zieht den Arm nach unten und nach hinten, etwa beim Rudern oder bei Klimmzügen."
+        },
+        {
+          "typ": "mythos",
+          "k": "Ernährung",
+          "f": "Kaffee trocknet den Körper aus.",
+          "fakt": false,
+          "e": "Koffein wirkt nur leicht harntreibend. In üblichen Mengen zählt Kaffee zur täglichen Flüssigkeitsbilanz."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie viel Luft atmet ein Erwachsener in Ruhe mit einem Atemzug ein?",
+          "a": "etwa 0,5 Liter",
+          "e": "Bei Anstrengung werden die Atemzüge tiefer. Dann können es mehrere Liter pro Atemzug sein."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "bauchmuskel",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Schräge Bauchmuskeln",
+            "Gerader Bauchmuskel",
+            "Großer Brustmuskel"
+          ],
+          "r": 1,
+          "e": "Der gerade Bauchmuskel beugt den Rumpf nach vorn und hilft, das Becken zu stabilisieren."
         }
       ]
     }

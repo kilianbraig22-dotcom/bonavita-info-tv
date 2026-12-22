@@ -212,3 +212,19 @@
 2026-12-22 Mitmachen Mythos: Nur ein Training mit Muskelkater ist ein gutes Training.
 2026-12-22 Mitmachen Schätzen: Wie viel wiegt das Gehirn eines Erwachsenen ungefähr?
 2026-12-22 Mitmachen Muskel: Trizeps
+2026-12-23 Medizin: Was ist die Hauptaufgabe der weißen Blutkörperchen?
+2026-12-23 Ernährung: Welches Gewürz gilt als das teuerste der Welt?
+2026-12-23 Training: Sie heben in Rückenlage das Becken an. Welche Muskeln arbeiten besonders?
+2026-12-23 Medizin: Wodurch entsteht eine Gänsehaut?
+2026-12-23 Training: Was fordern freie Hanteln stärker als geführte Geräte?
+2026-12-23 Medizin: Welcher Finger verdankt seine große Beweglichkeit einem Sattelgelenk?
+2026-12-23 Ernährung: Welches Gas lässt einen Hefeteig aufgehen?
+2026-12-23 Medizin: Wie heißt der oberste Halswirbel, der den Kopf trägt?
+2026-12-23 Ernährung: Welche Früchte werden getrocknet, um Rosinen herzustellen? (Wartebereich)
+2026-12-23 Medizin: Welche Aufgabe hat der Kehldeckel beim Schlucken? (Wartebereich)
+2026-12-23 Mitmachen Mythos: Fingernägel wachsen schneller als Fußnägel.
+2026-12-23 Mitmachen Schätzen: Wie viele Ballaststoffe am Tag gelten für Erwachsene als Richtwert?
+2026-12-23 Mitmachen Muskel: Latissimus
+2026-12-23 Mitmachen Mythos: Kaffee trocknet den Körper aus.
+2026-12-23 Mitmachen Schätzen: Wie viel Luft atmet ein Erwachsener in Ruhe mit einem Atemzug ein?
+2026-12-23 Mitmachen Muskel: Gerader Bauchmuskel
