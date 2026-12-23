@@ -994,6 +994,8 @@ html.tv .sdice{opacity:1}html.tv .sdice path{animation:none;stroke-dashoffset:0;
 @keyframes tdw{0%,88%{opacity:1}100%{opacity:0;visibility:hidden}}
 .sdcand{position:absolute;left:860px;bottom:8px;width:200px;height:109px}
 .sdground{position:absolute;left:0;bottom:10px;width:1920px;height:70px}
+/* Hinweis unter der Öffnungszeiten-Tabelle über den hellen Schneehügel heben */
+.xm #week+.fine{position:relative;top:-18px}
 #stage.bodenfrei .sdcand,#stage.bodenfrei .sdground,#stage.bodenfrei .sdcup,#stage.bodenfrei .sdkg{display:none}
 .sdfrost{position:absolute;inset:0;box-shadow:inset 0 0 220px 40px rgba(190,225,255,.17)}
 .sdf.n{background:radial-gradient(circle,#fff 28%,rgba(255,255,255,0) 72%);box-shadow:none}
@@ -2208,7 +2210,7 @@ try{if(navigator.wakeLock)navigator.wakeLock.request('screen').catch(function(){
     xs.forEach(function(q,k){box.insertAdjacentHTML('beforeend','<i class="sddr" style="left:'+Math.round(q[0]-4)+'px;top:'+Math.round(q[1])+'px;animation-duration:'+(7+k*2.3).toFixed(1)+'s;animation-delay:'+(-k*2.7).toFixed(1)+'s"></i>')});
     // Christbaumkugeln, die pendeln
     if(!lt){var cols=[['#d62f3a','#8f1822'],['#e8c25a','#a07a1a'],['#3a7bd5','#1f4a8f'],['#cfd9e4','#8a9aae']],px=[500,760,1010,1180];
-    px.forEach(function(xx,k){var L=[46,84,58,96][k],c=cols[k];box.insertAdjacentHTML('beforeend','<div class="sdkg" style="left:'+(xx-30)+'px;animation-duration:calc('+(4+k*.7).toFixed(1)+'s / var(--kw,1));animation-delay:'+(-k*1.1).toFixed(1)+'s"><svg width="60" height="'+(L+66)+'" viewBox="0 0 60 '+(L+66)+'"><path d="M30 0V'+L+'" stroke="#d9d2b8" stroke-width="1.6"/><rect x="24" y="'+L+'" width="12" height="9" rx="2" fill="#e8c25a"/><circle cx="30" cy="'+(L+38)+'" r="29" fill="'+c[0]+'"/><path d="M12 '+(L+38)+'A18 18 0 0 1 30 '+(L+20)+'" stroke="#fff" stroke-width="3" fill="none" opacity=".55" stroke-linecap="round"/><path d="M6 '+(L+44)+'Q30 '+(L+58)+' 54 '+(L+44)+'" stroke="'+c[1]+'" stroke-width="3" fill="none" opacity=".55"/></svg></div>')})}
+    px.forEach(function(xx,k){var L=[46,84,58,96][k],c=cols[k];box.insertAdjacentHTML('beforeend','<div class="sdkg" style="left:'+(xx-30)+'px;animation-duration:calc('+(4+k*.7).toFixed(1)+'s / var(--kw,1));animation-delay:'+(-k*1.1).toFixed(1)+'s"><svg width="60" height="'+(L+68)+'" viewBox="0 0 60 '+(L+68)+'"><path d="M30 0V'+L+'" stroke="#d9d2b8" stroke-width="1.6"/><rect x="24" y="'+L+'" width="12" height="9" rx="2" fill="#e8c25a"/><circle cx="30" cy="'+(L+38)+'" r="29" fill="'+c[0]+'"/><path d="M12 '+(L+38)+'A18 18 0 0 1 30 '+(L+20)+'" stroke="#fff" stroke-width="3" fill="none" opacity=".55" stroke-linecap="round"/><path d="M6 '+(L+44)+'Q30 '+(L+58)+' 54 '+(L+44)+'" stroke="'+c[1]+'" stroke-width="3" fill="none" opacity=".55"/></svg></div>')})}
   })()}
   // Live-Wetter (Open-Meteo, Jestetten): Effekte passen sich dem aktuellen Wetter an
   var WX={k:'clear',wind:0,day:true},wxl=document.createElement('div');wxl.className='wxl';wxl.style.cssText='position:absolute;inset:0;pointer-events:none;overflow:hidden';box.appendChild(wxl);
