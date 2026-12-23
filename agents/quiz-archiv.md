@@ -228,3 +228,19 @@
 2026-12-23 Mitmachen Mythos: Kaffee trocknet den Körper aus.
 2026-12-23 Mitmachen Schätzen: Wie viel Luft atmet ein Erwachsener in Ruhe mit einem Atemzug ein?
 2026-12-23 Mitmachen Muskel: Gerader Bauchmuskel
+2026-12-24 Medizin: Mit welchen Zähnen zermahlen Sie die Nahrung hauptsächlich?
+2026-12-24 Ernährung: Welche Zutat fehlt in weißer Schokolade?
+2026-12-24 Training: Ein Bein weit nach vorn, beide Knie beugen, wieder zurück. Wie heißt diese Übung?
+2026-12-24 Medizin: Warum läuft beim Weinen oft auch die Nase?
+2026-12-24 Training: Wozu dient im Training die Borg-Skala?
+2026-12-24 Ernährung: Warum wird ein angeschnittener Apfel braun?
+2026-12-24 Medizin: Beim Blutdruck gibt es zwei Werte. Wann entsteht der höhere?
+2026-12-24 Medizin: Wie heißt die kleinste Baueinheit, durch deren Verkürzung ein Muskel Kraft erzeugt?
+2026-12-24 Ernährung: Was sammeln Bienen vor allem, um daraus Honig zu machen? (Wartebereich)
+2026-12-24 Medizin: An welcher Stelle der Netzhaut gibt es keine Sehzellen? (Wartebereich)
+2026-12-24 Mitmachen Mythos: Süßes schmecken wir nur mit der Zungenspitze.
+2026-12-24 Mitmachen Schätzen: Wie lange braucht das Blut in Ruhe ungefähr für eine Runde durch den Körper?
+2026-12-24 Mitmachen Muskel: Rückenstrecker
+2026-12-24 Mitmachen Mythos: Ohne Training verwandeln sich Muskeln in Fett.
+2026-12-24 Mitmachen Schätzen: Wie viel Salz am Tag gilt für Erwachsene laut DGE als Obergrenze?
+2026-12-24 Mitmachen Muskel: Vorderer Schienbeinmuskel

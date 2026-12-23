@@ -276,268 +276,6 @@
       ]
     },
     {
-      "von": "2026-12-22",
-      "bis": "2026-12-22",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Welcher Sinn leidet bei starkem Schnupfen oft deutlich mit?",
-          "o": [
-            "Tastsinn",
-            "Geschmackssinn",
-            "Gleichgewichtssinn"
-          ],
-          "r": 1,
-          "e": "Viel von dem, was wir als Geschmack erleben, ist eigentlich Geruch. Ist die Nase zu, schmeckt Essen oft fade."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Woraus wird Marzipan vor allem hergestellt?",
-          "o": [
-            "Haselnüsse",
-            "Walnüsse",
-            "Mandeln"
-          ],
-          "r": 2,
-          "e": "Marzipan besteht aus fein gemahlenen Mandeln und Zucker. Ein ähnliches Produkt aus Aprikosenkernen heißt Persipan."
-        },
-        {
-          "k": "Training",
-          "f": "Wie heißt die Übung, bei der Sie im Liegen den Oberkörper Richtung Knie einrollen?",
-          "o": [
-            "Crunch",
-            "Plank",
-            "Superman"
-          ],
-          "r": 0,
-          "e": "Der Crunch kräftigt vor allem den geraden Bauchmuskel. Die Bewegung ist klein: Nur der obere Rücken hebt sich vom Boden ab."
-        },
-        {
-          "k": "Medizin",
-          "f": "Welche Farbe hat sauerstoffarmes Blut in Wirklichkeit?",
-          "o": [
-            "Blau",
-            "Dunkelrot",
-            "Grünlich"
-          ],
-          "r": 1,
-          "e": "Blut ist immer rot. Sauerstoffarmes Blut ist nur dunkler. Venen wirken durch die Haut bläulich, weil Licht unterschiedlich gestreut wird."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Aus welchem Teil einer Pflanze wird Zimt gewonnen?",
-          "o": [
-            "Samen",
-            "Blüte",
-            "Rinde"
-          ],
-          "r": 2,
-          "e": "Zimt ist die getrocknete Innenrinde von Zimtbäumen. Beim Trocknen rollt sie sich zu den typischen Stangen ein.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Wie nennt man die Fähigkeit, auf ein Signal möglichst rasch zu antworten?",
-          "o": [
-            "Beweglichkeit",
-            "Reaktionsfähigkeit",
-            "Kraftausdauer"
-          ],
-          "r": 1,
-          "e": "Die Reaktionsfähigkeit zählt zu den koordinativen Fähigkeiten. Sie lässt sich zum Beispiel mit Ballspielen oder Startübungen schulen.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welches Hormon hilft dem Körper, abends müde zu werden?",
-          "o": [
-            "Adrenalin",
-            "Insulin",
-            "Melatonin"
-          ],
-          "r": 2,
-          "e": "Melatonin wird vor allem bei Dunkelheit gebildet und steuert den Schlaf-Wach-Rhythmus mit. Helles Licht am Abend kann es bremsen.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Wie heißt der höchste Sauerstoffverbrauch, den Sie bei voller Belastung erreichen?",
-          "o": [
-            "VO2max",
-            "Laktatschwelle",
-            "Grundumsatz"
-          ],
-          "r": 0,
-          "e": "Die VO2max gibt an, wie viel Sauerstoff der Körper pro Minute höchstens aufnehmen und verwerten kann. Sie gilt als Maß der Ausdauer.",
-          "stufe": 3
-        }
-      ],
-      "quizPhysio": [
-        {
-          "k": "Medizin",
-          "f": "Welcher Sinn leidet bei starkem Schnupfen oft deutlich mit?",
-          "o": [
-            "Tastsinn",
-            "Geschmackssinn",
-            "Gleichgewichtssinn"
-          ],
-          "r": 1,
-          "e": "Viel von dem, was wir als Geschmack erleben, ist eigentlich Geruch. Ist die Nase zu, schmeckt Essen oft fade."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Woraus wird Marzipan vor allem hergestellt?",
-          "o": [
-            "Haselnüsse",
-            "Walnüsse",
-            "Mandeln"
-          ],
-          "r": 2,
-          "e": "Marzipan besteht aus fein gemahlenen Mandeln und Zucker. Ein ähnliches Produkt aus Aprikosenkernen heißt Persipan."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Was entsteht, wenn Milchsäurebakterien Milch dicklegen?",
-          "o": [
-            "Joghurt",
-            "Butter",
-            "Sahne"
-          ],
-          "r": 0,
-          "e": "Milchsäurebakterien wandeln Milchzucker in Milchsäure um. Dadurch wird die Milch dick und leicht säuerlich: Es entsteht Joghurt."
-        },
-        {
-          "k": "Medizin",
-          "f": "Welche Farbe hat sauerstoffarmes Blut in Wirklichkeit?",
-          "o": [
-            "Blau",
-            "Dunkelrot",
-            "Grünlich"
-          ],
-          "r": 1,
-          "e": "Blut ist immer rot. Sauerstoffarmes Blut ist nur dunkler. Venen wirken durch die Haut bläulich, weil Licht unterschiedlich gestreut wird."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Aus welchem Teil einer Pflanze wird Zimt gewonnen?",
-          "o": [
-            "Samen",
-            "Blüte",
-            "Rinde"
-          ],
-          "r": 2,
-          "e": "Zimt ist die getrocknete Innenrinde von Zimtbäumen. Beim Trocknen rollt sie sich zu den typischen Stangen ein.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welcher Abschnitt des Verdauungstrakts ist der längste?",
-          "o": [
-            "Dünndarm",
-            "Dickdarm",
-            "Speiseröhre"
-          ],
-          "r": 0,
-          "e": "Der Dünndarm ist mehrere Meter lang. Dort werden die meisten Nährstoffe aus der Nahrung ins Blut aufgenommen.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welches Hormon hilft dem Körper, abends müde zu werden?",
-          "o": [
-            "Adrenalin",
-            "Insulin",
-            "Melatonin"
-          ],
-          "r": 2,
-          "e": "Melatonin wird vor allem bei Dunkelheit gebildet und steuert den Schlaf-Wach-Rhythmus mit. Helles Licht am Abend kann es bremsen.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Hormon aus dem Fettgewebe meldet dem Gehirn, dass genug Energie gespeichert ist?",
-          "o": [
-            "Ghrelin",
-            "Glukagon",
-            "Leptin"
-          ],
-          "r": 2,
-          "e": "Leptin wird von Fettzellen gebildet und dämpft das Hungergefühl. Ghrelin aus dem Magen wirkt dagegen appetitanregend.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
-      "von": "2026-12-22",
-      "bis": "2026-12-22",
-      "kicker": "Mitmachen",
-      "title": "Mitmachen",
-      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
-      "sec": 24,
-      "lime": false,
-      "mitmachen": [
-        {
-          "typ": "mythos",
-          "k": "Ernährung",
-          "f": "Zucker macht Kinder hyperaktiv.",
-          "fakt": false,
-          "e": "Kontrollierte Studien fanden keinen solchen Zusammenhang. Oft ist eher die aufregende Situation schuld, etwa eine Feier."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie viele Haare verliert ein Mensch pro Tag ungefähr?",
-          "a": "etwa 50 bis 100",
-          "e": "Das ist normal: Haare wachsen in Zyklen, fallen am Ende ihrer Ruhephase aus und wachsen nach."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "deltamuskel",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Trapezmuskel",
-            "Deltamuskel",
-            "Bizeps"
-          ],
-          "r": 1,
-          "e": "Der Deltamuskel umhüllt die Schulter wie eine Kappe und hebt den Arm zur Seite, nach vorn und nach hinten."
-        },
-        {
-          "typ": "mythos",
-          "k": "Training",
-          "f": "Nur ein Training mit Muskelkater ist ein gutes Training.",
-          "fakt": false,
-          "e": "Muskelkater zeigt vor allem eine ungewohnte Belastung an. Auch ganz ohne Muskelkater kann ein Training sehr wirksam sein."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie viel wiegt das Gehirn eines Erwachsenen ungefähr?",
-          "a": "etwa 1,3 bis 1,4 kg",
-          "e": "Das sind nur rund 2 Prozent des Körpergewichts. In Ruhe verbraucht das Gehirn aber etwa ein Fünftel der Energie."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "trizeps",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Bizeps",
-            "Latissimus",
-            "Trizeps"
-          ],
-          "r": 2,
-          "e": "Der dreiköpfige Oberarmmuskel an der Rückseite streckt den Ellenbogen, etwa beim Abstützen oder bei Liegestützen."
-        }
-      ]
-    },
-    {
       "von": "2026-12-23",
       "bis": "2026-12-23",
       "kicker": "Quiz des Tages",
@@ -796,6 +534,268 @@
           ],
           "r": 1,
           "e": "Der gerade Bauchmuskel beugt den Rumpf nach vorn und hilft, das Becken zu stabilisieren."
+        }
+      ]
+    },
+    {
+      "von": "2026-12-24",
+      "bis": "2026-12-24",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Mit welchen Zähnen zermahlen Sie die Nahrung hauptsächlich?",
+          "o": [
+            "Schneidezähne",
+            "Eckzähne",
+            "Backenzähne"
+          ],
+          "r": 2,
+          "e": "Backenzähne haben breite Kauflächen mit Höckern. Schneidezähne beißen ab, Eckzähne helfen beim Festhalten und Reißen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welche Zutat fehlt in weißer Schokolade?",
+          "o": [
+            "Kakaobutter",
+            "Kakaomasse",
+            "Milchpulver"
+          ],
+          "r": 1,
+          "e": "Weiße Schokolade enthält Kakaobutter, Milchpulver und Zucker, aber keine Kakaomasse. Deshalb bleibt sie hell."
+        },
+        {
+          "k": "Training",
+          "f": "Ein Bein weit nach vorn, beide Knie beugen, wieder zurück. Wie heißt diese Übung?",
+          "o": [
+            "Ausfallschritt",
+            "Kreuzheben",
+            "Wandsitz"
+          ],
+          "r": 0,
+          "e": "Der Ausfallschritt kräftigt vor allem Oberschenkel und Gesäß und fordert zugleich das Gleichgewicht."
+        },
+        {
+          "k": "Medizin",
+          "f": "Warum läuft beim Weinen oft auch die Nase?",
+          "o": [
+            "Die Schleimhaut trocknet aus",
+            "Ein Teil der Tränen fließt dorthin ab",
+            "Die Atmung wird langsamer"
+          ],
+          "r": 1,
+          "e": "Vom inneren Augenwinkel führt ein feiner Kanal in die Nasenhöhle. Darüber fließt Tränenflüssigkeit ab."
+        },
+        {
+          "k": "Training",
+          "f": "Wozu dient im Training die Borg-Skala?",
+          "o": [
+            "Die Beweglichkeit messen",
+            "Das Körpergewicht bestimmen",
+            "Das Anstrengungsgefühl einschätzen"
+          ],
+          "r": 2,
+          "e": "Auf der klassischen Skala von 6 bis 20 geben Sie an, wie anstrengend sich eine Belastung für Sie anfühlt.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Warum wird ein angeschnittener Apfel braun?",
+          "o": [
+            "Inhaltsstoffe reagieren mit Sauerstoff",
+            "Fruchtzucker karamellisiert",
+            "Wasser verdunstet"
+          ],
+          "r": 0,
+          "e": "Beim Schneiden werden Zellen verletzt, Enzyme und Luft lösen die Verfärbung aus. Zitronensaft bremst sie.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Beim Blutdruck gibt es zwei Werte. Wann entsteht der höhere?",
+          "o": [
+            "Wenn das Herz erschlafft",
+            "Wenn sich das Herz zusammenzieht",
+            "Wenn Sie ausatmen"
+          ],
+          "r": 1,
+          "e": "Der höhere Wert heißt systolisch: Das Herz pumpt Blut in die Arterien. Der niedrigere, diastolische Wert entsteht, wenn es erschlafft.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt die kleinste Baueinheit, durch deren Verkürzung ein Muskel Kraft erzeugt?",
+          "o": [
+            "Sarkomer",
+            "Osteon",
+            "Alveole"
+          ],
+          "r": 0,
+          "e": "In Sarkomeren gleiten feine Eiweißfäden ineinander. Osteone sind Baueinheiten des Knochens, Alveolen sind Lungenbläschen.",
+          "stufe": 3
+        }
+      ],
+      "quizPhysio": [
+        {
+          "k": "Medizin",
+          "f": "Mit welchen Zähnen zermahlen Sie die Nahrung hauptsächlich?",
+          "o": [
+            "Schneidezähne",
+            "Eckzähne",
+            "Backenzähne"
+          ],
+          "r": 2,
+          "e": "Backenzähne haben breite Kauflächen mit Höckern. Schneidezähne beißen ab, Eckzähne helfen beim Festhalten und Reißen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welche Zutat fehlt in weißer Schokolade?",
+          "o": [
+            "Kakaobutter",
+            "Kakaomasse",
+            "Milchpulver"
+          ],
+          "r": 1,
+          "e": "Weiße Schokolade enthält Kakaobutter, Milchpulver und Zucker, aber keine Kakaomasse. Deshalb bleibt sie hell."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Was sammeln Bienen vor allem, um daraus Honig zu machen?",
+          "o": [
+            "Nektar",
+            "Blütenstaub",
+            "Baumharz"
+          ],
+          "r": 0,
+          "e": "Bienen reichern den Nektar mit Enzymen an und entziehen ihm Wasser. Auch Honigtau kann als Grundlage dienen."
+        },
+        {
+          "k": "Medizin",
+          "f": "Warum läuft beim Weinen oft auch die Nase?",
+          "o": [
+            "Die Schleimhaut trocknet aus",
+            "Ein Teil der Tränen fließt dorthin ab",
+            "Die Atmung wird langsamer"
+          ],
+          "r": 1,
+          "e": "Vom inneren Augenwinkel führt ein feiner Kanal in die Nasenhöhle. Darüber fließt Tränenflüssigkeit ab."
+        },
+        {
+          "k": "Medizin",
+          "f": "An welcher Stelle der Netzhaut gibt es keine Sehzellen?",
+          "o": [
+            "Am gelben Fleck",
+            "Am äußeren Rand",
+            "Am blinden Fleck"
+          ],
+          "r": 2,
+          "e": "Dort verlässt der Sehnerv das Auge. Im Alltag bemerken Sie die Lücke nicht, weil das Gehirn sie ergänzt.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Warum wird ein angeschnittener Apfel braun?",
+          "o": [
+            "Inhaltsstoffe reagieren mit Sauerstoff",
+            "Fruchtzucker karamellisiert",
+            "Wasser verdunstet"
+          ],
+          "r": 0,
+          "e": "Beim Schneiden werden Zellen verletzt, Enzyme und Luft lösen die Verfärbung aus. Zitronensaft bremst sie.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Beim Blutdruck gibt es zwei Werte. Wann entsteht der höhere?",
+          "o": [
+            "Wenn das Herz erschlafft",
+            "Wenn sich das Herz zusammenzieht",
+            "Wenn Sie ausatmen"
+          ],
+          "r": 1,
+          "e": "Der höhere Wert heißt systolisch: Das Herz pumpt Blut in die Arterien. Der niedrigere, diastolische Wert entsteht, wenn es erschlafft.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt die kleinste Baueinheit, durch deren Verkürzung ein Muskel Kraft erzeugt?",
+          "o": [
+            "Sarkomer",
+            "Osteon",
+            "Alveole"
+          ],
+          "r": 0,
+          "e": "In Sarkomeren gleiten feine Eiweißfäden ineinander. Osteone sind Baueinheiten des Knochens, Alveolen sind Lungenbläschen.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2026-12-24",
+      "bis": "2026-12-24",
+      "kicker": "Mitmachen",
+      "title": "Mitmachen",
+      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
+      "sec": 24,
+      "lime": false,
+      "mitmachen": [
+        {
+          "typ": "mythos",
+          "k": "Medizin",
+          "f": "Süßes schmecken wir nur mit der Zungenspitze.",
+          "fakt": false,
+          "e": "Süß, sauer, salzig, bitter und umami lassen sich mit allen Bereichen der Zunge wahrnehmen, die Geschmacksknospen tragen."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie lange braucht das Blut in Ruhe ungefähr für eine Runde durch den Körper?",
+          "a": "etwa 1 Minute",
+          "e": "In Ruhe pumpt das Herz rund 5 Liter pro Minute, etwa so viel wie die gesamte Blutmenge. Bei Anstrengung geht es schneller."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "rueckenstrecker",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Latissimus",
+            "Trapezmuskel",
+            "Rückenstrecker"
+          ],
+          "r": 2,
+          "e": "Der Rückenstrecker verläuft entlang der Wirbelsäule. Er richtet den Rumpf auf und hilft, ihn stabil zu halten."
+        },
+        {
+          "typ": "mythos",
+          "k": "Training",
+          "f": "Ohne Training verwandeln sich Muskeln in Fett.",
+          "fakt": false,
+          "e": "Muskel- und Fettgewebe bestehen aus verschiedenen Zellen. Ohne Training werden Muskeln kleiner, sie wandeln sich aber nicht in Fett um."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Ernährung",
+          "f": "Wie viel Salz am Tag gilt für Erwachsene laut DGE als Obergrenze?",
+          "a": "6 Gramm",
+          "e": "Das entspricht etwa einem gestrichenen Teelöffel. Viel Salz steckt in Brot, Käse, Wurst und Fertiggerichten."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "schienbeinmuskel",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Vorderer Schienbeinmuskel",
+            "Wadenmuskel",
+            "Quadrizeps"
+          ],
+          "r": 0,
+          "e": "Der vordere Schienbeinmuskel zieht den Fuß nach oben. So bleiben Sie beim Gehen nicht mit den Zehen hängen."
         }
       ]
     }
