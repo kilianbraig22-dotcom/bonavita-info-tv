@@ -276,268 +276,6 @@
       ]
     },
     {
-      "von": "2026-12-23",
-      "bis": "2026-12-23",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Was ist die Hauptaufgabe der weißen Blutkörperchen?",
-          "o": [
-            "Sauerstoff transportieren",
-            "Krankheitserreger abwehren",
-            "Wunden verschließen"
-          ],
-          "r": 1,
-          "e": "Weiße Blutkörperchen gehören zum Immunsystem. Den Sauerstoff transportieren die roten, beim Wundverschluss helfen die Blutplättchen."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Gewürz gilt als das teuerste der Welt?",
-          "o": [
-            "Safran",
-            "Vanille",
-            "Kardamom"
-          ],
-          "r": 0,
-          "e": "Safran besteht aus den Blütennarben einer Krokusart. Sie werden von Hand geerntet, für ein Kilogramm braucht es weit über 100.000 Blüten."
-        },
-        {
-          "k": "Training",
-          "f": "Sie heben in Rückenlage das Becken an. Welche Muskeln arbeiten besonders?",
-          "o": [
-            "Brust und Arme",
-            "Waden und Schienbein",
-            "Gesäß und hintere Oberschenkel"
-          ],
-          "r": 2,
-          "e": "Die Übung heißt Brücke. Gesäß und hintere Oberschenkel strecken die Hüfte, der Rumpf hält die Position stabil."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wodurch entsteht eine Gänsehaut?",
-          "o": [
-            "Die Haut verliert Wasser",
-            "Kleine Muskeln richten die Haare auf",
-            "Fettzellen ziehen sich zusammen"
-          ],
-          "r": 1,
-          "e": "An den Haarwurzeln sitzen winzige Muskeln. Bei Kälte oder starken Gefühlen ziehen sie sich unwillkürlich zusammen."
-        },
-        {
-          "k": "Training",
-          "f": "Was fordern freie Hanteln stärker als geführte Geräte?",
-          "o": [
-            "Das Stabilisieren der Bewegung",
-            "Die Ausdauer des Herzens",
-            "Die Dehnung der Sehnen"
-          ],
-          "r": 0,
-          "e": "Am Gerät ist die Bewegungsbahn vorgegeben, mit Hanteln führen Sie das Gewicht selbst. Kräftigen können Sie Ihre Muskeln mit beidem.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welcher Finger verdankt seine große Beweglichkeit einem Sattelgelenk?",
-          "o": [
-            "Zeigefinger",
-            "Kleiner Finger",
-            "Daumen"
-          ],
-          "r": 2,
-          "e": "Das Sattelgelenk liegt an der Handwurzel. Dank ihm kann der Daumen den anderen Fingern gegenübergestellt werden, etwa beim Greifen.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Gas lässt einen Hefeteig aufgehen?",
-          "o": [
-            "Sauerstoff",
-            "Kohlendioxid",
-            "Stickstoff"
-          ],
-          "r": 1,
-          "e": "Hefe vergärt Zucker aus dem Teig und bildet dabei Kohlendioxid. Die Gasbläschen machen den Teig locker.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt der oberste Halswirbel, der den Kopf trägt?",
-          "o": [
-            "Atlas",
-            "Axis",
-            "Sakrum"
-          ],
-          "r": 0,
-          "e": "Er ist nach dem Titanen benannt, der in der griechischen Sage den Himmel trägt. Der zweite Halswirbel heißt Axis.",
-          "stufe": 3
-        }
-      ],
-      "quizPhysio": [
-        {
-          "k": "Medizin",
-          "f": "Was ist die Hauptaufgabe der weißen Blutkörperchen?",
-          "o": [
-            "Sauerstoff transportieren",
-            "Krankheitserreger abwehren",
-            "Wunden verschließen"
-          ],
-          "r": 1,
-          "e": "Weiße Blutkörperchen gehören zum Immunsystem. Den Sauerstoff transportieren die roten, beim Wundverschluss helfen die Blutplättchen."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Gewürz gilt als das teuerste der Welt?",
-          "o": [
-            "Safran",
-            "Vanille",
-            "Kardamom"
-          ],
-          "r": 0,
-          "e": "Safran besteht aus den Blütennarben einer Krokusart. Sie werden von Hand geerntet, für ein Kilogramm braucht es weit über 100.000 Blüten."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welche Früchte werden getrocknet, um Rosinen herzustellen?",
-          "o": [
-            "Pflaumen",
-            "Johannisbeeren",
-            "Weintrauben"
-          ],
-          "r": 2,
-          "e": "Rosinen sind getrocknete Weintrauben. Beim Trocknen verlieren sie Wasser, dadurch schmecken sie besonders süß."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wodurch entsteht eine Gänsehaut?",
-          "o": [
-            "Die Haut verliert Wasser",
-            "Kleine Muskeln richten die Haare auf",
-            "Fettzellen ziehen sich zusammen"
-          ],
-          "r": 1,
-          "e": "An den Haarwurzeln sitzen winzige Muskeln. Bei Kälte oder starken Gefühlen ziehen sie sich unwillkürlich zusammen."
-        },
-        {
-          "k": "Medizin",
-          "f": "Welche Aufgabe hat der Kehldeckel beim Schlucken?",
-          "o": [
-            "Er schützt die Atemwege",
-            "Er erzeugt die Stimme",
-            "Er zerkleinert die Nahrung"
-          ],
-          "r": 0,
-          "e": "Beim Schlucken legt er sich über den Eingang des Kehlkopfs. So gelangt Nahrung in die Speiseröhre und nicht in die Luftröhre.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welcher Finger verdankt seine große Beweglichkeit einem Sattelgelenk?",
-          "o": [
-            "Zeigefinger",
-            "Kleiner Finger",
-            "Daumen"
-          ],
-          "r": 2,
-          "e": "Das Sattelgelenk liegt an der Handwurzel. Dank ihm kann der Daumen den anderen Fingern gegenübergestellt werden, etwa beim Greifen.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welches Gas lässt einen Hefeteig aufgehen?",
-          "o": [
-            "Sauerstoff",
-            "Kohlendioxid",
-            "Stickstoff"
-          ],
-          "r": 1,
-          "e": "Hefe vergärt Zucker aus dem Teig und bildet dabei Kohlendioxid. Die Gasbläschen machen den Teig locker.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt der oberste Halswirbel, der den Kopf trägt?",
-          "o": [
-            "Atlas",
-            "Axis",
-            "Sakrum"
-          ],
-          "r": 0,
-          "e": "Er ist nach dem Titanen benannt, der in der griechischen Sage den Himmel trägt. Der zweite Halswirbel heißt Axis.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
-      "von": "2026-12-23",
-      "bis": "2026-12-23",
-      "kicker": "Mitmachen",
-      "title": "Mitmachen",
-      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
-      "sec": 24,
-      "lime": false,
-      "mitmachen": [
-        {
-          "typ": "mythos",
-          "k": "Medizin",
-          "f": "Fingernägel wachsen schneller als Fußnägel.",
-          "fakt": true,
-          "e": "Fingernägel wachsen rund 3 Millimeter im Monat, Fußnägel nur etwa halb so schnell."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Ernährung",
-          "f": "Wie viele Ballaststoffe am Tag gelten für Erwachsene als Richtwert?",
-          "a": "mindestens 30 g",
-          "e": "Diesen Richtwert nennt die Deutsche Gesellschaft für Ernährung. Gute Quellen sind Vollkorn, Hülsenfrüchte, Gemüse und Nüsse."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "latissimus",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Latissimus",
-            "Rückenstrecker",
-            "Trapezmuskel"
-          ],
-          "r": 0,
-          "e": "Der breite Rückenmuskel zieht den Arm nach unten und nach hinten, etwa beim Rudern oder bei Klimmzügen."
-        },
-        {
-          "typ": "mythos",
-          "k": "Ernährung",
-          "f": "Kaffee trocknet den Körper aus.",
-          "fakt": false,
-          "e": "Koffein wirkt nur leicht harntreibend. In üblichen Mengen zählt Kaffee zur täglichen Flüssigkeitsbilanz."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie viel Luft atmet ein Erwachsener in Ruhe mit einem Atemzug ein?",
-          "a": "etwa 0,5 Liter",
-          "e": "Bei Anstrengung werden die Atemzüge tiefer. Dann können es mehrere Liter pro Atemzug sein."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "bauchmuskel",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Schräge Bauchmuskeln",
-            "Gerader Bauchmuskel",
-            "Großer Brustmuskel"
-          ],
-          "r": 1,
-          "e": "Der gerade Bauchmuskel beugt den Rumpf nach vorn und hilft, das Becken zu stabilisieren."
-        }
-      ]
-    },
-    {
       "von": "2026-12-24",
       "bis": "2026-12-24",
       "kicker": "Quiz des Tages",
@@ -796,6 +534,268 @@
           ],
           "r": 0,
           "e": "Der vordere Schienbeinmuskel zieht den Fuß nach oben. So bleiben Sie beim Gehen nicht mit den Zehen hängen."
+        }
+      ]
+    },
+    {
+      "von": "2026-12-25",
+      "bis": "2026-12-25",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Ernährung",
+          "f": "Welche Nüsse stecken klassisch in dunklem Nougat?",
+          "o": [
+            "Walnüsse",
+            "Haselnüsse",
+            "Cashewkerne"
+          ],
+          "r": 1,
+          "e": "Dunkles Nougat besteht vor allem aus gerösteten Haselnüssen, Zucker und Kakao. Weißes Nougat wird häufig mit Mandeln hergestellt."
+        },
+        {
+          "k": "Medizin",
+          "f": "Was gelingt mit zwei Augen deutlich besser als mit einem?",
+          "o": [
+            "Entfernungen einschätzen",
+            "Farben unterscheiden",
+            "Helligkeit wahrnehmen"
+          ],
+          "r": 0,
+          "e": "Beide Augen sehen leicht versetzte Bilder. Das Gehirn verbindet sie zu einem räumlichen Eindruck."
+        },
+        {
+          "k": "Training",
+          "f": "Bei welchem Gerät bleiben die Füße auf Trittflächen, während Sie wie beim Gehen gleiten?",
+          "o": [
+            "Laufband",
+            "Rudergerät",
+            "Crosstrainer"
+          ],
+          "r": 2,
+          "e": "Weil die Füße nicht abheben, entfallen harte Stöße beim Auftreten. Über die beweglichen Griffe arbeiten auch die Arme mit."
+        },
+        {
+          "k": "Medizin",
+          "f": "Auf welcher Seite des Handgelenks lässt sich der Puls gut tasten?",
+          "o": [
+            "Auf der Daumenseite",
+            "Auf der Kleinfingerseite",
+            "Auf dem Handrücken"
+          ],
+          "r": 0,
+          "e": "Dort verläuft die Speichenarterie dicht unter der Haut. Getastet wird am besten mit Zeige- und Mittelfinger."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Warum tränen beim Zwiebelschneiden oft die Augen?",
+          "o": [
+            "Verdunstendes Wasser kühlt sie",
+            "Ein Reizstoff steigt als Gas auf",
+            "Zwiebelsaft enthält viel Salz"
+          ],
+          "r": 1,
+          "e": "Beim Schneiden entsteht aus Schwefelverbindungen ein flüchtiger Stoff. Die Augen spülen ihn mit Tränen wieder aus.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Warum werden Einsteiger beim Krafttraining oft schon in den ersten Wochen stärker?",
+          "o": [
+            "Es bilden sich viele neue Muskeln",
+            "Die Sehnen werden kürzer",
+            "Nerven steuern Muskeln besser an"
+          ],
+          "r": 2,
+          "e": "Zuerst verbessert sich vor allem das Zusammenspiel von Nerven und Muskeln. Sichtbarer Muskelaufbau braucht meist mehr Zeit.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Warum hilft Schlucken im Flugzeug oft gegen Druck auf den Ohren?",
+          "o": [
+            "Es öffnet einen Gang zum Rachen",
+            "Es senkt den Blutdruck",
+            "Es strafft das Trommelfell"
+          ],
+          "r": 0,
+          "e": "Die Ohrtrompete verbindet Mittelohr und Nasenrachen. Beim Schlucken öffnet sie sich kurz, so kann sich der Druck ausgleichen.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt die wellenförmige Bewegung, mit der Speiseröhre und Darm den Inhalt weiterschieben?",
+          "o": [
+            "Resorption",
+            "Peristaltik",
+            "Sekretion"
+          ],
+          "r": 1,
+          "e": "Ringförmige Muskeln ziehen sich nacheinander zusammen. Resorption ist die Aufnahme von Stoffen, Sekretion die Abgabe.",
+          "stufe": 3
+        }
+      ],
+      "quizPhysio": [
+        {
+          "k": "Ernährung",
+          "f": "Welche Nüsse stecken klassisch in dunklem Nougat?",
+          "o": [
+            "Walnüsse",
+            "Haselnüsse",
+            "Cashewkerne"
+          ],
+          "r": 1,
+          "e": "Dunkles Nougat besteht vor allem aus gerösteten Haselnüssen, Zucker und Kakao. Weißes Nougat wird häufig mit Mandeln hergestellt."
+        },
+        {
+          "k": "Medizin",
+          "f": "Was gelingt mit zwei Augen deutlich besser als mit einem?",
+          "o": [
+            "Entfernungen einschätzen",
+            "Farben unterscheiden",
+            "Helligkeit wahrnehmen"
+          ],
+          "r": 0,
+          "e": "Beide Augen sehen leicht versetzte Bilder. Das Gehirn verbindet sie zu einem räumlichen Eindruck."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Woran wachsen Datteln?",
+          "o": [
+            "An Sträuchern",
+            "An Ranken",
+            "An Palmen"
+          ],
+          "r": 2,
+          "e": "Dattelpalmen gedeihen in warmen, trockenen Regionen. Die Früchte schmecken sehr süß, weil sie viel natürlichen Zucker enthalten."
+        },
+        {
+          "k": "Medizin",
+          "f": "Auf welcher Seite des Handgelenks lässt sich der Puls gut tasten?",
+          "o": [
+            "Auf der Daumenseite",
+            "Auf der Kleinfingerseite",
+            "Auf dem Handrücken"
+          ],
+          "r": 0,
+          "e": "Dort verläuft die Speichenarterie dicht unter der Haut. Getastet wird am besten mit Zeige- und Mittelfinger."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Warum tränen beim Zwiebelschneiden oft die Augen?",
+          "o": [
+            "Verdunstendes Wasser kühlt sie",
+            "Ein Reizstoff steigt als Gas auf",
+            "Zwiebelsaft enthält viel Salz"
+          ],
+          "r": 1,
+          "e": "Beim Schneiden entsteht aus Schwefelverbindungen ein flüchtiger Stoff. Die Augen spülen ihn mit Tränen wieder aus.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Warum zittern wir, wenn uns kalt ist?",
+          "o": [
+            "Die Nerven werden müde",
+            "Das Blut fließt schneller",
+            "Muskelarbeit erzeugt Wärme"
+          ],
+          "r": 2,
+          "e": "Die Muskeln ziehen sich unwillkürlich in schneller Folge zusammen. So hält der Körper seine Temperatur stabil.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Warum hilft Schlucken im Flugzeug oft gegen Druck auf den Ohren?",
+          "o": [
+            "Es öffnet einen Gang zum Rachen",
+            "Es senkt den Blutdruck",
+            "Es strafft das Trommelfell"
+          ],
+          "r": 0,
+          "e": "Die Ohrtrompete verbindet Mittelohr und Nasenrachen. Beim Schlucken öffnet sie sich kurz, so kann sich der Druck ausgleichen.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt die wellenförmige Bewegung, mit der Speiseröhre und Darm den Inhalt weiterschieben?",
+          "o": [
+            "Resorption",
+            "Peristaltik",
+            "Sekretion"
+          ],
+          "r": 1,
+          "e": "Ringförmige Muskeln ziehen sich nacheinander zusammen. Resorption ist die Aufnahme von Stoffen, Sekretion die Abgabe.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2026-12-25",
+      "bis": "2026-12-25",
+      "kicker": "Mitmachen",
+      "title": "Mitmachen",
+      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
+      "sec": 24,
+      "lime": false,
+      "mitmachen": [
+        {
+          "typ": "mythos",
+          "k": "Ernährung",
+          "f": "Tiefkühlgemüse enthält kaum noch Vitamine.",
+          "fakt": false,
+          "e": "Gemüse wird meist kurz nach der Ernte eingefroren. Dadurch bleiben viele Vitamine erhalten, oft mehr als bei langer Lagerung."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie viel wiegt das Herz eines Erwachsenen ungefähr?",
+          "a": "rund 300 Gramm",
+          "e": "Es ist etwa so groß wie eine Faust. Das Gewicht hängt unter anderem von Körpergröße und Trainingszustand ab."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "hinterer_deltamuskel",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Trizeps",
+            "Hinterer Deltamuskel",
+            "Trapezmuskel"
+          ],
+          "r": 1,
+          "e": "Der hintere Teil des Deltamuskels führt den Arm nach hinten und dreht ihn nach außen, etwa beim Rudern."
+        },
+        {
+          "typ": "mythos",
+          "k": "Medizin",
+          "f": "Morgens sind Menschen etwas größer als abends.",
+          "fakt": true,
+          "e": "Unter der Belastung des Tages geben die Bandscheiben etwas Flüssigkeit ab. Im Liegen nehmen sie nachts wieder Flüssigkeit auf."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Ernährung",
+          "f": "Wie viel sollten gesunde Erwachsene laut DGE am Tag ungefähr trinken?",
+          "a": "rund 1,5 Liter",
+          "e": "Am besten eignen sich Wasser und ungesüßter Tee. Bei Hitze oder Sport ist der Bedarf höher."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "adduktoren",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Beinbeuger",
+            "Quadrizeps",
+            "Adduktoren"
+          ],
+          "r": 2,
+          "e": "Die Adduktoren an der Innenseite des Oberschenkels ziehen das Bein zur Körpermitte und helfen, das Becken zu stabilisieren."
         }
       ]
     }

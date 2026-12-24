@@ -244,3 +244,19 @@
 2026-12-24 Mitmachen Mythos: Ohne Training verwandeln sich Muskeln in Fett.
 2026-12-24 Mitmachen Schätzen: Wie viel Salz am Tag gilt für Erwachsene laut DGE als Obergrenze?
 2026-12-24 Mitmachen Muskel: Vorderer Schienbeinmuskel
+2026-12-25 Ernährung: Welche Nüsse stecken klassisch in dunklem Nougat?
+2026-12-25 Medizin: Was gelingt mit zwei Augen deutlich besser als mit einem?
+2026-12-25 Training: Bei welchem Gerät bleiben die Füße auf Trittflächen, während Sie wie beim Gehen gleiten?
+2026-12-25 Medizin: Auf welcher Seite des Handgelenks lässt sich der Puls gut tasten?
+2026-12-25 Ernährung: Warum tränen beim Zwiebelschneiden oft die Augen?
+2026-12-25 Training: Warum werden Einsteiger beim Krafttraining oft schon in den ersten Wochen stärker?
+2026-12-25 Medizin: Warum hilft Schlucken im Flugzeug oft gegen Druck auf den Ohren?
+2026-12-25 Medizin: Wie heißt die wellenförmige Bewegung, mit der Speiseröhre und Darm den Inhalt weiterschieben?
+2026-12-25 Ernährung: Woran wachsen Datteln? (Wartebereich)
+2026-12-25 Medizin: Warum zittern wir, wenn uns kalt ist? (Wartebereich)
+2026-12-25 Mitmachen Mythos: Tiefkühlgemüse enthält kaum noch Vitamine.
+2026-12-25 Mitmachen Schätzen: Wie viel wiegt das Herz eines Erwachsenen ungefähr?
+2026-12-25 Mitmachen Muskel: Hinterer Deltamuskel
+2026-12-25 Mitmachen Mythos: Morgens sind Menschen etwas größer als abends.
+2026-12-25 Mitmachen Schätzen: Wie viel sollten gesunde Erwachsene laut DGE am Tag ungefähr trinken?
+2026-12-25 Mitmachen Muskel: Adduktoren
