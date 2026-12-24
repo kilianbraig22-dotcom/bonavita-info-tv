@@ -245,6 +245,14 @@ with sync_playwright() as p:
         if u > 1000: errs.append(f'Wartebereich-TV: Spruch unten verdeckt ({u}px > 1000px)')
     except Exception as e:
         errs.append(f'Wartebereich-TV: {e}')
+    # Wartebereich-TV: Hinweis unter den Öffnungszeiten darf nicht hinter Schneehügel oder Tannenbaum liegen (ohne manual=1, sonst fehlt die Winterdeko)
+    try:
+        pg.goto(base.replace('training/', 'physio/') + '?sday=12-14&season=xm&hw=0&hold=1', wait_until='load'); pg.wait_for_timeout(500)
+        pg.add_style_tag(content='*{animation:none!important;transition:none!important}')
+        tief = pg.evaluate("""()=>{const f=document.querySelector('#week+.fine'),b=document.querySelector('.sdground');if(!f||!b)return 'Hinweis oder Schneehügel fehlt';show([...document.querySelectorAll('.slide')].indexOf(f.closest('.slide')));const g=document.createRange();g.selectNodeContents(f);const u=g.getBoundingClientRect().bottom,o=b.getBoundingClientRect().top;return u>o+8?Math.round(u)+'px > '+Math.round(o+8)+'px':''}""")
+        if tief: errs.append(f'Wartebereich-TV Öffnungszeiten: Hinweis liegt im Schnee ({tief})')
+    except Exception as e:
+        errs.append(f'Wartebereich-TV Öffnungszeiten: {e}')
     ctx.close()
     b.close()
 srv.shutdown()
