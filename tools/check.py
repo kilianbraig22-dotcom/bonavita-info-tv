@@ -176,6 +176,17 @@ with sync_playwright() as p:
             except Exception as e:
                 errs.append(f'Sichtbarkeit {season} per={per}: {e}')
     ctx.close()
+    # Christbaumkugeln samt Faden dürfen das Datum oben nicht berühren (längstes Datum, größter Ausschlag bei Sturm)
+    ctx = b.new_context(viewport={'width':1920,'height':1080}); pg = ctx.new_page()
+    pg.route(re.compile(r'https://fonts\.(googleapis|gstatic)\.com/.*'), lambda r: r.fulfill(status=200, content_type='text/css', body=''))
+    pg.route(re.compile(r'https://api\.open-meteo\.com/.*'), lambda r: r.fulfill(status=200, content_type='application/json', body='{"current":{"weather_code":3,"cloud_cover":50,"wind_speed_10m":5,"is_day":1}}'))
+    try:
+        pg.goto(f'{base}?sday=12-14&season=xm&hw=0&hold=1&manual=1', wait_until='load'); pg.wait_for_timeout(600)
+        nah = pg.evaluate("""()=>{const d=document.getElementById('date');d.textContent='Donnerstag, 24. Dezember';const g=document.createRange();g.selectNodeContents(d);const q=g.getBoundingClientRect(),o=[],ks=[...document.querySelectorAll('.sdkg')];if(!ks.length)return['keine Kugeln gefunden'];ks.forEach((k,i)=>{k.style.animation='none';[-9,0,30].forEach(w=>{k.style.transform='rotate('+w+'deg)';k.querySelectorAll('path,circle').forEach(e=>{const r=e.getBoundingClientRect();if(r.right>q.left&&r.left<q.right&&r.bottom>q.top&&r.top<q.bottom)o.push('Kugel '+(i+1)+' bei '+w+' Grad')})})});return [...new Set(o)]}""")
+        for x in nah: errs.append(f'Christbaumkugel verdeckt das Datum – {x}')
+    except Exception as e:
+        errs.append(f'Christbaumkugeln/Datum: {e}')
+    ctx.close()
     # Kaminmoment-Folien: der Kamin darf keinen Text verdecken (alle Einträge an ihrem ersten Tag)
     ctx = b.new_context(viewport={'width':1920,'height':1080}); pg = ctx.new_page()
     pg.route(re.compile(r'https://fonts\.(googleapis|gstatic)\.com/.*'), lambda r: r.fulfill(status=200, content_type='text/css', body=''))
