@@ -260,3 +260,19 @@
 2026-12-25 Mitmachen Mythos: Morgens sind Menschen etwas größer als abends.
 2026-12-25 Mitmachen Schätzen: Wie viel sollten gesunde Erwachsene laut DGE am Tag ungefähr trinken?
 2026-12-25 Mitmachen Muskel: Adduktoren
+2026-12-26 Medizin: An welcher dieser Körperstellen wachsen keine Haare?
+2026-12-26 Ernährung: Welches Gemüse gehört klassisch in die osteuropäische Suppe Borschtsch?
+2026-12-26 Training: Sie springen und bringen dabei Arme und Beine gleichzeitig zur Seite. Wie heißt diese Übung?
+2026-12-26 Ernährung: Woraus wird Butter hergestellt?
+2026-12-26 Medizin: Wozu dienen die Klappen in den Beinvenen?
+2026-12-26 Training: Was ist im Krafttraining mit einem „Deload“ gemeint?
+2026-12-26 Ernährung: Worin unterscheiden sich grüner und schwarzer Tee vor allem?
+2026-12-26 Medizin: Welcher Botenstoff überträgt das Signal vom Nerv auf den Skelettmuskel?
+2026-12-26 Medizin: Wo liegt der Blinddarm normalerweise? (Wartebereich)
+2026-12-26 Ernährung: Warum lagert man Kartoffeln am besten dunkel? (Wartebereich)
+2026-12-26 Mitmachen Mythos: Der Körper verliert die meiste Wärme über den Kopf.
+2026-12-26 Mitmachen Schätzen: Wie oft blinzelt ein Mensch ungefähr pro Minute?
+2026-12-26 Mitmachen Muskel: Großer Gesäßmuskel
+2026-12-26 Mitmachen Mythos: Bananen reifen neben Äpfeln schneller.
+2026-12-26 Mitmachen Schätzen: Wie viel Eiweiß steckt ungefähr in einem mittelgroßen Hühnerei?
+2026-12-26 Mitmachen Muskel: Bizeps

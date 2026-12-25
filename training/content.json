@@ -276,268 +276,6 @@
       ]
     },
     {
-      "von": "2026-12-24",
-      "bis": "2026-12-24",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Mit welchen Zähnen zermahlen Sie die Nahrung hauptsächlich?",
-          "o": [
-            "Schneidezähne",
-            "Eckzähne",
-            "Backenzähne"
-          ],
-          "r": 2,
-          "e": "Backenzähne haben breite Kauflächen mit Höckern. Schneidezähne beißen ab, Eckzähne helfen beim Festhalten und Reißen."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welche Zutat fehlt in weißer Schokolade?",
-          "o": [
-            "Kakaobutter",
-            "Kakaomasse",
-            "Milchpulver"
-          ],
-          "r": 1,
-          "e": "Weiße Schokolade enthält Kakaobutter, Milchpulver und Zucker, aber keine Kakaomasse. Deshalb bleibt sie hell."
-        },
-        {
-          "k": "Training",
-          "f": "Ein Bein weit nach vorn, beide Knie beugen, wieder zurück. Wie heißt diese Übung?",
-          "o": [
-            "Ausfallschritt",
-            "Kreuzheben",
-            "Wandsitz"
-          ],
-          "r": 0,
-          "e": "Der Ausfallschritt kräftigt vor allem Oberschenkel und Gesäß und fordert zugleich das Gleichgewicht."
-        },
-        {
-          "k": "Medizin",
-          "f": "Warum läuft beim Weinen oft auch die Nase?",
-          "o": [
-            "Die Schleimhaut trocknet aus",
-            "Ein Teil der Tränen fließt dorthin ab",
-            "Die Atmung wird langsamer"
-          ],
-          "r": 1,
-          "e": "Vom inneren Augenwinkel führt ein feiner Kanal in die Nasenhöhle. Darüber fließt Tränenflüssigkeit ab."
-        },
-        {
-          "k": "Training",
-          "f": "Wozu dient im Training die Borg-Skala?",
-          "o": [
-            "Die Beweglichkeit messen",
-            "Das Körpergewicht bestimmen",
-            "Das Anstrengungsgefühl einschätzen"
-          ],
-          "r": 2,
-          "e": "Auf der klassischen Skala von 6 bis 20 geben Sie an, wie anstrengend sich eine Belastung für Sie anfühlt.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Warum wird ein angeschnittener Apfel braun?",
-          "o": [
-            "Inhaltsstoffe reagieren mit Sauerstoff",
-            "Fruchtzucker karamellisiert",
-            "Wasser verdunstet"
-          ],
-          "r": 0,
-          "e": "Beim Schneiden werden Zellen verletzt, Enzyme und Luft lösen die Verfärbung aus. Zitronensaft bremst sie.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Beim Blutdruck gibt es zwei Werte. Wann entsteht der höhere?",
-          "o": [
-            "Wenn das Herz erschlafft",
-            "Wenn sich das Herz zusammenzieht",
-            "Wenn Sie ausatmen"
-          ],
-          "r": 1,
-          "e": "Der höhere Wert heißt systolisch: Das Herz pumpt Blut in die Arterien. Der niedrigere, diastolische Wert entsteht, wenn es erschlafft.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt die kleinste Baueinheit, durch deren Verkürzung ein Muskel Kraft erzeugt?",
-          "o": [
-            "Sarkomer",
-            "Osteon",
-            "Alveole"
-          ],
-          "r": 0,
-          "e": "In Sarkomeren gleiten feine Eiweißfäden ineinander. Osteone sind Baueinheiten des Knochens, Alveolen sind Lungenbläschen.",
-          "stufe": 3
-        }
-      ],
-      "quizPhysio": [
-        {
-          "k": "Medizin",
-          "f": "Mit welchen Zähnen zermahlen Sie die Nahrung hauptsächlich?",
-          "o": [
-            "Schneidezähne",
-            "Eckzähne",
-            "Backenzähne"
-          ],
-          "r": 2,
-          "e": "Backenzähne haben breite Kauflächen mit Höckern. Schneidezähne beißen ab, Eckzähne helfen beim Festhalten und Reißen."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welche Zutat fehlt in weißer Schokolade?",
-          "o": [
-            "Kakaobutter",
-            "Kakaomasse",
-            "Milchpulver"
-          ],
-          "r": 1,
-          "e": "Weiße Schokolade enthält Kakaobutter, Milchpulver und Zucker, aber keine Kakaomasse. Deshalb bleibt sie hell."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Was sammeln Bienen vor allem, um daraus Honig zu machen?",
-          "o": [
-            "Nektar",
-            "Blütenstaub",
-            "Baumharz"
-          ],
-          "r": 0,
-          "e": "Bienen reichern den Nektar mit Enzymen an und entziehen ihm Wasser. Auch Honigtau kann als Grundlage dienen."
-        },
-        {
-          "k": "Medizin",
-          "f": "Warum läuft beim Weinen oft auch die Nase?",
-          "o": [
-            "Die Schleimhaut trocknet aus",
-            "Ein Teil der Tränen fließt dorthin ab",
-            "Die Atmung wird langsamer"
-          ],
-          "r": 1,
-          "e": "Vom inneren Augenwinkel führt ein feiner Kanal in die Nasenhöhle. Darüber fließt Tränenflüssigkeit ab."
-        },
-        {
-          "k": "Medizin",
-          "f": "An welcher Stelle der Netzhaut gibt es keine Sehzellen?",
-          "o": [
-            "Am gelben Fleck",
-            "Am äußeren Rand",
-            "Am blinden Fleck"
-          ],
-          "r": 2,
-          "e": "Dort verlässt der Sehnerv das Auge. Im Alltag bemerken Sie die Lücke nicht, weil das Gehirn sie ergänzt.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Warum wird ein angeschnittener Apfel braun?",
-          "o": [
-            "Inhaltsstoffe reagieren mit Sauerstoff",
-            "Fruchtzucker karamellisiert",
-            "Wasser verdunstet"
-          ],
-          "r": 0,
-          "e": "Beim Schneiden werden Zellen verletzt, Enzyme und Luft lösen die Verfärbung aus. Zitronensaft bremst sie.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Beim Blutdruck gibt es zwei Werte. Wann entsteht der höhere?",
-          "o": [
-            "Wenn das Herz erschlafft",
-            "Wenn sich das Herz zusammenzieht",
-            "Wenn Sie ausatmen"
-          ],
-          "r": 1,
-          "e": "Der höhere Wert heißt systolisch: Das Herz pumpt Blut in die Arterien. Der niedrigere, diastolische Wert entsteht, wenn es erschlafft.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt die kleinste Baueinheit, durch deren Verkürzung ein Muskel Kraft erzeugt?",
-          "o": [
-            "Sarkomer",
-            "Osteon",
-            "Alveole"
-          ],
-          "r": 0,
-          "e": "In Sarkomeren gleiten feine Eiweißfäden ineinander. Osteone sind Baueinheiten des Knochens, Alveolen sind Lungenbläschen.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
-      "von": "2026-12-24",
-      "bis": "2026-12-24",
-      "kicker": "Mitmachen",
-      "title": "Mitmachen",
-      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
-      "sec": 24,
-      "lime": false,
-      "mitmachen": [
-        {
-          "typ": "mythos",
-          "k": "Medizin",
-          "f": "Süßes schmecken wir nur mit der Zungenspitze.",
-          "fakt": false,
-          "e": "Süß, sauer, salzig, bitter und umami lassen sich mit allen Bereichen der Zunge wahrnehmen, die Geschmacksknospen tragen."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie lange braucht das Blut in Ruhe ungefähr für eine Runde durch den Körper?",
-          "a": "etwa 1 Minute",
-          "e": "In Ruhe pumpt das Herz rund 5 Liter pro Minute, etwa so viel wie die gesamte Blutmenge. Bei Anstrengung geht es schneller."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "rueckenstrecker",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Latissimus",
-            "Trapezmuskel",
-            "Rückenstrecker"
-          ],
-          "r": 2,
-          "e": "Der Rückenstrecker verläuft entlang der Wirbelsäule. Er richtet den Rumpf auf und hilft, ihn stabil zu halten."
-        },
-        {
-          "typ": "mythos",
-          "k": "Training",
-          "f": "Ohne Training verwandeln sich Muskeln in Fett.",
-          "fakt": false,
-          "e": "Muskel- und Fettgewebe bestehen aus verschiedenen Zellen. Ohne Training werden Muskeln kleiner, sie wandeln sich aber nicht in Fett um."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Ernährung",
-          "f": "Wie viel Salz am Tag gilt für Erwachsene laut DGE als Obergrenze?",
-          "a": "6 Gramm",
-          "e": "Das entspricht etwa einem gestrichenen Teelöffel. Viel Salz steckt in Brot, Käse, Wurst und Fertiggerichten."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "schienbeinmuskel",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Vorderer Schienbeinmuskel",
-            "Wadenmuskel",
-            "Quadrizeps"
-          ],
-          "r": 0,
-          "e": "Der vordere Schienbeinmuskel zieht den Fuß nach oben. So bleiben Sie beim Gehen nicht mit den Zehen hängen."
-        }
-      ]
-    },
-    {
       "von": "2026-12-25",
       "bis": "2026-12-25",
       "kicker": "Quiz des Tages",
@@ -796,6 +534,268 @@
           ],
           "r": 2,
           "e": "Die Adduktoren an der Innenseite des Oberschenkels ziehen das Bein zur Körpermitte und helfen, das Becken zu stabilisieren."
+        }
+      ]
+    },
+    {
+      "von": "2026-12-26",
+      "bis": "2026-12-26",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "An welcher dieser Körperstellen wachsen keine Haare?",
+          "o": [
+            "An den Ohren",
+            "An den Zehen",
+            "An den Handflächen"
+          ],
+          "r": 2,
+          "e": "Auch Fußsohlen und Lippen sind unbehaart. An den Handflächen sitzen dafür besonders viele Schweißdrüsen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches Gemüse gehört klassisch in die osteuropäische Suppe Borschtsch?",
+          "o": [
+            "Rote Bete",
+            "Kürbis",
+            "Brokkoli"
+          ],
+          "r": 0,
+          "e": "Rote Bete gibt der Suppe ihre kräftige Farbe. Verantwortlich dafür ist der Pflanzenfarbstoff Betanin."
+        },
+        {
+          "k": "Training",
+          "f": "Sie springen und bringen dabei Arme und Beine gleichzeitig zur Seite. Wie heißt diese Übung?",
+          "o": [
+            "Burpee",
+            "Hampelmann",
+            "Kniehebelauf"
+          ],
+          "r": 1,
+          "e": "Der Hampelmann bringt den Kreislauf in Schwung und fordert zugleich die Koordination von Armen und Beinen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Woraus wird Butter hergestellt?",
+          "o": [
+            "Aus Pflanzenöl",
+            "Aus Magermilch",
+            "Aus Rahm"
+          ],
+          "r": 2,
+          "e": "Beim kräftigen Schlagen verbinden sich die Fetttröpfchen des Rahms zu Butter. Übrig bleibt die Buttermilch."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wozu dienen die Klappen in den Beinvenen?",
+          "o": [
+            "Blut kann nicht zurückfließen",
+            "Sie filtern das Blut",
+            "Sie messen den Blutdruck"
+          ],
+          "r": 0,
+          "e": "Beim Gehen drücken die Wadenmuskeln die Venen zusammen. Dank der Klappen strömt das Blut dabei in Richtung Herz.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Was ist im Krafttraining mit einem „Deload“ gemeint?",
+          "o": [
+            "Ein Satz bis zur Erschöpfung",
+            "Eine geplante leichtere Phase",
+            "Das schnelle Ablegen der Hantel"
+          ],
+          "r": 1,
+          "e": "Gewicht oder Umfang werden für kurze Zeit bewusst verringert. So kann sich der Körper von anstrengenden Wochen erholen.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Worin unterscheiden sich grüner und schwarzer Tee vor allem?",
+          "o": [
+            "In der Verarbeitung",
+            "In der Pflanzenart",
+            "Im Anbauland"
+          ],
+          "r": 0,
+          "e": "Beide stammen von derselben Pflanzenart. Für schwarzen Tee lässt man die Blätter oxidieren, bei grünem Tee verhindert das kurzes Erhitzen.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Botenstoff überträgt das Signal vom Nerv auf den Skelettmuskel?",
+          "o": [
+            "Serotonin",
+            "Dopamin",
+            "Acetylcholin"
+          ],
+          "r": 2,
+          "e": "Der Nerv schüttet Acetylcholin an der Kontaktstelle zum Muskel aus, der motorischen Endplatte. Daraufhin spannt sich der Muskel an.",
+          "stufe": 3
+        }
+      ],
+      "quizPhysio": [
+        {
+          "k": "Medizin",
+          "f": "An welcher dieser Körperstellen wachsen keine Haare?",
+          "o": [
+            "An den Ohren",
+            "An den Zehen",
+            "An den Handflächen"
+          ],
+          "r": 2,
+          "e": "Auch Fußsohlen und Lippen sind unbehaart. An den Handflächen sitzen dafür besonders viele Schweißdrüsen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welches Gemüse gehört klassisch in die osteuropäische Suppe Borschtsch?",
+          "o": [
+            "Rote Bete",
+            "Kürbis",
+            "Brokkoli"
+          ],
+          "r": 0,
+          "e": "Rote Bete gibt der Suppe ihre kräftige Farbe. Verantwortlich dafür ist der Pflanzenfarbstoff Betanin."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wo liegt der Blinddarm normalerweise?",
+          "o": [
+            "Im linken Unterbauch",
+            "Im rechten Unterbauch",
+            "Im rechten Oberbauch"
+          ],
+          "r": 1,
+          "e": "Der Blinddarm ist der Anfang des Dickdarms. An ihm hängt der kleine Wurmfortsatz, der sich entzünden kann."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Woraus wird Butter hergestellt?",
+          "o": [
+            "Aus Pflanzenöl",
+            "Aus Magermilch",
+            "Aus Rahm"
+          ],
+          "r": 2,
+          "e": "Beim kräftigen Schlagen verbinden sich die Fetttröpfchen des Rahms zu Butter. Übrig bleibt die Buttermilch."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wozu dienen die Klappen in den Beinvenen?",
+          "o": [
+            "Blut kann nicht zurückfließen",
+            "Sie filtern das Blut",
+            "Sie messen den Blutdruck"
+          ],
+          "r": 0,
+          "e": "Beim Gehen drücken die Wadenmuskeln die Venen zusammen. Dank der Klappen strömt das Blut dabei in Richtung Herz.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Warum lagert man Kartoffeln am besten dunkel?",
+          "o": [
+            "Licht macht sie süßer",
+            "Licht lässt sie grün werden",
+            "Licht lässt sie schimmeln"
+          ],
+          "r": 1,
+          "e": "In grünen Stellen und Keimen steckt mehr Solanin, ein natürlicher Giftstoff. Schneiden Sie diese Stellen großzügig weg.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Worin unterscheiden sich grüner und schwarzer Tee vor allem?",
+          "o": [
+            "In der Verarbeitung",
+            "In der Pflanzenart",
+            "Im Anbauland"
+          ],
+          "r": 0,
+          "e": "Beide stammen von derselben Pflanzenart. Für schwarzen Tee lässt man die Blätter oxidieren, bei grünem Tee verhindert das kurzes Erhitzen.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Botenstoff überträgt das Signal vom Nerv auf den Skelettmuskel?",
+          "o": [
+            "Serotonin",
+            "Dopamin",
+            "Acetylcholin"
+          ],
+          "r": 2,
+          "e": "Der Nerv schüttet Acetylcholin an der Kontaktstelle zum Muskel aus, der motorischen Endplatte. Daraufhin spannt sich der Muskel an.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2026-12-26",
+      "bis": "2026-12-26",
+      "kicker": "Mitmachen",
+      "title": "Mitmachen",
+      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
+      "sec": 24,
+      "lime": false,
+      "mitmachen": [
+        {
+          "typ": "mythos",
+          "k": "Medizin",
+          "f": "Der Körper verliert die meiste Wärme über den Kopf.",
+          "fakt": false,
+          "e": "Der Kopf macht nur etwa ein Zehntel der Körperoberfläche aus und gibt auch ungefähr so viel Wärme ab. Eine Mütze ist bei Kälte trotzdem angenehm."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie oft blinzelt ein Mensch ungefähr pro Minute?",
+          "a": "etwa 10- bis 20-mal",
+          "e": "Jeder Lidschlag verteilt den Tränenfilm und hält die Augen feucht. Am Bildschirm blinzeln wir meist seltener."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "gesaessmuskel",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Großer Gesäßmuskel",
+            "Beinbeuger",
+            "Rückenstrecker"
+          ],
+          "r": 0,
+          "e": "Der große Gesäßmuskel streckt die Hüfte, zum Beispiel beim Aufstehen und beim Treppensteigen."
+        },
+        {
+          "typ": "mythos",
+          "k": "Ernährung",
+          "f": "Bananen reifen neben Äpfeln schneller.",
+          "fakt": true,
+          "e": "Äpfel geben das Reifegas Ethylen ab. Es lässt empfindliches Obst in der Nähe schneller reifen."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Ernährung",
+          "f": "Wie viel Eiweiß steckt ungefähr in einem mittelgroßen Hühnerei?",
+          "a": "6 bis 7 Gramm",
+          "e": "Es verteilt sich auf Eiklar und Dotter. Auch der Dotter liefert also einen Teil des Proteins."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "bizeps",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Trizeps",
+            "Deltamuskel",
+            "Bizeps"
+          ],
+          "r": 2,
+          "e": "Der Bizeps beugt den Ellenbogen und dreht die Handfläche nach oben, etwa beim Eindrehen einer Schraube."
         }
       ]
     }
