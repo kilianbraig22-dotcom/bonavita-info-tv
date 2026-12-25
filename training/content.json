@@ -156,20 +156,38 @@
       "sec": 12
     },
     {
-      "von": "2026-12-20",
-      "bis": "2026-12-23",
-      "kicker": "Ferien",
-      "title": "Weihnachtsferien",
-      "text": "In Baden-Württemberg sind vom 23. Dezember bis 9. Januar Schulferien. Wir wünschen Ihnen eine schöne Zeit.",
-      "sec": 12,
-      "lime": false
-    },
-    {
       "von": "2026-12-22",
       "bis": "2026-12-26",
       "kicker": "Feiertag",
       "title": "Schöne Weihnachtsfeiertage!",
       "text": "Der 25. und 26. Dezember sind Feiertage in Baden-Württemberg. Genießen Sie die festlichen Tage.",
+      "sec": 12,
+      "lime": false
+    },
+    {
+      "von": "2026-12-29",
+      "bis": "2027-01-01",
+      "kicker": "Feiertag",
+      "title": "Alles Gute für das neue Jahr!",
+      "text": "Am Freitag, 1. Januar, ist Neujahr. Wir wünschen Ihnen einen guten Rutsch und ein gesundes, glückliches Jahr 2027.",
+      "sec": 12,
+      "lime": false
+    },
+    {
+      "von": "2027-01-03",
+      "bis": "2027-01-06",
+      "kicker": "Feiertag",
+      "title": "Heilige Drei Könige",
+      "text": "Am Mittwoch, 6. Januar, ist in Baden-Württemberg Feiertag. Genießen Sie den freien Tag mitten in der Woche.",
+      "sec": 12,
+      "lime": false
+    },
+    {
+      "von": "2027-01-06",
+      "bis": "2027-01-09",
+      "kicker": "Ferien",
+      "title": "Die Weihnachtsferien enden",
+      "text": "In Baden-Württemberg gehen die Schulferien am 9. Januar zu Ende. Wir wünschen allen Kindern und Familien einen guten Start.",
       "sec": 12,
       "lime": false
     },
