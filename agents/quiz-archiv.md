@@ -276,3 +276,19 @@
 2026-12-26 Mitmachen Mythos: Bananen reifen neben Äpfeln schneller.
 2026-12-26 Mitmachen Schätzen: Wie viel Eiweiß steckt ungefähr in einem mittelgroßen Hühnerei?
 2026-12-26 Mitmachen Muskel: Bizeps
+2026-12-27 Ernährung: Welches Gemüse steckt klassisch in Zaziki?
+2026-12-27 Medizin: Was zeichnet ein EKG auf?
+2026-12-27 Training: Welche drei Sportarten gehören zum klassischen Triathlon?
+2026-12-27 Medizin: Wozu dient Ohrenschmalz?
+2026-12-27 Ernährung: Was verrät die Typenzahl auf der Mehlpackung, zum Beispiel 405?
+2026-12-27 Training: Was kennzeichnet ein „Fahrtspiel“ beim Lauftraining?
+2026-12-27 Medizin: Warum werden die Finger nach langem Baden schrumpelig?
+2026-12-27 Ernährung: Welche dieser Aminosäuren muss der Mensch über die Nahrung aufnehmen?
+2026-12-27 Medizin: Was halten die Augenbrauen vor allem von den Augen fern? (Wartebereich)
+2026-12-27 Ernährung: Welcher Stoff macht Tonic Water bitter? (Wartebereich)
+2026-12-27 Mitmachen Mythos: Auch eineiige Zwillinge haben unterschiedliche Fingerabdrücke.
+2026-12-27 Mitmachen Schätzen: Wie viel der Energie, die der Körper in Ruhe braucht, geht an das Gehirn?
+2026-12-27 Mitmachen Muskel: Quadrizeps
+2026-12-27 Mitmachen Mythos: Ein weißer Belag auf alter Schokolade ist meist Schimmel.
+2026-12-27 Mitmachen Schätzen: Wie viele Stück Würfelzucker stecken ungefähr in einem Liter klassischer Cola?
+2026-12-27 Mitmachen Muskel: Trapezmuskel

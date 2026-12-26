@@ -294,268 +294,6 @@
       ]
     },
     {
-      "von": "2026-12-25",
-      "bis": "2026-12-25",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Ernährung",
-          "f": "Welche Nüsse stecken klassisch in dunklem Nougat?",
-          "o": [
-            "Walnüsse",
-            "Haselnüsse",
-            "Cashewkerne"
-          ],
-          "r": 1,
-          "e": "Dunkles Nougat besteht vor allem aus gerösteten Haselnüssen, Zucker und Kakao. Weißes Nougat wird häufig mit Mandeln hergestellt."
-        },
-        {
-          "k": "Medizin",
-          "f": "Was gelingt mit zwei Augen deutlich besser als mit einem?",
-          "o": [
-            "Entfernungen einschätzen",
-            "Farben unterscheiden",
-            "Helligkeit wahrnehmen"
-          ],
-          "r": 0,
-          "e": "Beide Augen sehen leicht versetzte Bilder. Das Gehirn verbindet sie zu einem räumlichen Eindruck."
-        },
-        {
-          "k": "Training",
-          "f": "Bei welchem Gerät bleiben die Füße auf Trittflächen, während Sie wie beim Gehen gleiten?",
-          "o": [
-            "Laufband",
-            "Rudergerät",
-            "Crosstrainer"
-          ],
-          "r": 2,
-          "e": "Weil die Füße nicht abheben, entfallen harte Stöße beim Auftreten. Über die beweglichen Griffe arbeiten auch die Arme mit."
-        },
-        {
-          "k": "Medizin",
-          "f": "Auf welcher Seite des Handgelenks lässt sich der Puls gut tasten?",
-          "o": [
-            "Auf der Daumenseite",
-            "Auf der Kleinfingerseite",
-            "Auf dem Handrücken"
-          ],
-          "r": 0,
-          "e": "Dort verläuft die Speichenarterie dicht unter der Haut. Getastet wird am besten mit Zeige- und Mittelfinger."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Warum tränen beim Zwiebelschneiden oft die Augen?",
-          "o": [
-            "Verdunstendes Wasser kühlt sie",
-            "Ein Reizstoff steigt als Gas auf",
-            "Zwiebelsaft enthält viel Salz"
-          ],
-          "r": 1,
-          "e": "Beim Schneiden entsteht aus Schwefelverbindungen ein flüchtiger Stoff. Die Augen spülen ihn mit Tränen wieder aus.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Warum werden Einsteiger beim Krafttraining oft schon in den ersten Wochen stärker?",
-          "o": [
-            "Es bilden sich viele neue Muskeln",
-            "Die Sehnen werden kürzer",
-            "Nerven steuern Muskeln besser an"
-          ],
-          "r": 2,
-          "e": "Zuerst verbessert sich vor allem das Zusammenspiel von Nerven und Muskeln. Sichtbarer Muskelaufbau braucht meist mehr Zeit.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Warum hilft Schlucken im Flugzeug oft gegen Druck auf den Ohren?",
-          "o": [
-            "Es öffnet einen Gang zum Rachen",
-            "Es senkt den Blutdruck",
-            "Es strafft das Trommelfell"
-          ],
-          "r": 0,
-          "e": "Die Ohrtrompete verbindet Mittelohr und Nasenrachen. Beim Schlucken öffnet sie sich kurz, so kann sich der Druck ausgleichen.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt die wellenförmige Bewegung, mit der Speiseröhre und Darm den Inhalt weiterschieben?",
-          "o": [
-            "Resorption",
-            "Peristaltik",
-            "Sekretion"
-          ],
-          "r": 1,
-          "e": "Ringförmige Muskeln ziehen sich nacheinander zusammen. Resorption ist die Aufnahme von Stoffen, Sekretion die Abgabe.",
-          "stufe": 3
-        }
-      ],
-      "quizPhysio": [
-        {
-          "k": "Ernährung",
-          "f": "Welche Nüsse stecken klassisch in dunklem Nougat?",
-          "o": [
-            "Walnüsse",
-            "Haselnüsse",
-            "Cashewkerne"
-          ],
-          "r": 1,
-          "e": "Dunkles Nougat besteht vor allem aus gerösteten Haselnüssen, Zucker und Kakao. Weißes Nougat wird häufig mit Mandeln hergestellt."
-        },
-        {
-          "k": "Medizin",
-          "f": "Was gelingt mit zwei Augen deutlich besser als mit einem?",
-          "o": [
-            "Entfernungen einschätzen",
-            "Farben unterscheiden",
-            "Helligkeit wahrnehmen"
-          ],
-          "r": 0,
-          "e": "Beide Augen sehen leicht versetzte Bilder. Das Gehirn verbindet sie zu einem räumlichen Eindruck."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Woran wachsen Datteln?",
-          "o": [
-            "An Sträuchern",
-            "An Ranken",
-            "An Palmen"
-          ],
-          "r": 2,
-          "e": "Dattelpalmen gedeihen in warmen, trockenen Regionen. Die Früchte schmecken sehr süß, weil sie viel natürlichen Zucker enthalten."
-        },
-        {
-          "k": "Medizin",
-          "f": "Auf welcher Seite des Handgelenks lässt sich der Puls gut tasten?",
-          "o": [
-            "Auf der Daumenseite",
-            "Auf der Kleinfingerseite",
-            "Auf dem Handrücken"
-          ],
-          "r": 0,
-          "e": "Dort verläuft die Speichenarterie dicht unter der Haut. Getastet wird am besten mit Zeige- und Mittelfinger."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Warum tränen beim Zwiebelschneiden oft die Augen?",
-          "o": [
-            "Verdunstendes Wasser kühlt sie",
-            "Ein Reizstoff steigt als Gas auf",
-            "Zwiebelsaft enthält viel Salz"
-          ],
-          "r": 1,
-          "e": "Beim Schneiden entsteht aus Schwefelverbindungen ein flüchtiger Stoff. Die Augen spülen ihn mit Tränen wieder aus.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Warum zittern wir, wenn uns kalt ist?",
-          "o": [
-            "Die Nerven werden müde",
-            "Das Blut fließt schneller",
-            "Muskelarbeit erzeugt Wärme"
-          ],
-          "r": 2,
-          "e": "Die Muskeln ziehen sich unwillkürlich in schneller Folge zusammen. So hält der Körper seine Temperatur stabil.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Warum hilft Schlucken im Flugzeug oft gegen Druck auf den Ohren?",
-          "o": [
-            "Es öffnet einen Gang zum Rachen",
-            "Es senkt den Blutdruck",
-            "Es strafft das Trommelfell"
-          ],
-          "r": 0,
-          "e": "Die Ohrtrompete verbindet Mittelohr und Nasenrachen. Beim Schlucken öffnet sie sich kurz, so kann sich der Druck ausgleichen.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt die wellenförmige Bewegung, mit der Speiseröhre und Darm den Inhalt weiterschieben?",
-          "o": [
-            "Resorption",
-            "Peristaltik",
-            "Sekretion"
-          ],
-          "r": 1,
-          "e": "Ringförmige Muskeln ziehen sich nacheinander zusammen. Resorption ist die Aufnahme von Stoffen, Sekretion die Abgabe.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
-      "von": "2026-12-25",
-      "bis": "2026-12-25",
-      "kicker": "Mitmachen",
-      "title": "Mitmachen",
-      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
-      "sec": 24,
-      "lime": false,
-      "mitmachen": [
-        {
-          "typ": "mythos",
-          "k": "Ernährung",
-          "f": "Tiefkühlgemüse enthält kaum noch Vitamine.",
-          "fakt": false,
-          "e": "Gemüse wird meist kurz nach der Ernte eingefroren. Dadurch bleiben viele Vitamine erhalten, oft mehr als bei langer Lagerung."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie viel wiegt das Herz eines Erwachsenen ungefähr?",
-          "a": "rund 300 Gramm",
-          "e": "Es ist etwa so groß wie eine Faust. Das Gewicht hängt unter anderem von Körpergröße und Trainingszustand ab."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "hinterer_deltamuskel",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Trizeps",
-            "Hinterer Deltamuskel",
-            "Trapezmuskel"
-          ],
-          "r": 1,
-          "e": "Der hintere Teil des Deltamuskels führt den Arm nach hinten und dreht ihn nach außen, etwa beim Rudern."
-        },
-        {
-          "typ": "mythos",
-          "k": "Medizin",
-          "f": "Morgens sind Menschen etwas größer als abends.",
-          "fakt": true,
-          "e": "Unter der Belastung des Tages geben die Bandscheiben etwas Flüssigkeit ab. Im Liegen nehmen sie nachts wieder Flüssigkeit auf."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Ernährung",
-          "f": "Wie viel sollten gesunde Erwachsene laut DGE am Tag ungefähr trinken?",
-          "a": "rund 1,5 Liter",
-          "e": "Am besten eignen sich Wasser und ungesüßter Tee. Bei Hitze oder Sport ist der Bedarf höher."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "adduktoren",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Beinbeuger",
-            "Quadrizeps",
-            "Adduktoren"
-          ],
-          "r": 2,
-          "e": "Die Adduktoren an der Innenseite des Oberschenkels ziehen das Bein zur Körpermitte und helfen, das Becken zu stabilisieren."
-        }
-      ]
-    },
-    {
       "von": "2026-12-26",
       "bis": "2026-12-26",
       "kicker": "Quiz des Tages",
@@ -814,6 +552,268 @@
           ],
           "r": 2,
           "e": "Der Bizeps beugt den Ellenbogen und dreht die Handfläche nach oben, etwa beim Eindrehen einer Schraube."
+        }
+      ]
+    },
+    {
+      "von": "2026-12-27",
+      "bis": "2026-12-27",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Ernährung",
+          "f": "Welches Gemüse steckt klassisch in Zaziki?",
+          "o": [
+            "Zucchini",
+            "Gurke",
+            "Paprika"
+          ],
+          "r": 1,
+          "e": "Zaziki besteht aus Joghurt, geriebener Gurke, Knoblauch und etwas Olivenöl."
+        },
+        {
+          "k": "Medizin",
+          "f": "Was zeichnet ein EKG auf?",
+          "o": [
+            "Den Blutdruck in den Armen",
+            "Den Sauerstoffgehalt im Blut",
+            "Die elektrischen Signale des Herzens"
+          ],
+          "r": 2,
+          "e": "EKG steht für Elektrokardiogramm. Elektroden auf der Haut messen die Signale, die jeden Herzschlag steuern."
+        },
+        {
+          "k": "Training",
+          "f": "Welche drei Sportarten gehören zum klassischen Triathlon?",
+          "o": [
+            "Schwimmen, Radfahren, Laufen",
+            "Rudern, Radfahren, Laufen",
+            "Schwimmen, Skilanglauf, Laufen"
+          ],
+          "r": 0,
+          "e": "Die drei Disziplinen folgen ohne Pause aufeinander. Auch die Wechsel dazwischen zählen zur Gesamtzeit."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wozu dient Ohrenschmalz?",
+          "o": [
+            "Es verstärkt leise Töne",
+            "Es schützt und reinigt den Gehörgang",
+            "Es hält das Gleichgewicht stabil"
+          ],
+          "r": 1,
+          "e": "Es hält die Haut im Gehörgang geschmeidig und bindet Staub. Meist wandert es von selbst nach außen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Was verrät die Typenzahl auf der Mehlpackung, zum Beispiel 405?",
+          "o": [
+            "Den Gehalt an Mineralstoffen",
+            "Den Gehalt an Eiweiß",
+            "Die Feinheit der Mahlung"
+          ],
+          "r": 0,
+          "e": "Je höher die Zahl, desto mehr Bestandteile aus den Randschichten des Korns sind enthalten, also auch mehr Mineralstoffe.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Was kennzeichnet ein „Fahrtspiel“ beim Lauftraining?",
+          "o": [
+            "Das Tempo bleibt durchgehend gleich",
+            "Jede Runde wird genau gestoppt",
+            "Das Tempo wechselt frei nach Gefühl"
+          ],
+          "r": 2,
+          "e": "Die Idee stammt aus Schweden. Schnelle und lockere Abschnitte wechseln sich spielerisch ab, oft passend zum Gelände.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Warum werden die Finger nach langem Baden schrumpelig?",
+          "o": [
+            "Die Haut verliert ihr gesamtes Fett",
+            "Nerven lassen Blutgefäße enger werden",
+            "Die Fingerknochen geben Wasser ab"
+          ],
+          "r": 1,
+          "e": "Das Nervensystem verengt Blutgefäße in den Fingerkuppen, die Haut zieht sich in Falten. Danach glättet sie sich von selbst.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welche dieser Aminosäuren muss der Mensch über die Nahrung aufnehmen?",
+          "o": [
+            "Alanin",
+            "Asparaginsäure",
+            "Leucin"
+          ],
+          "r": 2,
+          "e": "Leucin ist unentbehrlich: Der Körper kann es nicht selbst herstellen. Es steckt zum Beispiel in Milchprodukten, Fleisch und Hülsenfrüchten.",
+          "stufe": 3
+        }
+      ],
+      "quizPhysio": [
+        {
+          "k": "Ernährung",
+          "f": "Welches Gemüse steckt klassisch in Zaziki?",
+          "o": [
+            "Zucchini",
+            "Gurke",
+            "Paprika"
+          ],
+          "r": 1,
+          "e": "Zaziki besteht aus Joghurt, geriebener Gurke, Knoblauch und etwas Olivenöl."
+        },
+        {
+          "k": "Medizin",
+          "f": "Was zeichnet ein EKG auf?",
+          "o": [
+            "Den Blutdruck in den Armen",
+            "Den Sauerstoffgehalt im Blut",
+            "Die elektrischen Signale des Herzens"
+          ],
+          "r": 2,
+          "e": "EKG steht für Elektrokardiogramm. Elektroden auf der Haut messen die Signale, die jeden Herzschlag steuern."
+        },
+        {
+          "k": "Medizin",
+          "f": "Was halten die Augenbrauen vor allem von den Augen fern?",
+          "o": [
+            "Schweiß",
+            "Blendendes Licht",
+            "Kalte Luft"
+          ],
+          "r": 0,
+          "e": "Sie leiten Schweiß und Regentropfen seitlich ab. Außerdem helfen sie uns, Gefühle zu zeigen."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wozu dient Ohrenschmalz?",
+          "o": [
+            "Es verstärkt leise Töne",
+            "Es schützt und reinigt den Gehörgang",
+            "Es hält das Gleichgewicht stabil"
+          ],
+          "r": 1,
+          "e": "Es hält die Haut im Gehörgang geschmeidig und bindet Staub. Meist wandert es von selbst nach außen."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Was verrät die Typenzahl auf der Mehlpackung, zum Beispiel 405?",
+          "o": [
+            "Den Gehalt an Mineralstoffen",
+            "Den Gehalt an Eiweiß",
+            "Die Feinheit der Mahlung"
+          ],
+          "r": 0,
+          "e": "Je höher die Zahl, desto mehr Bestandteile aus den Randschichten des Korns sind enthalten, also auch mehr Mineralstoffe.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welcher Stoff macht Tonic Water bitter?",
+          "o": [
+            "Koffein",
+            "Zitronensäure",
+            "Chinin"
+          ],
+          "r": 2,
+          "e": "Chinin stammt ursprünglich aus der Rinde des Chinarindenbaums. Auf dem Etikett muss es angegeben sein.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Warum werden die Finger nach langem Baden schrumpelig?",
+          "o": [
+            "Die Haut verliert ihr gesamtes Fett",
+            "Nerven lassen Blutgefäße enger werden",
+            "Die Fingerknochen geben Wasser ab"
+          ],
+          "r": 1,
+          "e": "Das Nervensystem verengt Blutgefäße in den Fingerkuppen, die Haut zieht sich in Falten. Danach glättet sie sich von selbst.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Welche dieser Aminosäuren muss der Mensch über die Nahrung aufnehmen?",
+          "o": [
+            "Alanin",
+            "Asparaginsäure",
+            "Leucin"
+          ],
+          "r": 2,
+          "e": "Leucin ist unentbehrlich: Der Körper kann es nicht selbst herstellen. Es steckt zum Beispiel in Milchprodukten, Fleisch und Hülsenfrüchten.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2026-12-27",
+      "bis": "2026-12-27",
+      "kicker": "Mitmachen",
+      "title": "Mitmachen",
+      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
+      "sec": 24,
+      "lime": false,
+      "mitmachen": [
+        {
+          "typ": "mythos",
+          "k": "Medizin",
+          "f": "Auch eineiige Zwillinge haben unterschiedliche Fingerabdrücke.",
+          "fakt": true,
+          "e": "Das Muster der Hautleisten entsteht vor der Geburt. Neben den Genen wirken dabei auch Einflüsse im Mutterleib mit."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie viel der Energie, die der Körper in Ruhe braucht, geht an das Gehirn?",
+          "a": "etwa 20 Prozent",
+          "e": "Dabei macht das Gehirn nur rund 2 Prozent des Körpergewichts aus. Es arbeitet auch im Schlaf weiter."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "quadrizeps",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Adduktoren",
+            "Quadrizeps",
+            "Beinbeuger"
+          ],
+          "r": 1,
+          "e": "Der Quadrizeps streckt das Knie, zum Beispiel beim Aufstehen und beim Treppensteigen."
+        },
+        {
+          "typ": "mythos",
+          "k": "Ernährung",
+          "f": "Ein weißer Belag auf alter Schokolade ist meist Schimmel.",
+          "fakt": false,
+          "e": "Meist ist es Fettreif: Kakaobutter wandert an die Oberfläche und wird dort fest, oft nach warmer Lagerung."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Ernährung",
+          "f": "Wie viele Stück Würfelzucker stecken ungefähr in einem Liter klassischer Cola?",
+          "a": "etwa 35 Stück",
+          "e": "Ein Liter enthält gut 100 Gramm Zucker. Ein Stück Würfelzucker wiegt rund 3 Gramm."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "trapezmuskel",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Trapezmuskel",
+            "Latissimus",
+            "Deltamuskel"
+          ],
+          "r": 0,
+          "e": "Der Trapezmuskel bewegt und stabilisiert das Schulterblatt. Er reicht vom Hinterkopf bis zur unteren Brustwirbelsäule."
         }
       ]
     }
