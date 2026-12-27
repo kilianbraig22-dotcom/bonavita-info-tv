@@ -229,6 +229,14 @@ with sync_playwright() as p:
             for x in schief: errs.append(f'{tv}: Atem-Beschriftung nicht unter dem Kreis zentriert – {x}')
         except Exception as e:
             errs.append(f'{tv} Heute geöffnet: {e}')
+    # Schild am Weihnachts-Teamfoto: passt zum Gruß der Titelfolie (nach dem 26.12. kein „Frohe Weihnachten“ mehr)
+    for day, soll in (('12-14', 'Frohe Weihnachten'), ('12-25', 'Frohe Weihnachten'), ('12-28', 'Einen guten Rutsch'), ('01-05', 'Frohes neues Jahr')):
+        try:
+            pg.goto(f'{base}?sday={day}&season=xm&hw=0&hold=1', wait_until='load'); pg.wait_for_timeout(500)
+            ist = pg.evaluate("(document.querySelector('.tmbase')||{}).textContent||''")
+            if ist != soll: errs.append(f'Teamfoto-Schild {day}: „{ist}“ statt „{soll}“')
+        except Exception as e:
+            errs.append(f'Teamfoto-Schild {day}: {e}')
     # Mitmach-Folie: auf beiden TVs vorhanden, wenn es für den Tag Inhalte gibt
     for a in [a for a in c.get('aktionen', []) if a.get('mitmachen') and a.get('von')][:1]:
         for tv in ('training', 'physio'):
