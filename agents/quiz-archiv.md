@@ -292,3 +292,19 @@
 2026-12-27 Mitmachen Mythos: Ein weißer Belag auf alter Schokolade ist meist Schimmel.
 2026-12-27 Mitmachen Schätzen: Wie viele Stück Würfelzucker stecken ungefähr in einem Liter klassischer Cola?
 2026-12-27 Mitmachen Muskel: Trapezmuskel
+2026-12-28 Medizin: Was passiert im Körper bei einem Schluckauf?
+2026-12-28 Ernährung: Welche Zutat gibt klassischem Pesto aus Genua seine grüne Farbe?
+2026-12-28 Training: Welcher Schwimmstil ist im Wettkampf der schnellste?
+2026-12-28 Ernährung: Aus welchen Samen wird die Paste Tahin hergestellt?
+2026-12-28 Training: Sie gehen mit einem schweren Gewicht in jeder Hand. Was wird dabei besonders gefordert?
+2026-12-28 Medizin: Warum wird ein blauer Fleck nach einigen Tagen grünlich und gelb?
+2026-12-28 Ernährung: Warum wird die Brotkruste beim Backen braun und aromatisch?
+2026-12-28 Medizin: Welches Hormon regt die Bildung roter Blutkörperchen an?
+2026-12-28 Medizin: Woraus bestehen Fingernägel hauptsächlich? (Wartebereich)
+2026-12-28 Ernährung: Was leidet bei Tomaten im Kühlschrank am ehesten? (Wartebereich)
+2026-12-28 Mitmachen Mythos: Nach dem Rasieren wachsen Haare dicker nach.
+2026-12-28 Mitmachen Schätzen: Wie viel Koffein steckt ungefähr in einer Tasse Filterkaffee (200 ml)?
+2026-12-28 Mitmachen Muskel: Großer Brustmuskel
+2026-12-28 Mitmachen Mythos: Wer beim Training mehr schwitzt, verbrennt automatisch mehr Fett.
+2026-12-28 Mitmachen Schätzen: Wie viele Zähne hat ein vollständiges Milchgebiss?
+2026-12-28 Mitmachen Muskel: Wadenmuskel
