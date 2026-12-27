@@ -11,39 +11,39 @@
   },
   "mottoAlt": {
     "0": [
-      "Erholsame Feiertage und einen ruhigen Sonntag.",
-      "Zwischen den Jahren: Zeit für einen Spaziergang.",
-      "Schön, dass Sie da sind."
+      "Sonntag heißt: durchatmen und auftanken.",
+      "Ein ruhiger Sonntag tut Körper und Kopf gut.",
+      "Zeit für einen Winterspaziergang."
     ],
     "1": [
-      "Die Tage werden wieder länger. Schön!",
-      "Weihnachtswoche: Gönnen Sie sich Bewegung.",
-      "Entspannt in die Festwoche starten."
+      "Zwischen den Jahren in Bewegung bleiben.",
+      "Schön, dass Sie gleich zum Wochenstart da sind.",
+      "Nach den Feiertagen tut Bewegung doppelt gut."
     ],
     "2": [
-      "Bewegung schafft Ruhe im Vorweihnachtstrubel.",
-      "Noch einmal Kraft tanken vor dem Fest.",
-      "Ein starker Rücken trägt auch Geschenke."
+      "Das Jahr aktiv ausklingen lassen.",
+      "Eine gute Einheit passt immer noch ins Jahr.",
+      "Bewegung bringt Schwung in kurze Wintertage."
     ],
     "3": [
-      "Letztes Training vor Weihnachten. Stark!",
-      "Erst bewegen, dann genießen.",
-      "Frohe Weihnachten – schön, dass Sie da sind."
+      "Mit starkem Rücken Richtung neues Jahr.",
+      "Dieses Jahr viel geschafft. Darauf dürfen Sie stolz sein.",
+      "Kurz vor dem Jahreswechsel noch aktiv. Stark!"
     ],
     "4": [
-      "Frohes Fest und erholsame Tage!",
-      "Fröhliche Weihnachten von Ihrem BonaVITA-Team.",
-      "Ein Spaziergang tut auch an Heiligabend gut."
+      "Kommen Sie gut und gesund ins neue Jahr!",
+      "Danke für Ihr Vertrauen in diesem Jahr.",
+      "Einen fröhlichen Jahreswechsel!"
     ],
     "5": [
-      "Genießen Sie die Feiertage.",
-      "Frische Luft zwischen Braten und Plätzchen.",
-      "Frohe Weihnachten und schöne Stunden."
+      "Ein gesundes und glückliches neues Jahr!",
+      "Neues Jahr, neue Energie.",
+      "Das Jahr beginnt gut: mit etwas Ruhe."
     ],
     "6": [
-      "Einen schönen zweiten Weihnachtsfeiertag!",
-      "Nach dem Festessen: ab an die frische Luft.",
-      "Ruhe genießen und neue Kraft sammeln."
+      "Willkommen im neuen Jahr!",
+      "Der erste Schritt im neuen Jahr ist gemacht.",
+      "Kleine Ziele, große Wirkung."
     ]
   },
   "fakten": [
@@ -99,54 +99,14 @@
     "Wer langsam isst, bemerkt das Sättigungsgefühl rechtzeitig.",
     "Die seitlichen Hüftmuskeln halten bei jedem Schritt das Becken stabil.",
     "Nach einer Trainingspause lohnt der Wiedereinstieg mit etwas weniger Gewicht als zuvor.",
-    "Kohl, Äpfel und Zitrusfrüchte liefern auch im Winter Vitamin C."
+    "Kohl, Äpfel und Zitrusfrüchte liefern auch im Winter Vitamin C.",
+    "Neue Gewohnheiten brauchen Zeit. Feste Trainingstage erleichtern das Dranbleiben.",
+    "Kleine, konkrete Ziele lassen sich leichter umsetzen als große Vorsätze.",
+    "Wer sich zum Training verabredet, bleibt oft leichter dabei.",
+    "Alkohol am Abend kann den Schlaf unruhiger machen.",
+    "Ihr Zwerchfell ist der wichtigste Atemmuskel und arbeitet Tag und Nacht."
   ],
   "aktionen": [
-    {
-      "von": "2026-12-20",
-      "bis": "2026-12-20",
-      "kicker": "Türchen 20",
-      "title": "Wintersonnenwende",
-      "text": "Morgen ist der kürzeste Tag. Danach wird es täglich ein bisschen heller. Nutzen Sie das Licht für einen Spaziergang.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "kicker": "Türchen 21",
-      "title": "Stress abbauen",
-      "text": "Wenn es hektisch wird: Zehn Minuten zügig gehen bauen Stresshormone ab und schaffen Klarheit.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-22",
-      "bis": "2026-12-22",
-      "kicker": "Türchen 22",
-      "title": "Bald ist Heiligabend",
-      "text": "Ein Spaziergang nach dem Festessen hilft der Verdauung und bringt die ganze Familie nach draußen.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-23",
-      "bis": "2026-12-23",
-      "kicker": "Türchen 23",
-      "title": "Frohe Weihnachten!",
-      "text": "Das ganze BonaVITA-Team wünscht Ihnen und Ihrer Familie ein friedliches und gesundes Fest.",
-      "sec": 14,
-      "lime": false
-    },
-    {
-      "von": "2026-12-24",
-      "bis": "2026-12-24",
-      "kicker": "Türchen 24",
-      "title": "Das letzte Türchen",
-      "text": "Schön, dass Sie dabei waren! Gönnen Sie sich heute Ruhe und Zeit mit Ihren Liebsten. Einen wunderbaren Heiligabend!",
-      "sec": 14,
-      "lime": true
-    },
     {
       "von": "2026-12-24",
       "bis": "2026-12-26",
@@ -156,11 +116,29 @@
       "sec": 12
     },
     {
-      "von": "2026-12-22",
-      "bis": "2026-12-26",
-      "kicker": "Feiertag",
-      "title": "Schöne Weihnachtsfeiertage!",
-      "text": "Der 25. und 26. Dezember sind Feiertage in Baden-Württemberg. Genießen Sie die festlichen Tage.",
+      "von": "2026-12-28",
+      "bis": "2026-12-30",
+      "kicker": "Zwischen den Jahren",
+      "title": "Ruhige Tage, gute Gelegenheit",
+      "text": "Nach viel Sitzen und gutem Essen freut sich der Körper über Bewegung. Schön, dass Sie heute etwas für sich tun.",
+      "sec": 12,
+      "lime": false
+    },
+    {
+      "von": "2026-12-29",
+      "bis": "2026-12-30",
+      "kicker": "Jahreswechsel",
+      "title": "Danke für dieses Jahr!",
+      "text": "Danke für Ihr Vertrauen und Ihren Einsatz. Wir freuen uns darauf, Sie auch 2027 zu begleiten.",
+      "sec": 12,
+      "lime": false
+    },
+    {
+      "von": "2027-01-02",
+      "bis": "2027-01-09",
+      "kicker": "Gute Vorsätze",
+      "title": "Lieber klein anfangen und dranbleiben",
+      "text": "Zwei feste Termine in der Woche bringen auf Dauer mehr als ein großer Vorsatz, der im Februar vergessen ist. Sprechen Sie uns gern an.",
       "sec": 12,
       "lime": false
     },
@@ -188,51 +166,6 @@
       "kicker": "Ferien",
       "title": "Die Weihnachtsferien enden",
       "text": "In Baden-Württemberg gehen die Schulferien am 9. Januar zu Ende. Wir wünschen allen Kindern und Familien einen guten Start.",
-      "sec": 12,
-      "lime": false
-    },
-    {
-      "von": "2026-12-20",
-      "bis": "2026-12-20",
-      "kicker": "Kaminmoment",
-      "title": "Schultern fallen lassen",
-      "text": "Ziehen Sie die Schultern beim Einatmen hoch und lassen Sie sie beim Ausatmen fallen. Fünfmal wiederholen.",
-      "sec": 16,
-      "lime": false
-    },
-    {
-      "von": "2026-12-21",
-      "bis": "2026-12-21",
-      "kicker": "Kaminmoment",
-      "title": "Ruhig werden",
-      "text": "Augen schließen und beim Ausatmen von fünf rückwärts bis eins zählen. Dreimal wiederholen.",
-      "sec": 16,
-      "lime": false
-    },
-    {
-      "von": "2026-12-22",
-      "bis": "2026-12-22",
-      "kicker": "Kaminmoment",
-      "title": "Hüfte lockern",
-      "text": "Im Stehen die Hüfte langsam kreisen lassen, zehnmal rechts, zehnmal links. Die Knie sind leicht gebeugt.",
-      "sec": 16,
-      "lime": false
-    },
-    {
-      "von": "2026-12-23",
-      "bis": "2026-12-23",
-      "kicker": "Kaminmoment",
-      "title": "Ankommen",
-      "text": "Atmen Sie tief ein und lang aus. Weihnachten darf ruhig sein: Gönnen Sie sich heute einen Moment nur für sich.",
-      "sec": 16,
-      "lime": false
-    },
-    {
-      "von": "2026-12-19",
-      "bis": "2026-12-20",
-      "kicker": "4. Advent",
-      "title": "Einen schönen 4. Advent!",
-      "text": "Am vierten Adventssonntag brennen vier Kerzen. Wir wünschen Ihnen ein ruhiges und gemütliches Adventswochenende.",
       "sec": 12,
       "lime": false
     },
