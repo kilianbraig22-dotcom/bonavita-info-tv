@@ -227,268 +227,6 @@
       ]
     },
     {
-      "von": "2026-12-27",
-      "bis": "2026-12-27",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Ernährung",
-          "f": "Welches Gemüse steckt klassisch in Zaziki?",
-          "o": [
-            "Zucchini",
-            "Gurke",
-            "Paprika"
-          ],
-          "r": 1,
-          "e": "Zaziki besteht aus Joghurt, geriebener Gurke, Knoblauch und etwas Olivenöl."
-        },
-        {
-          "k": "Medizin",
-          "f": "Was zeichnet ein EKG auf?",
-          "o": [
-            "Den Blutdruck in den Armen",
-            "Den Sauerstoffgehalt im Blut",
-            "Die elektrischen Signale des Herzens"
-          ],
-          "r": 2,
-          "e": "EKG steht für Elektrokardiogramm. Elektroden auf der Haut messen die Signale, die jeden Herzschlag steuern."
-        },
-        {
-          "k": "Training",
-          "f": "Welche drei Sportarten gehören zum klassischen Triathlon?",
-          "o": [
-            "Schwimmen, Radfahren, Laufen",
-            "Rudern, Radfahren, Laufen",
-            "Schwimmen, Skilanglauf, Laufen"
-          ],
-          "r": 0,
-          "e": "Die drei Disziplinen folgen ohne Pause aufeinander. Auch die Wechsel dazwischen zählen zur Gesamtzeit."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wozu dient Ohrenschmalz?",
-          "o": [
-            "Es verstärkt leise Töne",
-            "Es schützt und reinigt den Gehörgang",
-            "Es hält das Gleichgewicht stabil"
-          ],
-          "r": 1,
-          "e": "Es hält die Haut im Gehörgang geschmeidig und bindet Staub. Meist wandert es von selbst nach außen."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Was verrät die Typenzahl auf der Mehlpackung, zum Beispiel 405?",
-          "o": [
-            "Den Gehalt an Mineralstoffen",
-            "Den Gehalt an Eiweiß",
-            "Die Feinheit der Mahlung"
-          ],
-          "r": 0,
-          "e": "Je höher die Zahl, desto mehr Bestandteile aus den Randschichten des Korns sind enthalten, also auch mehr Mineralstoffe.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Was kennzeichnet ein „Fahrtspiel“ beim Lauftraining?",
-          "o": [
-            "Das Tempo bleibt durchgehend gleich",
-            "Jede Runde wird genau gestoppt",
-            "Das Tempo wechselt frei nach Gefühl"
-          ],
-          "r": 2,
-          "e": "Die Idee stammt aus Schweden. Schnelle und lockere Abschnitte wechseln sich spielerisch ab, oft passend zum Gelände.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Warum werden die Finger nach langem Baden schrumpelig?",
-          "o": [
-            "Die Haut verliert ihr gesamtes Fett",
-            "Nerven lassen Blutgefäße enger werden",
-            "Die Fingerknochen geben Wasser ab"
-          ],
-          "r": 1,
-          "e": "Das Nervensystem verengt Blutgefäße in den Fingerkuppen, die Haut zieht sich in Falten. Danach glättet sie sich von selbst.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welche dieser Aminosäuren muss der Mensch über die Nahrung aufnehmen?",
-          "o": [
-            "Alanin",
-            "Asparaginsäure",
-            "Leucin"
-          ],
-          "r": 2,
-          "e": "Leucin ist unentbehrlich: Der Körper kann es nicht selbst herstellen. Es steckt zum Beispiel in Milchprodukten, Fleisch und Hülsenfrüchten.",
-          "stufe": 3
-        }
-      ],
-      "quizPhysio": [
-        {
-          "k": "Ernährung",
-          "f": "Welches Gemüse steckt klassisch in Zaziki?",
-          "o": [
-            "Zucchini",
-            "Gurke",
-            "Paprika"
-          ],
-          "r": 1,
-          "e": "Zaziki besteht aus Joghurt, geriebener Gurke, Knoblauch und etwas Olivenöl."
-        },
-        {
-          "k": "Medizin",
-          "f": "Was zeichnet ein EKG auf?",
-          "o": [
-            "Den Blutdruck in den Armen",
-            "Den Sauerstoffgehalt im Blut",
-            "Die elektrischen Signale des Herzens"
-          ],
-          "r": 2,
-          "e": "EKG steht für Elektrokardiogramm. Elektroden auf der Haut messen die Signale, die jeden Herzschlag steuern."
-        },
-        {
-          "k": "Medizin",
-          "f": "Was halten die Augenbrauen vor allem von den Augen fern?",
-          "o": [
-            "Schweiß",
-            "Blendendes Licht",
-            "Kalte Luft"
-          ],
-          "r": 0,
-          "e": "Sie leiten Schweiß und Regentropfen seitlich ab. Außerdem helfen sie uns, Gefühle zu zeigen."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wozu dient Ohrenschmalz?",
-          "o": [
-            "Es verstärkt leise Töne",
-            "Es schützt und reinigt den Gehörgang",
-            "Es hält das Gleichgewicht stabil"
-          ],
-          "r": 1,
-          "e": "Es hält die Haut im Gehörgang geschmeidig und bindet Staub. Meist wandert es von selbst nach außen."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Was verrät die Typenzahl auf der Mehlpackung, zum Beispiel 405?",
-          "o": [
-            "Den Gehalt an Mineralstoffen",
-            "Den Gehalt an Eiweiß",
-            "Die Feinheit der Mahlung"
-          ],
-          "r": 0,
-          "e": "Je höher die Zahl, desto mehr Bestandteile aus den Randschichten des Korns sind enthalten, also auch mehr Mineralstoffe.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welcher Stoff macht Tonic Water bitter?",
-          "o": [
-            "Koffein",
-            "Zitronensäure",
-            "Chinin"
-          ],
-          "r": 2,
-          "e": "Chinin stammt ursprünglich aus der Rinde des Chinarindenbaums. Auf dem Etikett muss es angegeben sein.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Warum werden die Finger nach langem Baden schrumpelig?",
-          "o": [
-            "Die Haut verliert ihr gesamtes Fett",
-            "Nerven lassen Blutgefäße enger werden",
-            "Die Fingerknochen geben Wasser ab"
-          ],
-          "r": 1,
-          "e": "Das Nervensystem verengt Blutgefäße in den Fingerkuppen, die Haut zieht sich in Falten. Danach glättet sie sich von selbst.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welche dieser Aminosäuren muss der Mensch über die Nahrung aufnehmen?",
-          "o": [
-            "Alanin",
-            "Asparaginsäure",
-            "Leucin"
-          ],
-          "r": 2,
-          "e": "Leucin ist unentbehrlich: Der Körper kann es nicht selbst herstellen. Es steckt zum Beispiel in Milchprodukten, Fleisch und Hülsenfrüchten.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
-      "von": "2026-12-27",
-      "bis": "2026-12-27",
-      "kicker": "Mitmachen",
-      "title": "Mitmachen",
-      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
-      "sec": 24,
-      "lime": false,
-      "mitmachen": [
-        {
-          "typ": "mythos",
-          "k": "Medizin",
-          "f": "Auch eineiige Zwillinge haben unterschiedliche Fingerabdrücke.",
-          "fakt": true,
-          "e": "Das Muster der Hautleisten entsteht vor der Geburt. Neben den Genen wirken dabei auch Einflüsse im Mutterleib mit."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie viel der Energie, die der Körper in Ruhe braucht, geht an das Gehirn?",
-          "a": "etwa 20 Prozent",
-          "e": "Dabei macht das Gehirn nur rund 2 Prozent des Körpergewichts aus. Es arbeitet auch im Schlaf weiter."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "quadrizeps",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Adduktoren",
-            "Quadrizeps",
-            "Beinbeuger"
-          ],
-          "r": 1,
-          "e": "Der Quadrizeps streckt das Knie, zum Beispiel beim Aufstehen und beim Treppensteigen."
-        },
-        {
-          "typ": "mythos",
-          "k": "Ernährung",
-          "f": "Ein weißer Belag auf alter Schokolade ist meist Schimmel.",
-          "fakt": false,
-          "e": "Meist ist es Fettreif: Kakaobutter wandert an die Oberfläche und wird dort fest, oft nach warmer Lagerung."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Ernährung",
-          "f": "Wie viele Stück Würfelzucker stecken ungefähr in einem Liter klassischer Cola?",
-          "a": "etwa 35 Stück",
-          "e": "Ein Liter enthält gut 100 Gramm Zucker. Ein Stück Würfelzucker wiegt rund 3 Gramm."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "trapezmuskel",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Trapezmuskel",
-            "Latissimus",
-            "Deltamuskel"
-          ],
-          "r": 0,
-          "e": "Der Trapezmuskel bewegt und stabilisiert das Schulterblatt. Er reicht vom Hinterkopf bis zur unteren Brustwirbelsäule."
-        }
-      ]
-    },
-    {
       "von": "2026-12-28",
       "bis": "2026-12-28",
       "kicker": "Quiz des Tages",
@@ -747,6 +485,268 @@
           ],
           "r": 0,
           "e": "Der Wadenmuskel hebt die Ferse vom Boden, zum Beispiel beim Gehen, Springen und auf den Zehenspitzen."
+        }
+      ]
+    },
+    {
+      "von": "2026-12-29",
+      "bis": "2026-12-29",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Ernährung",
+          "f": "Aus welcher Milch wird klassischer Feta überwiegend hergestellt?",
+          "o": [
+            "Kuhmilch",
+            "Schafmilch",
+            "Büffelmilch"
+          ],
+          "r": 1,
+          "e": "Feta ist eine geschützte Bezeichnung für Käse aus Griechenland. Bis zu 30 Prozent Ziegenmilch sind erlaubt."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wo ist die oberste Hautschicht des Menschen am dicksten?",
+          "o": [
+            "An den Fußsohlen",
+            "An den Ellenbogen",
+            "An der Stirn"
+          ],
+          "r": 0,
+          "e": "Dort ist die Haut ständig Druck und Reibung ausgesetzt. Besonders dünn ist sie an den Augenlidern."
+        },
+        {
+          "k": "Training",
+          "f": "Wie lang ist die Strecke bei einem Marathon?",
+          "o": [
+            "Rund 36 Kilometer",
+            "Rund 50 Kilometer",
+            "Rund 42 Kilometer"
+          ],
+          "r": 2,
+          "e": "Genau sind es 42,195 Kilometer. Diese Länge wurde erstmals 1908 bei den Olympischen Spielen in London gelaufen."
+        },
+        {
+          "k": "Medizin",
+          "f": "Mit welchem Instrument werden Herz und Lunge abgehört?",
+          "o": [
+            "Mit dem Otoskop",
+            "Mit dem Stethoskop",
+            "Mit dem Endoskop"
+          ],
+          "r": 1,
+          "e": "Es leitet die Geräusche aus dem Körper an die Ohren weiter. Mit dem Otoskop schaut man dagegen in den Gehörgang."
+        },
+        {
+          "k": "Training",
+          "f": "Was zeigt die Wattzahl auf dem Fahrradergometer an?",
+          "o": [
+            "Den Kalorienverbrauch",
+            "Die Trittfrequenz",
+            "Die erbrachte Leistung"
+          ],
+          "r": 2,
+          "e": "Sie ergibt sich aus Widerstand und Tretgeschwindigkeit. So lassen sich Trainingseinheiten gut miteinander vergleichen.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Zu welcher Pflanzengruppe gehört die Echte Vanille?",
+          "o": [
+            "Zu den Orchideen",
+            "Zu den Lilien",
+            "Zu den Palmen"
+          ],
+          "r": 0,
+          "e": "Die „Schote“ ist die Frucht einer Kletterpflanze. Ihr typisches Aroma entwickelt sie erst nach der Ernte beim Fermentieren.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher dieser Körperteile kommt ohne eigene Blutgefäße aus?",
+          "o": [
+            "Die Zunge",
+            "Die Hornhaut des Auges",
+            "Die Leber"
+          ],
+          "r": 1,
+          "e": "So bleibt sie klar und lässt Licht durch. Sauerstoff erhält sie vor allem über den Tränenfilm aus der Luft.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Nerv bremst in Ruhe den Herzschlag?",
+          "o": [
+            "Nervus medianus",
+            "Nervus facialis",
+            "Nervus vagus"
+          ],
+          "r": 2,
+          "e": "Er ist der zehnte Hirnnerv und gehört zum Parasympathikus. Er zieht vom Gehirn bis in den Bauchraum.",
+          "stufe": 3
+        }
+      ],
+      "quizPhysio": [
+        {
+          "k": "Ernährung",
+          "f": "Aus welcher Milch wird klassischer Feta überwiegend hergestellt?",
+          "o": [
+            "Kuhmilch",
+            "Schafmilch",
+            "Büffelmilch"
+          ],
+          "r": 1,
+          "e": "Feta ist eine geschützte Bezeichnung für Käse aus Griechenland. Bis zu 30 Prozent Ziegenmilch sind erlaubt."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wo ist die oberste Hautschicht des Menschen am dicksten?",
+          "o": [
+            "An den Fußsohlen",
+            "An den Ellenbogen",
+            "An der Stirn"
+          ],
+          "r": 0,
+          "e": "Dort ist die Haut ständig Druck und Reibung ausgesetzt. Besonders dünn ist sie an den Augenlidern."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Woraus bestehen die dunklen Blätter um viele Sushi-Rollen?",
+          "o": [
+            "Aus Spinat",
+            "Aus Weinblättern",
+            "Aus Algen"
+          ],
+          "r": 2,
+          "e": "Sie heißen Nori. Dafür werden Rotalgen zerkleinert, zu dünnen Blättern gepresst und getrocknet."
+        },
+        {
+          "k": "Medizin",
+          "f": "Mit welchem Instrument werden Herz und Lunge abgehört?",
+          "o": [
+            "Mit dem Otoskop",
+            "Mit dem Stethoskop",
+            "Mit dem Endoskop"
+          ],
+          "r": 1,
+          "e": "Es leitet die Geräusche aus dem Körper an die Ohren weiter. Mit dem Otoskop schaut man dagegen in den Gehörgang."
+        },
+        {
+          "k": "Ernährung",
+          "f": "Warum schwimmt ein altes rohes Ei im Wasser oben?",
+          "o": [
+            "Der Dotter ist geschrumpft",
+            "Die Luftkammer ist gewachsen",
+            "Die Schale ist dünner geworden"
+          ],
+          "r": 1,
+          "e": "Durch die poröse Schale verdunstet mit der Zeit Wasser, und Luft strömt nach. Ein frisches Ei bleibt am Boden liegen.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher dieser Körperteile kommt ohne eigene Blutgefäße aus?",
+          "o": [
+            "Die Zunge",
+            "Die Hornhaut des Auges",
+            "Die Leber"
+          ],
+          "r": 1,
+          "e": "So bleibt sie klar und lässt Licht durch. Sauerstoff erhält sie vor allem über den Tränenfilm aus der Luft.",
+          "stufe": 2
+        },
+        {
+          "k": "Ernährung",
+          "f": "Zu welcher Pflanzengruppe gehört die Echte Vanille?",
+          "o": [
+            "Zu den Orchideen",
+            "Zu den Lilien",
+            "Zu den Palmen"
+          ],
+          "r": 0,
+          "e": "Die „Schote“ ist die Frucht einer Kletterpflanze. Ihr typisches Aroma entwickelt sie erst nach der Ernte beim Fermentieren.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Nerv bremst in Ruhe den Herzschlag?",
+          "o": [
+            "Nervus medianus",
+            "Nervus facialis",
+            "Nervus vagus"
+          ],
+          "r": 2,
+          "e": "Er ist der zehnte Hirnnerv und gehört zum Parasympathikus. Er zieht vom Gehirn bis in den Bauchraum.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2026-12-29",
+      "bis": "2026-12-29",
+      "kicker": "Mitmachen",
+      "title": "Mitmachen",
+      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
+      "sec": 24,
+      "lime": false,
+      "mitmachen": [
+        {
+          "typ": "mythos",
+          "k": "Medizin",
+          "f": "Babys haben mehr Knochen als Erwachsene.",
+          "fakt": true,
+          "e": "Bei der Geburt sind es rund 300 Knochen und Knorpelanlagen. Viele wachsen später zusammen, zum Beispiel am Schädel und am Kreuzbein."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Ernährung",
+          "f": "Wie viele Kilokalorien hat ein mittelgroßer Apfel (150 g)?",
+          "a": "rund 80 Kilokalorien",
+          "e": "Der größte Teil des Apfels ist Wasser. Je nach Sorte und Reife schwankt der Wert etwas."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "beinbeuger",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Wadenmuskel",
+            "Beinbeuger",
+            "Adduktoren"
+          ],
+          "r": 1,
+          "e": "Der Beinbeuger an der Rückseite des Oberschenkels beugt das Knie und hilft, die Hüfte zu strecken."
+        },
+        {
+          "typ": "mythos",
+          "k": "Training",
+          "f": "Krafttraining macht unbeweglich.",
+          "fakt": false,
+          "e": "Studien zeigen eher das Gegenteil: Wer Übungen über den vollen Bewegungsumfang ausführt, kann dabei sogar beweglicher werden."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie viel wachsen Kopfhaare ungefähr in einem Monat?",
+          "a": "etwa 1 Zentimeter",
+          "e": "Das sind rund 0,3 Millimeter am Tag. Ein einzelnes Kopfhaar wächst mehrere Jahre lang, bevor es ausfällt."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "schraege_bauchmuskeln",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Schräge Bauchmuskeln",
+            "Gerader Bauchmuskel",
+            "Latissimus"
+          ],
+          "r": 0,
+          "e": "Die schrägen Bauchmuskeln drehen und neigen den Oberkörper, zum Beispiel beim Blick über die Schulter."
         }
       ]
     }

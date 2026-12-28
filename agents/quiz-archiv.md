@@ -308,3 +308,19 @@
 2026-12-28 Mitmachen Mythos: Wer beim Training mehr schwitzt, verbrennt automatisch mehr Fett.
 2026-12-28 Mitmachen Schätzen: Wie viele Zähne hat ein vollständiges Milchgebiss?
 2026-12-28 Mitmachen Muskel: Wadenmuskel
+2026-12-29 Ernährung: Aus welcher Milch wird klassischer Feta überwiegend hergestellt?
+2026-12-29 Medizin: Wo ist die oberste Hautschicht des Menschen am dicksten?
+2026-12-29 Training: Wie lang ist die Strecke bei einem Marathon?
+2026-12-29 Medizin: Mit welchem Instrument werden Herz und Lunge abgehört?
+2026-12-29 Training: Was zeigt die Wattzahl auf dem Fahrradergometer an?
+2026-12-29 Ernährung: Zu welcher Pflanzengruppe gehört die Echte Vanille?
+2026-12-29 Medizin: Welcher dieser Körperteile kommt ohne eigene Blutgefäße aus?
+2026-12-29 Medizin: Welcher Nerv bremst in Ruhe den Herzschlag?
+2026-12-29 Ernährung: Woraus bestehen die dunklen Blätter um viele Sushi-Rollen? (Wartebereich)
+2026-12-29 Ernährung: Warum schwimmt ein altes rohes Ei im Wasser oben? (Wartebereich)
+2026-12-29 Mitmachen Mythos: Babys haben mehr Knochen als Erwachsene.
+2026-12-29 Mitmachen Schätzen: Wie viele Kilokalorien hat ein mittelgroßer Apfel (150 g)?
+2026-12-29 Mitmachen Muskel: Beinbeuger
+2026-12-29 Mitmachen Mythos: Krafttraining macht unbeweglich.
+2026-12-29 Mitmachen Schätzen: Wie viel wachsen Kopfhaare ungefähr in einem Monat?
+2026-12-29 Mitmachen Muskel: Schräge Bauchmuskeln
