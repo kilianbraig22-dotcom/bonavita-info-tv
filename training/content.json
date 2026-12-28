@@ -498,15 +498,15 @@
       "lime": false,
       "quiz": [
         {
-          "k": "Ernährung",
-          "f": "Aus welcher Milch wird klassischer Feta überwiegend hergestellt?",
+          "k": "Medizin",
+          "f": "Welcher Knochen gleitet beim Armheben hinten über die Rippen?",
           "o": [
-            "Kuhmilch",
-            "Schafmilch",
-            "Büffelmilch"
+            "Das Schlüsselbein",
+            "Das Schulterblatt",
+            "Das Brustbein"
           ],
           "r": 1,
-          "e": "Feta ist eine geschützte Bezeichnung für Käse aus Griechenland. Bis zu 30 Prozent Ziegenmilch sind erlaubt."
+          "e": "Es ist fast nur über Muskeln mit dem Rumpf verbunden. Das macht den Arm besonders beweglich."
         },
         {
           "k": "Medizin",
@@ -521,14 +521,14 @@
         },
         {
           "k": "Training",
-          "f": "Wie lang ist die Strecke bei einem Marathon?",
+          "f": "Sie heben beide Arme gestreckt zur Seite. Welcher Muskel arbeitet besonders?",
           "o": [
-            "Rund 36 Kilometer",
-            "Rund 50 Kilometer",
-            "Rund 42 Kilometer"
+            "Der Trizeps",
+            "Der große Brustmuskel",
+            "Der Deltamuskel"
           ],
           "r": 2,
-          "e": "Genau sind es 42,195 Kilometer. Diese Länge wurde erstmals 1908 bei den Olympischen Spielen in London gelaufen."
+          "e": "Er umhüllt das Schultergelenk wie eine Kappe. Je nach Bewegung arbeitet sein vorderer, mittlerer oder hinterer Teil."
         },
         {
           "k": "Medizin",
@@ -554,15 +554,15 @@
           "stufe": 2
         },
         {
-          "k": "Ernährung",
-          "f": "Zu welcher Pflanzengruppe gehört die Echte Vanille?",
+          "k": "Medizin",
+          "f": "Wo liegt das Iliosakralgelenk, kurz ISG?",
           "o": [
-            "Zu den Orchideen",
-            "Zu den Lilien",
-            "Zu den Palmen"
+            "Zwischen Kreuzbein und Darmbein",
+            "Zwischen Becken und Oberschenkel",
+            "Zwischen zwei Lendenwirbeln"
           ],
           "r": 0,
-          "e": "Die „Schote“ ist die Frucht einer Kletterpflanze. Ihr typisches Aroma entwickelt sie erst nach der Ernte beim Fermentieren.",
+          "e": "Es verbindet die Wirbelsäule mit dem Becken. Straffe Bänder halten es, deshalb bewegt es sich nur sehr wenig.",
           "stufe": 2
         },
         {
@@ -592,15 +592,15 @@
       ],
       "quizPhysio": [
         {
-          "k": "Ernährung",
-          "f": "Aus welcher Milch wird klassischer Feta überwiegend hergestellt?",
+          "k": "Medizin",
+          "f": "Welcher Knochen gleitet beim Armheben hinten über die Rippen?",
           "o": [
-            "Kuhmilch",
-            "Schafmilch",
-            "Büffelmilch"
+            "Das Schlüsselbein",
+            "Das Schulterblatt",
+            "Das Brustbein"
           ],
           "r": 1,
-          "e": "Feta ist eine geschützte Bezeichnung für Käse aus Griechenland. Bis zu 30 Prozent Ziegenmilch sind erlaubt."
+          "e": "Es ist fast nur über Muskeln mit dem Rumpf verbunden. Das macht den Arm besonders beweglich."
         },
         {
           "k": "Medizin",
@@ -614,15 +614,15 @@
           "e": "Dort ist die Haut ständig Druck und Reibung ausgesetzt. Besonders dünn ist sie an den Augenlidern."
         },
         {
-          "k": "Ernährung",
-          "f": "Woraus bestehen die dunklen Blätter um viele Sushi-Rollen?",
+          "k": "Medizin",
+          "f": "Wie heißt der Knochen ganz unten an der Wirbelsäule?",
           "o": [
-            "Aus Spinat",
-            "Aus Weinblättern",
-            "Aus Algen"
+            "Kreuzbein",
+            "Sitzbein",
+            "Steißbein"
           ],
           "r": 2,
-          "e": "Sie heißen Nori. Dafür werden Rotalgen zerkleinert, zu dünnen Blättern gepresst und getrocknet."
+          "e": "Es besteht meist aus drei bis fünf verschmolzenen Wirbeln. Dort setzen Bänder und Muskeln des Beckenbodens an."
         },
         {
           "k": "Medizin",
@@ -636,15 +636,15 @@
           "e": "Es leitet die Geräusche aus dem Körper an die Ohren weiter. Mit dem Otoskop schaut man dagegen in den Gehörgang."
         },
         {
-          "k": "Ernährung",
-          "f": "Warum schwimmt ein altes rohes Ei im Wasser oben?",
+          "k": "Medizin",
+          "f": "Aus wie vielen Knochen besteht die Handwurzel?",
           "o": [
-            "Der Dotter ist geschrumpft",
-            "Die Luftkammer ist gewachsen",
-            "Die Schale ist dünner geworden"
+            "Aus 5",
+            "Aus 8",
+            "Aus 12"
           ],
           "r": 1,
-          "e": "Durch die poröse Schale verdunstet mit der Zeit Wasser, und Luft strömt nach. Ein frisches Ei bleibt am Boden liegen.",
+          "e": "Sie liegen in zwei Reihen. Zusammen mit Mittelhand und Fingern hat jede Hand 27 Knochen.",
           "stufe": 2
         },
         {
@@ -660,15 +660,15 @@
           "stufe": 2
         },
         {
-          "k": "Ernährung",
-          "f": "Zu welcher Pflanzengruppe gehört die Echte Vanille?",
+          "k": "Medizin",
+          "f": "Wo liegt das Iliosakralgelenk, kurz ISG?",
           "o": [
-            "Zu den Orchideen",
-            "Zu den Lilien",
-            "Zu den Palmen"
+            "Zwischen Kreuzbein und Darmbein",
+            "Zwischen Becken und Oberschenkel",
+            "Zwischen zwei Lendenwirbeln"
           ],
           "r": 0,
-          "e": "Die „Schote“ ist die Frucht einer Kletterpflanze. Ihr typisches Aroma entwickelt sie erst nach der Ernte beim Fermentieren.",
+          "e": "Es verbindet die Wirbelsäule mit dem Becken. Straffe Bänder halten es, deshalb bewegt es sich nur sehr wenig.",
           "stufe": 2
         },
         {
@@ -703,10 +703,10 @@
         },
         {
           "typ": "schaetzen",
-          "k": "Ernährung",
-          "f": "Wie viele Kilokalorien hat ein mittelgroßer Apfel (150 g)?",
-          "a": "rund 80 Kilokalorien",
-          "e": "Der größte Teil des Apfels ist Wasser. Je nach Sorte und Reife schwankt der Wert etwas."
+          "k": "Medizin",
+          "f": "Wie groß ist die Hautfläche eines Erwachsenen ungefähr?",
+          "a": "1,5 bis 2 m²",
+          "e": "Das entspricht etwa der Fläche einer Zimmertür. Die Haut schützt vor Keimen, reguliert die Wärme und spürt Berührungen."
         },
         {
           "typ": "muskel",
