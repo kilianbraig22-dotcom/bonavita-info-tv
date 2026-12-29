@@ -262,6 +262,21 @@ with sync_playwright() as p:
     except Exception as e:
         errs.append(f'Wartebereich-TV Öffnungszeiten: {e}')
     ctx.close()
+    # Beide TVs mit laufender Saisondeko (ohne manual=1, sonst fehlt sie): keine JS- oder Grafikfehler in der Konsole
+    for tv in ('training', 'physio'):
+        for season, day in (('au', '11-19'), ('xm', '12-14'), ('xm', '12-28')):
+            ctx = b.new_context(viewport={'width':1920,'height':1080}); pg = ctx.new_page(); logs = []
+            pg.route(re.compile(r'https://fonts\.(googleapis|gstatic)\.com/.*'), lambda r: r.fulfill(status=200, content_type='text/css', body=''))
+            pg.route(re.compile(r'https://api\.open-meteo\.com/.*'), lambda r: r.fulfill(status=200, content_type='application/json', body='{"current":{"weather_code":3,"cloud_cover":50,"wind_speed_10m":5,"is_day":1}}'))
+            pg.on('pageerror', lambda e: logs.append(str(e)))
+            pg.on('console', lambda m: m.type == 'error' and logs.append(m.text))
+            try:
+                pg.goto(base.replace('training/', tv + '/') + f'?sday={day}&season={season}&hw=0&hold=1', wait_until='load'); pg.wait_for_timeout(800)
+            except Exception as e:
+                errs.append(f'{tv} Saisondeko {day}: {e}')
+            for l in logs:
+                if 'favicon' not in l: errs.append(f'{tv} Saisondeko {day}: Fehler in der Konsole – {l[:120]}')
+            ctx.close()
     b.close()
 srv.shutdown()
 errs = list(dict.fromkeys(errs))
