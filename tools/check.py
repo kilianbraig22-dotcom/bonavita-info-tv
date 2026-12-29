@@ -237,6 +237,18 @@ with sync_playwright() as p:
             if ist != soll: errs.append(f'Teamfoto-Schild {day}: „{ist}“ statt „{soll}“')
         except Exception as e:
             errs.append(f'Teamfoto-Schild {day}: {e}')
+    # Titelfolie beider TVs: Gruß und Countdown müssen den 15-Sekunden-Takt überstehen (ohne manual=1, sonst fehlen sie im Wartebereich)
+    for tv in ('training', 'physio'):
+        for season, day, soll in (('au', '11-19', 'Advent'), ('xm', '12-14', 'Weihnachten'), ('xm', '12-28', 'Silvester'), ('xm', '01-05', '')):
+            try:
+                pg.goto(base.replace('training/', tv + '/') + f'?sday={day}&season={season}&hw=0&hold=1', wait_until='load'); pg.wait_for_timeout(500)
+                lies = "()=>{const h=document.getElementById('hwcount');return [document.getElementById('motto').textContent,h.classList.contains('on')?h.textContent:'']}"
+                vor = pg.evaluate(lies); pg.evaluate("tick()"); nach = pg.evaluate(lies)
+                if season == 'xm' and vor[0] != nach[0]: errs.append(f'{tv} Titelfolie {day}: Gruß „{vor[0]}“ wird überschrieben durch „{nach[0]}“')
+                if vor[1] != nach[1]: errs.append(f'{tv} Titelfolie {day}: Countdown „{vor[1]}“ wird überschrieben durch „{nach[1]}“')
+                if (soll not in nach[1]) if soll else nach[1]: errs.append(f'{tv} Titelfolie {day}: Countdown „{nach[1]}“ passt nicht (erwartet: {soll or "keiner"})')
+            except Exception as e:
+                errs.append(f'{tv} Titelfolie {day}: {e}')
     # Mitmach-Folie: auf beiden TVs vorhanden, wenn es für den Tag Inhalte gibt
     for a in [a for a in c.get('aktionen', []) if a.get('mitmachen') and a.get('von')][:1]:
         for tv in ('training', 'physio'):

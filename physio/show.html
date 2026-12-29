@@ -1077,8 +1077,8 @@ function tick(){
   if(/[?&]hw=1/.test(hwq))hwOn=true;else if(/[?&]hw=0/.test(hwq))hwOn=false;
   else hwOn=CONFIG.halloween===true||CONFIG.halloween!==false&&((n.getMonth()===9&&n.getDate()>=15)||(n.getMonth()===10&&n.getDate()<=1));
   document.documentElement.classList.toggle('hw',hwOn);
-  document.getElementById('motto').textContent=hwOn?CONFIG.hwMotto:(CONFIG.motto[n.getDay()]||'');
-  var hc=document.getElementById('hwcount');if(hc){var dd=Math.round((new Date(n.getFullYear(),9,31)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);hc.textContent=dd>1?'Noch '+dd+' Tage bis Halloween':dd===1?'Morgen ist Halloween!':dd===0?'Heute ist Halloween!':'';hc.classList.toggle('on',dd>=0);hc.classList.toggle('hwc3',dd>=0&&dd<=3)}
+  document.getElementById('motto').textContent=hwOn?CONFIG.hwMotto:(window.bvGruss||CONFIG.motto[n.getDay()]||'');
+  var hc=document.getElementById('hwcount');if(hc&&hwOn){var dd=Math.round((new Date(n.getFullYear(),9,31)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);hc.textContent=dd>1?'Noch '+dd+' Tage bis Halloween':dd===1?'Morgen ist Halloween!':dd===0?'Heute ist Halloween!':'';hc.classList.toggle('on',dd>=0);hc.classList.toggle('hwc3',dd>=0&&dd<=3)}
   document.getElementById('heuteTitel').textContent='Heute, '+DAYS[n.getDay()]+'.';
   var d=n.getDay(),m=hr*60+n.getMinutes();
   document.getElementById('heuteKicker').textContent=['physio','training','reception'].some(function(a){return hoursFor(a,n).length})?'Heute geöffnet':'Heute geschlossen';
@@ -1547,7 +1547,7 @@ try{if(navigator.wakeLock)navigator.wakeLock.request('screen').catch(function(){
     else mot='Frohes neues Jahr!';
   }
   if(cnt){cnt.textContent=txt;cnt.classList.toggle('on',!!txt)}
-  if(mot&&mt)mt.textContent=mot;
+  if(mot&&mt){window.bvGruss=mot;mt.textContent=mot}
   var box=document.createElement('div');box.className='sdbox';box.setAttribute('aria-hidden','true');stg.appendChild(box);
   function el(h,life){var d=document.createElement('div');d.innerHTML=h;var e=d.firstChild;box.appendChild(e);if(life)setTimeout(function(){if(e.parentNode)e.parentNode.removeChild(e)},life);return e}
   var LEAF='<svg viewBox="-8 0 76 82"><path d="M30 2C34 14 46 14 52 10C50 22 58 28 66 28C56 34 56 42 62 50C50 48 44 54 44 62L33 58L33 80L27 80L27 58L16 62C16 54 10 48 -2 50C4 42 4 34 -6 28C2 28 10 22 8 10C14 14 26 14 30 2Z" fill="COL"/><path d="M30 12V58" stroke="rgba(0,0,0,.25)" stroke-width="2"/></svg>',LC=['#d9541e','#e8962e','#c0392b','#b07a30','#f0c24b','#a8431a'];

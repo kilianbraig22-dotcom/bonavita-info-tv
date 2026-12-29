@@ -1563,7 +1563,7 @@ function tick(){
     if(!window.bvGemischt){window.bvGemischt=true;['tipps','info'].forEach(function(k){var l=[].slice.call(document.querySelectorAll('.slide[data-pool="'+k+'"]'));if(l.length<2)return;var ph=l.map(function(s){var c=document.createComment('p');s.parentNode.insertBefore(c,s);return c});var sh=l.slice().sort(function(){return Math.random()-.5});sh.forEach(function(s,i){ph[i].parentNode.insertBefore(s,ph[i])});ph.forEach(function(c){c.parentNode.removeChild(c)})});}
   })();
 
-  var hc=document.getElementById('hwcount');if(hc){var dd=Math.round((new Date(n.getFullYear(),9,31)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);hc.textContent=dd>1?'Noch '+dd+' Tage bis Halloween':dd===1?'Morgen ist Halloween!':dd===0?'Heute ist Halloween!':'';hc.classList.toggle('on',dd>=0);hc.classList.toggle('hwc3',dd>=0&&dd<=3)}
+  var hc=document.getElementById('hwcount');if(hc&&hwOn){var dd=Math.round((new Date(n.getFullYear(),9,31)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);hc.textContent=dd>1?'Noch '+dd+' Tage bis Halloween':dd===1?'Morgen ist Halloween!':dd===0?'Heute ist Halloween!':'';hc.classList.toggle('on',dd>=0);hc.classList.toggle('hwc3',dd>=0&&dd<=3)}
   document.getElementById('heuteTitel').textContent='Heute, '+DAYS[n.getDay()]+'.';
   var d=n.getDay(),m=hr*60+n.getMinutes();
   document.getElementById('heuteKicker').textContent=['physio','training','reception'].some(function(a){return hoursFor(a,n).length})?'Heute geöffnet':'Heute geschlossen';
