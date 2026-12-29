@@ -324,3 +324,19 @@
 2026-12-29 Mitmachen Mythos: Krafttraining macht unbeweglich.
 2026-12-29 Mitmachen Schätzen: Wie viel wachsen Kopfhaare ungefähr in einem Monat?
 2026-12-29 Mitmachen Muskel: Schräge Bauchmuskeln
+2026-12-30 Medizin: Welcher Knochen bewegt sich beim Kauen?
+2026-12-30 Medizin: Welches Organ bildet eine starke Säure, die beim Verdauen hilft?
+2026-12-30 Training: Welches Gelenk bewegen Sie bei Bizeps-Curls hauptsächlich?
+2026-12-30 Medizin: Wo im Körper liegt die Leber hauptsächlich?
+2026-12-30 Medizin: Womit erzeugt ein MRT seine Bilder?
+2026-12-30 Training: Wodurch entsteht Muskelkater nach heutigem Wissen vor allem?
+2026-12-30 Medizin: Welcher Abschnitt der Wirbelsäule hat die kräftigsten Wirbel?
+2026-12-30 Medizin: Welcher Nerv verläuft durch den Karpaltunnel am Handgelenk?
+2026-12-30 Medizin: Was gibt der Ohrmuschel ihre Form? (Wartebereich)
+2026-12-30 Medizin: Welche Aufgabe haben die Flimmerhärchen in den Atemwegen? (Wartebereich)
+2026-12-30 Mitmachen Mythos: Das Herz liegt ganz auf der linken Seite der Brust.
+2026-12-30 Mitmachen Schätzen: Wie lang ist die Speiseröhre eines Erwachsenen ungefähr?
+2026-12-30 Mitmachen Muskel: Trizeps
+2026-12-30 Mitmachen Mythos: Knochen erneuern sich auch bei Erwachsenen ständig.
+2026-12-30 Mitmachen Schätzen: Wie schwer ist der Kopf eines Erwachsenen ungefähr?
+2026-12-30 Mitmachen Muskel: Latissimus

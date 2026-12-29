@@ -227,268 +227,6 @@
       ]
     },
     {
-      "von": "2026-12-28",
-      "bis": "2026-12-28",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Was passiert im Körper bei einem Schluckauf?",
-          "o": [
-            "Die Speiseröhre verengt sich",
-            "Das Zwerchfell zuckt",
-            "Der Magen zieht sich zusammen"
-          ],
-          "r": 1,
-          "e": "Das Zwerchfell zieht sich ruckartig zusammen, Luft strömt ein. Gleichzeitig schließt sich die Stimmritze, so entsteht das „Hicks“."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welche Zutat gibt klassischem Pesto aus Genua seine grüne Farbe?",
-          "o": [
-            "Spinat",
-            "Petersilie",
-            "Basilikum"
-          ],
-          "r": 2,
-          "e": "Dazu kommen Olivenöl, Pinienkerne, Knoblauch und Hartkäse. Traditionell wird alles im Mörser zerrieben."
-        },
-        {
-          "k": "Training",
-          "f": "Welcher Schwimmstil ist im Wettkampf der schnellste?",
-          "o": [
-            "Kraul",
-            "Schmetterling",
-            "Brust"
-          ],
-          "r": 0,
-          "e": "Die Arme ziehen abwechselnd, so entsteht fast durchgehend Vortrieb. Das Brustschwimmen ist der langsamste der drei Stile."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Aus welchen Samen wird die Paste Tahin hergestellt?",
-          "o": [
-            "Aus Sonnenblumenkernen",
-            "Aus Sesam",
-            "Aus Kürbiskernen"
-          ],
-          "r": 1,
-          "e": "Die Samen werden fein gemahlen, bis eine cremige Paste entsteht. Tahin ist in der Küche des Nahen Ostens sehr beliebt."
-        },
-        {
-          "k": "Training",
-          "f": "Sie gehen mit einem schweren Gewicht in jeder Hand. Was wird dabei besonders gefordert?",
-          "o": [
-            "Griffkraft und Rumpf",
-            "Brust und Trizeps",
-            "Schnelligkeit und Sprungkraft"
-          ],
-          "r": 0,
-          "e": "Die Übung heißt „Farmer’s Walk“. Die Hände halten das Gewicht, der Rumpf hält den Körper beim Gehen aufrecht.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Warum wird ein blauer Fleck nach einigen Tagen grünlich und gelb?",
-          "o": [
-            "Neue Haut wächst darüber",
-            "Frisches Blut strömt nach",
-            "Der Blutfarbstoff wird abgebaut"
-          ],
-          "r": 2,
-          "e": "Beim Abbau entstehen nacheinander ein grünes und ein gelbes Zwischenprodukt. Der Körper räumt sie nach und nach weg.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Warum wird die Brotkruste beim Backen braun und aromatisch?",
-          "o": [
-            "Die Hefe färbt den Teig",
-            "Zucker und Eiweißbausteine reagieren",
-            "Das Salz röstet an der Oberfläche"
-          ],
-          "r": 1,
-          "e": "Fachleute nennen das Maillard-Reaktion. Sie sorgt auch bei gebratenem Fleisch und geröstetem Kaffee für Farbe und Aroma.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welches Hormon regt die Bildung roter Blutkörperchen an?",
-          "o": [
-            "Erythropoetin",
-            "Thyroxin",
-            "Calcitonin"
-          ],
-          "r": 0,
-          "e": "Erythropoetin, kurz EPO, stammt beim Erwachsenen vor allem aus den Nieren. Bei Sauerstoffmangel bilden sie mehr davon.",
-          "stufe": 3
-        }
-      ],
-      "quizPhysio": [
-        {
-          "k": "Medizin",
-          "f": "Was passiert im Körper bei einem Schluckauf?",
-          "o": [
-            "Die Speiseröhre verengt sich",
-            "Das Zwerchfell zuckt",
-            "Der Magen zieht sich zusammen"
-          ],
-          "r": 1,
-          "e": "Das Zwerchfell zieht sich ruckartig zusammen, Luft strömt ein. Gleichzeitig schließt sich die Stimmritze, so entsteht das „Hicks“."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Welche Zutat gibt klassischem Pesto aus Genua seine grüne Farbe?",
-          "o": [
-            "Spinat",
-            "Petersilie",
-            "Basilikum"
-          ],
-          "r": 2,
-          "e": "Dazu kommen Olivenöl, Pinienkerne, Knoblauch und Hartkäse. Traditionell wird alles im Mörser zerrieben."
-        },
-        {
-          "k": "Medizin",
-          "f": "Woraus bestehen Fingernägel hauptsächlich?",
-          "o": [
-            "Aus Horn",
-            "Aus Kalk",
-            "Aus Knorpel"
-          ],
-          "r": 0,
-          "e": "Der wichtigste Baustoff ist das Eiweiß Keratin. Es steckt auch in den Haaren und in der obersten Hautschicht."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Aus welchen Samen wird die Paste Tahin hergestellt?",
-          "o": [
-            "Aus Sonnenblumenkernen",
-            "Aus Sesam",
-            "Aus Kürbiskernen"
-          ],
-          "r": 1,
-          "e": "Die Samen werden fein gemahlen, bis eine cremige Paste entsteht. Tahin ist in der Küche des Nahen Ostens sehr beliebt."
-        },
-        {
-          "k": "Ernährung",
-          "f": "Was leidet bei Tomaten im Kühlschrank am ehesten?",
-          "o": [
-            "Das Aroma",
-            "Der Zuckergehalt",
-            "Die rote Farbe"
-          ],
-          "r": 0,
-          "e": "Kälte bremst die Bildung von Aromastoffen. Reife Tomaten schmecken meist besser, wenn sie bei Zimmertemperatur liegen.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Warum wird ein blauer Fleck nach einigen Tagen grünlich und gelb?",
-          "o": [
-            "Neue Haut wächst darüber",
-            "Frisches Blut strömt nach",
-            "Der Blutfarbstoff wird abgebaut"
-          ],
-          "r": 2,
-          "e": "Beim Abbau entstehen nacheinander ein grünes und ein gelbes Zwischenprodukt. Der Körper räumt sie nach und nach weg.",
-          "stufe": 2
-        },
-        {
-          "k": "Ernährung",
-          "f": "Warum wird die Brotkruste beim Backen braun und aromatisch?",
-          "o": [
-            "Die Hefe färbt den Teig",
-            "Zucker und Eiweißbausteine reagieren",
-            "Das Salz röstet an der Oberfläche"
-          ],
-          "r": 1,
-          "e": "Fachleute nennen das Maillard-Reaktion. Sie sorgt auch bei gebratenem Fleisch und geröstetem Kaffee für Farbe und Aroma.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welches Hormon regt die Bildung roter Blutkörperchen an?",
-          "o": [
-            "Erythropoetin",
-            "Thyroxin",
-            "Calcitonin"
-          ],
-          "r": 0,
-          "e": "Erythropoetin, kurz EPO, stammt beim Erwachsenen vor allem aus den Nieren. Bei Sauerstoffmangel bilden sie mehr davon.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
-      "von": "2026-12-28",
-      "bis": "2026-12-28",
-      "kicker": "Mitmachen",
-      "title": "Mitmachen",
-      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
-      "sec": 24,
-      "lime": false,
-      "mitmachen": [
-        {
-          "typ": "mythos",
-          "k": "Medizin",
-          "f": "Nach dem Rasieren wachsen Haare dicker nach.",
-          "fakt": false,
-          "e": "Die Rasur kürzt nur das Haar, die Wurzel bleibt unverändert. Die stumpfe Schnittkante fühlt sich lediglich kräftiger an."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Ernährung",
-          "f": "Wie viel Koffein steckt ungefähr in einer Tasse Filterkaffee (200 ml)?",
-          "a": "etwa 90 Milligramm",
-          "e": "Der Wert schwankt je nach Bohne und Zubereitung. Ein einzelner Espresso enthält meist etwas weniger, etwa 80 Milligramm."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "brustmuskel",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Deltamuskel",
-            "Bizeps",
-            "Großer Brustmuskel"
-          ],
-          "r": 2,
-          "e": "Der große Brustmuskel führt den Arm nach vorn und zur Körpermitte, zum Beispiel beim Wegdrücken einer Tür."
-        },
-        {
-          "typ": "mythos",
-          "k": "Training",
-          "f": "Wer beim Training mehr schwitzt, verbrennt automatisch mehr Fett.",
-          "fakt": false,
-          "e": "Schweiß kühlt den Körper. Wie viel Sie schwitzen, hängt auch von Temperatur, Kleidung und Veranlagung ab."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie viele Zähne hat ein vollständiges Milchgebiss?",
-          "a": "20 Zähne",
-          "e": "Je Kieferhälfte sind es fünf. Meist ist das Milchgebiss im Alter von etwa zweieinhalb bis drei Jahren komplett."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "wadenmuskel",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Wadenmuskel",
-            "Beinbeuger",
-            "Vorderer Schienbeinmuskel"
-          ],
-          "r": 0,
-          "e": "Der Wadenmuskel hebt die Ferse vom Boden, zum Beispiel beim Gehen, Springen und auf den Zehenspitzen."
-        }
-      ]
-    },
-    {
       "von": "2026-12-29",
       "bis": "2026-12-29",
       "kicker": "Quiz des Tages",
@@ -747,6 +485,268 @@
           ],
           "r": 0,
           "e": "Die schrägen Bauchmuskeln drehen und neigen den Oberkörper, zum Beispiel beim Blick über die Schulter."
+        }
+      ]
+    },
+    {
+      "von": "2026-12-30",
+      "bis": "2026-12-30",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Welcher Knochen bewegt sich beim Kauen?",
+          "o": [
+            "Der Oberkiefer",
+            "Der Unterkiefer",
+            "Das Jochbein"
+          ],
+          "r": 1,
+          "e": "Er ist über die beiden Kiefergelenke mit dem Schädel verbunden. Sie liegen direkt vor den Ohren."
+        },
+        {
+          "k": "Medizin",
+          "f": "Welches Organ bildet eine starke Säure, die beim Verdauen hilft?",
+          "o": [
+            "Die Leber",
+            "Der Dickdarm",
+            "Der Magen"
+          ],
+          "r": 2,
+          "e": "Die Säure tötet viele Keime ab und hilft beim Aufspalten von Eiweiß. Eine Schleimschicht schützt die Magenwand."
+        },
+        {
+          "k": "Training",
+          "f": "Welches Gelenk bewegen Sie bei Bizeps-Curls hauptsächlich?",
+          "o": [
+            "Das Ellenbogengelenk",
+            "Das Schultergelenk",
+            "Das Handgelenk"
+          ],
+          "r": 0,
+          "e": "Der Bizeps zieht am Unterarm und beugt so den Arm. Schulter und Hand bleiben dabei möglichst ruhig."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wo im Körper liegt die Leber hauptsächlich?",
+          "o": [
+            "Im rechten Oberbauch",
+            "Im linken Oberbauch",
+            "Im Unterbauch"
+          ],
+          "r": 0,
+          "e": "Sie liegt direkt unter dem Zwerchfell und wird zum großen Teil von den Rippen geschützt."
+        },
+        {
+          "k": "Medizin",
+          "f": "Womit erzeugt ein MRT seine Bilder?",
+          "o": [
+            "Mit Röntgenstrahlen",
+            "Mit Magnetfeld und Radiowellen",
+            "Mit Schallwellen"
+          ],
+          "r": 1,
+          "e": "So lassen sich Muskeln, Bänder und Bandscheiben gut darstellen. MRT steht für Magnetresonanztomografie.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Wodurch entsteht Muskelkater nach heutigem Wissen vor allem?",
+          "o": [
+            "Durch Milchsäure im Muskel",
+            "Durch zu wenig Flüssigkeit",
+            "Durch feinste Schäden in Muskelfasern"
+          ],
+          "r": 2,
+          "e": "Sie entstehen oft bei ungewohnten oder bremsenden Bewegungen. Die Beschwerden klingen meist nach einigen Tagen ab.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Abschnitt der Wirbelsäule hat die kräftigsten Wirbel?",
+          "o": [
+            "Die Lendenwirbelsäule",
+            "Die Brustwirbelsäule",
+            "Die Halswirbelsäule"
+          ],
+          "r": 0,
+          "e": "Sie trägt den größten Teil des Oberkörpergewichts. Nach oben hin werden die Wirbel immer kleiner.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Nerv verläuft durch den Karpaltunnel am Handgelenk?",
+          "o": [
+            "Nervus ulnaris",
+            "Nervus medianus",
+            "Nervus radialis"
+          ],
+          "r": 1,
+          "e": "Er versorgt unter anderem Daumen, Zeige- und Mittelfinger mit Gefühl. Mit ihm ziehen neun Beugesehnen durch den engen Kanal.",
+          "stufe": 3
+        }
+      ],
+      "quizPhysio": [
+        {
+          "k": "Medizin",
+          "f": "Welcher Knochen bewegt sich beim Kauen?",
+          "o": [
+            "Der Oberkiefer",
+            "Der Unterkiefer",
+            "Das Jochbein"
+          ],
+          "r": 1,
+          "e": "Er ist über die beiden Kiefergelenke mit dem Schädel verbunden. Sie liegen direkt vor den Ohren."
+        },
+        {
+          "k": "Medizin",
+          "f": "Welches Organ bildet eine starke Säure, die beim Verdauen hilft?",
+          "o": [
+            "Die Leber",
+            "Der Dickdarm",
+            "Der Magen"
+          ],
+          "r": 2,
+          "e": "Die Säure tötet viele Keime ab und hilft beim Aufspalten von Eiweiß. Eine Schleimschicht schützt die Magenwand."
+        },
+        {
+          "k": "Medizin",
+          "f": "Was gibt der Ohrmuschel ihre Form?",
+          "o": [
+            "Knorpel",
+            "Knochen",
+            "Muskeln"
+          ],
+          "r": 0,
+          "e": "Er ist besonders elastisch, deshalb springt das Ohr nach dem Umknicken zurück. Das Ohrläppchen besteht vor allem aus Fett und Bindegewebe."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wo im Körper liegt die Leber hauptsächlich?",
+          "o": [
+            "Im rechten Oberbauch",
+            "Im linken Oberbauch",
+            "Im Unterbauch"
+          ],
+          "r": 0,
+          "e": "Sie liegt direkt unter dem Zwerchfell und wird zum großen Teil von den Rippen geschützt."
+        },
+        {
+          "k": "Medizin",
+          "f": "Womit erzeugt ein MRT seine Bilder?",
+          "o": [
+            "Mit Röntgenstrahlen",
+            "Mit Magnetfeld und Radiowellen",
+            "Mit Schallwellen"
+          ],
+          "r": 1,
+          "e": "So lassen sich Muskeln, Bänder und Bandscheiben gut darstellen. MRT steht für Magnetresonanztomografie.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welche Aufgabe haben die Flimmerhärchen in den Atemwegen?",
+          "o": [
+            "Sie nehmen Sauerstoff auf",
+            "Sie verengen die Bronchien",
+            "Sie befördern Schleim und Staub hinaus"
+          ],
+          "r": 2,
+          "e": "Sie schlagen im Takt und schieben den Schleim Richtung Rachen. So reinigen sich die Atemwege laufend selbst.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Abschnitt der Wirbelsäule hat die kräftigsten Wirbel?",
+          "o": [
+            "Die Lendenwirbelsäule",
+            "Die Brustwirbelsäule",
+            "Die Halswirbelsäule"
+          ],
+          "r": 0,
+          "e": "Sie trägt den größten Teil des Oberkörpergewichts. Nach oben hin werden die Wirbel immer kleiner.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welcher Nerv verläuft durch den Karpaltunnel am Handgelenk?",
+          "o": [
+            "Nervus ulnaris",
+            "Nervus medianus",
+            "Nervus radialis"
+          ],
+          "r": 1,
+          "e": "Er versorgt unter anderem Daumen, Zeige- und Mittelfinger mit Gefühl. Mit ihm ziehen neun Beugesehnen durch den engen Kanal.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2026-12-30",
+      "bis": "2026-12-30",
+      "kicker": "Mitmachen",
+      "title": "Mitmachen",
+      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
+      "sec": 24,
+      "lime": false,
+      "mitmachen": [
+        {
+          "typ": "mythos",
+          "k": "Medizin",
+          "f": "Das Herz liegt ganz auf der linken Seite der Brust.",
+          "fakt": false,
+          "e": "Es liegt fast in der Mitte, hinter dem Brustbein. Nur seine Spitze zeigt nach links, dort spürt man den Schlag am besten."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie lang ist die Speiseröhre eines Erwachsenen ungefähr?",
+          "a": "etwa 25 Zentimeter",
+          "e": "Sie verbindet den Rachen mit dem Magen. Ihre Muskeln schieben jeden Bissen in wenigen Sekunden nach unten."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "trizeps",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Bizeps",
+            "Trizeps",
+            "Hinterer Deltamuskel"
+          ],
+          "r": 1,
+          "e": "Der Trizeps streckt den Ellenbogen, zum Beispiel beim Abstützen von einer Stuhllehne."
+        },
+        {
+          "typ": "mythos",
+          "k": "Medizin",
+          "f": "Knochen erneuern sich auch bei Erwachsenen ständig.",
+          "fakt": true,
+          "e": "Spezielle Zellen bauen altes Knochengewebe ab, andere bauen neues auf. So passt sich der Knochen an Belastungen an."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie schwer ist der Kopf eines Erwachsenen ungefähr?",
+          "a": "4 bis 6 Kilogramm",
+          "e": "Die Nackenmuskeln halten ihn im Gleichgewicht. Wenn Sie den Kopf nach vorn neigen, müssen sie deutlich mehr arbeiten."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "latissimus",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Trapezmuskel",
+            "Rückenstrecker",
+            "Latissimus"
+          ],
+          "r": 2,
+          "e": "Der Latissimus zieht den Arm nach unten und hinten, zum Beispiel beim Rudern oder beim Klimmzug."
         }
       ]
     }
