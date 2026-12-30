@@ -340,3 +340,19 @@
 2026-12-30 Mitmachen Mythos: Knochen erneuern sich auch bei Erwachsenen ständig.
 2026-12-30 Mitmachen Schätzen: Wie schwer ist der Kopf eines Erwachsenen ungefähr?
 2026-12-30 Mitmachen Muskel: Latissimus
+2026-12-31 Medizin: Welches Organ sammelt den Urin, bis Sie zur Toilette gehen?
+2026-12-31 Medizin: Wie viele Knochenglieder hat der Daumen?
+2026-12-31 Training: Sie halten eine schwere Hantel. Wo sitzen die kräftigsten Muskeln, die dabei die Finger beugen?
+2026-12-31 Medizin: Wie heißen die weichen Stellen am Schädel eines Babys?
+2026-12-31 Medizin: Was entzieht der Dickdarm dem Nahrungsrest vor allem?
+2026-12-31 Training: Was nimmt in den Muskeln durch regelmäßiges Ausdauertraining zu?
+2026-12-31 Medizin: Welche Knochen überkreuzen sich, wenn Sie die Handfläche nach unten drehen?
+2026-12-31 Medizin: Wie heißt der längste Muskel des Menschen in der Fachsprache?
+2026-12-31 Medizin: Was erscheint auf einem Röntgenbild normalerweise besonders hell? (Wartebereich)
+2026-12-31 Medizin: Welche Aufgabe hat das Trommelfell? (Wartebereich)
+2026-12-31 Mitmachen Mythos: Die Zunge ist der stärkste Muskel des Körpers.
+2026-12-31 Mitmachen Schätzen: Wie lang ist das Rückenmark eines Erwachsenen ungefähr?
+2026-12-31 Mitmachen Muskel: Deltamuskel
+2026-12-31 Mitmachen Mythos: Mit nur einer gesunden Niere kann ein Mensch leben.
+2026-12-31 Mitmachen Schätzen: Wie lange braucht die Oberhaut ungefähr, um sich zu erneuern?
+2026-12-31 Mitmachen Muskel: Gerader Bauchmuskel
