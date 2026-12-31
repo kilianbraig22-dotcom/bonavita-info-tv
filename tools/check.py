@@ -189,11 +189,14 @@ with sync_playwright() as p:
     ctx.close()
     # Kaminmoment-Folien: der Kamin darf keinen Text verdecken (alle Einträge an ihrem ersten Tag)
     ctx = b.new_context(viewport={'width':1920,'height':1080}); pg = ctx.new_page()
+    # ?sday= kennt nur Monat und Tag und nimmt das laufende Jahr. Tests mit festem Datum geben ihr Jahr mit (&jahr=JJJJ),
+    # sonst schlagen sie nach dem Jahreswechsel fehl. Wirkt nur hier im Check, nicht auf den TVs.
+    pg.add_init_script("""(()=>{const m=location.search.match(/[?&]jahr=(\\d{4})/);if(!m)return;const R=Date,z=new R();z.setFullYear(+m[1]);const off=z-R.now();window.Date=class extends R{constructor(...a){if(a.length)super(...a);else super(R.now()+off)}static now(){return R.now()+off}}})()""")
     pg.route(re.compile(r'https://fonts\.(googleapis|gstatic)\.com/.*'), lambda r: r.fulfill(status=200, content_type='text/css', body=''))
     pg.route(re.compile(r'https://api\.open-meteo\.com/.*'), lambda r: r.fulfill(status=200, content_type='application/json', body='{"current":{"weather_code":3,"cloud_cover":50,"wind_speed_10m":5,"is_day":1}}'))
     for von in sorted({a['von'] for a in c.get('aktionen', []) if a.get('von') and a.get('kicker', '').startswith('Kamin')}):
         try:
-            pg.goto(f'{base}?sday={von[5:]}&season=xm&hw=0&hold=1&manual=1', wait_until='load')
+            pg.goto(f'{base}?sday={von[5:]}&jahr={von[:4]}&season=xm&hw=0&hold=1&manual=1', wait_until='load')
             pg.wait_for_timeout(500)
             zu = pg.evaluate("""()=>{const o=[],all=[...document.querySelectorAll('.slide')];document.querySelectorAll('.slide.kam').forEach(s=>{show(all.indexOf(s));const k=s.querySelector('.kamf svg').getBoundingClientRect();const w=document.createTreeWalker(s,NodeFilter.SHOW_TEXT);let t;while(t=w.nextNode()){if(!t.textContent.trim()||t.parentElement.closest('.kamf'))continue;const g=document.createRange();g.selectNodeContents(t);for(const r of g.getClientRects())if(r.width&&r.right>k.left+10&&r.bottom>k.top&&r.top<k.bottom){o.push(t.textContent.trim().slice(0,40));break}}});return o}""")
             for x in zu: errs.append(f'Kaminmoment {von}: Kamin verdeckt Text – {x}')
@@ -201,7 +204,7 @@ with sync_playwright() as p:
             errs.append(f'Kaminmoment {von}: {e}')
     # Schließtage-Vorschau: beide TVs zeigen kommende Schließtage aus zeiten.json (Testdaten nur für 2026/27)
     if '2026-12-24' in z.get('closed', []) and '2027-01-06' in z.get('closed', []):
-        for url, muss in ((base.replace('training/', 'physio/') + '?sday=12-18&hold=1&manual=1', '24.12.'), (base + '?sday=12-28&hold=1&manual=1', '06.01.')):
+        for url, muss in ((base.replace('training/', 'physio/') + '?sday=12-18&jahr=2026&hold=1&manual=1', '24.12.'), (base + '?sday=12-28&jahr=2026&hold=1&manual=1', '06.01.')):
             try:
                 pg.goto(url, wait_until='load'); pg.wait_for_timeout(500)
                 t = pg.evaluate("[...document.querySelectorAll('.slide')].map(s=>s.textContent).filter(t=>/Demnächst geschlossen|Geänderte Öffnungszeiten/.test(t)).join(' ')")
@@ -211,7 +214,7 @@ with sync_playwright() as p:
     # Wartebereich-TV: Quiz des Tages muss laufen, ohne Trainingslehre
     for a in [a for a in c.get('aktionen', []) if a.get('quiz') and a.get('von')][:1]:
         try:
-            pg.goto(base.replace('training/', 'physio/') + f"?sday={a['von'][5:]}&hold=1&manual=1", wait_until='load'); pg.wait_for_timeout(500)
+            pg.goto(base.replace('training/', 'physio/') + f"?sday={a['von'][5:]}&jahr={a['von'][:4]}&hold=1&manual=1", wait_until='load'); pg.wait_for_timeout(500)
             n = pg.evaluate("document.querySelectorAll('.slide.qz2').length")
             if n != 1: errs.append(f"Wartebereich-TV {a['von']}: Quiz-Folie fehlt ({n})")
         except Exception as e:
@@ -253,7 +256,7 @@ with sync_playwright() as p:
     for a in [a for a in c.get('aktionen', []) if a.get('mitmachen') and a.get('von')][:1]:
         for tv in ('training', 'physio'):
             try:
-                pg.goto(base.replace('training/', tv + '/') + f"?sday={a['von'][5:]}&hold=1&manual=1", wait_until='load'); pg.wait_for_timeout(500)
+                pg.goto(base.replace('training/', tv + '/') + f"?sday={a['von'][5:]}&jahr={a['von'][:4]}&hold=1&manual=1", wait_until='load'); pg.wait_for_timeout(500)
                 if pg.evaluate("document.querySelectorAll('.slide.mm').length") != 1: errs.append(f"{tv} {a['von']}: Mitmach-Folie fehlt")
             except Exception as e:
                 errs.append(f'Mitmach-Folie {tv}: {e}')
