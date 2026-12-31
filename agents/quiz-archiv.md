@@ -356,3 +356,19 @@
 2026-12-31 Mitmachen Mythos: Mit nur einer gesunden Niere kann ein Mensch leben.
 2026-12-31 Mitmachen Schätzen: Wie lange braucht die Oberhaut ungefähr, um sich zu erneuern?
 2026-12-31 Mitmachen Muskel: Gerader Bauchmuskel
+2027-01-01 Medizin: Was bewegt Ihre Augen, wenn Sie nach links oder rechts schauen?
+2027-01-01 Medizin: An welcher dieser Stellen spüren Sie feine Berührungen am genauesten?
+2027-01-01 Training: Warum schlägt das Herz beim Sport schneller?
+2027-01-01 Medizin: Was federt beim Gehen Ihre Schritte ab?
+2027-01-01 Medizin: Ein kleiner Clip am Finger zeigt den Puls an. Was misst er meist außerdem?
+2027-01-01 Training: Welche Muskelfasern halten bei Belastung besonders lange durch?
+2027-01-01 Medizin: Wo liegt die Bauchspeicheldrüse?
+2027-01-01 Medizin: Wie heißt der Knochenvorsprung, den Sie seitlich an der Hüfte tasten können?
+2027-01-01 Medizin: Was schützt eine kleine Schürfwunde, während darunter neue Haut entsteht? (Wartebereich)
+2027-01-01 Medizin: Welche Schlagader ist die größte des Körpers? (Wartebereich)
+2027-01-01 Mitmachen Mythos: Beim Niesen bleibt das Herz stehen.
+2027-01-01 Mitmachen Schätzen: Wie viele Knochen hat ein Fuß normalerweise?
+2027-01-01 Mitmachen Muskel: Rückenstrecker
+2027-01-01 Mitmachen Mythos: Gähnen kann ansteckend sein.
+2027-01-01 Mitmachen Schätzen: Wie viel Urin bildet ein Erwachsener am Tag ungefähr?
+2027-01-01 Mitmachen Muskel: Vorderer Schienbeinmuskel

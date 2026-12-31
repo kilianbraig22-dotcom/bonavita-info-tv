@@ -227,268 +227,6 @@
       ]
     },
     {
-      "von": "2026-12-30",
-      "bis": "2026-12-30",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Welcher Knochen bewegt sich beim Kauen?",
-          "o": [
-            "Der Oberkiefer",
-            "Der Unterkiefer",
-            "Das Jochbein"
-          ],
-          "r": 1,
-          "e": "Er ist über die beiden Kiefergelenke mit dem Schädel verbunden. Sie liegen direkt vor den Ohren."
-        },
-        {
-          "k": "Medizin",
-          "f": "Welches Organ bildet eine starke Säure, die beim Verdauen hilft?",
-          "o": [
-            "Die Leber",
-            "Der Dickdarm",
-            "Der Magen"
-          ],
-          "r": 2,
-          "e": "Die Säure tötet viele Keime ab und hilft beim Aufspalten von Eiweiß. Eine Schleimschicht schützt die Magenwand."
-        },
-        {
-          "k": "Training",
-          "f": "Welches Gelenk bewegen Sie bei Bizeps-Curls hauptsächlich?",
-          "o": [
-            "Das Ellenbogengelenk",
-            "Das Schultergelenk",
-            "Das Handgelenk"
-          ],
-          "r": 0,
-          "e": "Der Bizeps zieht am Unterarm und beugt so den Arm. Schulter und Hand bleiben dabei möglichst ruhig."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wo im Körper liegt die Leber hauptsächlich?",
-          "o": [
-            "Im rechten Oberbauch",
-            "Im linken Oberbauch",
-            "Im Unterbauch"
-          ],
-          "r": 0,
-          "e": "Sie liegt direkt unter dem Zwerchfell und wird zum großen Teil von den Rippen geschützt."
-        },
-        {
-          "k": "Medizin",
-          "f": "Womit erzeugt ein MRT seine Bilder?",
-          "o": [
-            "Mit Röntgenstrahlen",
-            "Mit Magnetfeld und Radiowellen",
-            "Mit Schallwellen"
-          ],
-          "r": 1,
-          "e": "So lassen sich Muskeln, Bänder und Bandscheiben gut darstellen. MRT steht für Magnetresonanztomografie.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Wodurch entsteht Muskelkater nach heutigem Wissen vor allem?",
-          "o": [
-            "Durch Milchsäure im Muskel",
-            "Durch zu wenig Flüssigkeit",
-            "Durch feinste Schäden in Muskelfasern"
-          ],
-          "r": 2,
-          "e": "Sie entstehen oft bei ungewohnten oder bremsenden Bewegungen. Die Beschwerden klingen meist nach einigen Tagen ab.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welcher Abschnitt der Wirbelsäule hat die kräftigsten Wirbel?",
-          "o": [
-            "Die Lendenwirbelsäule",
-            "Die Brustwirbelsäule",
-            "Die Halswirbelsäule"
-          ],
-          "r": 0,
-          "e": "Sie trägt den größten Teil des Oberkörpergewichts. Nach oben hin werden die Wirbel immer kleiner.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welcher Nerv verläuft durch den Karpaltunnel am Handgelenk?",
-          "o": [
-            "Nervus ulnaris",
-            "Nervus medianus",
-            "Nervus radialis"
-          ],
-          "r": 1,
-          "e": "Er versorgt unter anderem Daumen, Zeige- und Mittelfinger mit Gefühl. Mit ihm ziehen neun Beugesehnen durch den engen Kanal.",
-          "stufe": 3
-        }
-      ],
-      "quizPhysio": [
-        {
-          "k": "Medizin",
-          "f": "Welcher Knochen bewegt sich beim Kauen?",
-          "o": [
-            "Der Oberkiefer",
-            "Der Unterkiefer",
-            "Das Jochbein"
-          ],
-          "r": 1,
-          "e": "Er ist über die beiden Kiefergelenke mit dem Schädel verbunden. Sie liegen direkt vor den Ohren."
-        },
-        {
-          "k": "Medizin",
-          "f": "Welches Organ bildet eine starke Säure, die beim Verdauen hilft?",
-          "o": [
-            "Die Leber",
-            "Der Dickdarm",
-            "Der Magen"
-          ],
-          "r": 2,
-          "e": "Die Säure tötet viele Keime ab und hilft beim Aufspalten von Eiweiß. Eine Schleimschicht schützt die Magenwand."
-        },
-        {
-          "k": "Medizin",
-          "f": "Was gibt der Ohrmuschel ihre Form?",
-          "o": [
-            "Knorpel",
-            "Knochen",
-            "Muskeln"
-          ],
-          "r": 0,
-          "e": "Er ist besonders elastisch, deshalb springt das Ohr nach dem Umknicken zurück. Das Ohrläppchen besteht vor allem aus Fett und Bindegewebe."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wo im Körper liegt die Leber hauptsächlich?",
-          "o": [
-            "Im rechten Oberbauch",
-            "Im linken Oberbauch",
-            "Im Unterbauch"
-          ],
-          "r": 0,
-          "e": "Sie liegt direkt unter dem Zwerchfell und wird zum großen Teil von den Rippen geschützt."
-        },
-        {
-          "k": "Medizin",
-          "f": "Womit erzeugt ein MRT seine Bilder?",
-          "o": [
-            "Mit Röntgenstrahlen",
-            "Mit Magnetfeld und Radiowellen",
-            "Mit Schallwellen"
-          ],
-          "r": 1,
-          "e": "So lassen sich Muskeln, Bänder und Bandscheiben gut darstellen. MRT steht für Magnetresonanztomografie.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welche Aufgabe haben die Flimmerhärchen in den Atemwegen?",
-          "o": [
-            "Sie nehmen Sauerstoff auf",
-            "Sie verengen die Bronchien",
-            "Sie befördern Schleim und Staub hinaus"
-          ],
-          "r": 2,
-          "e": "Sie schlagen im Takt und schieben den Schleim Richtung Rachen. So reinigen sich die Atemwege laufend selbst.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welcher Abschnitt der Wirbelsäule hat die kräftigsten Wirbel?",
-          "o": [
-            "Die Lendenwirbelsäule",
-            "Die Brustwirbelsäule",
-            "Die Halswirbelsäule"
-          ],
-          "r": 0,
-          "e": "Sie trägt den größten Teil des Oberkörpergewichts. Nach oben hin werden die Wirbel immer kleiner.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welcher Nerv verläuft durch den Karpaltunnel am Handgelenk?",
-          "o": [
-            "Nervus ulnaris",
-            "Nervus medianus",
-            "Nervus radialis"
-          ],
-          "r": 1,
-          "e": "Er versorgt unter anderem Daumen, Zeige- und Mittelfinger mit Gefühl. Mit ihm ziehen neun Beugesehnen durch den engen Kanal.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
-      "von": "2026-12-30",
-      "bis": "2026-12-30",
-      "kicker": "Mitmachen",
-      "title": "Mitmachen",
-      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
-      "sec": 24,
-      "lime": false,
-      "mitmachen": [
-        {
-          "typ": "mythos",
-          "k": "Medizin",
-          "f": "Das Herz liegt ganz auf der linken Seite der Brust.",
-          "fakt": false,
-          "e": "Es liegt fast in der Mitte, hinter dem Brustbein. Nur seine Spitze zeigt nach links, dort spürt man den Schlag am besten."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie lang ist die Speiseröhre eines Erwachsenen ungefähr?",
-          "a": "etwa 25 Zentimeter",
-          "e": "Sie verbindet den Rachen mit dem Magen. Ihre Muskeln schieben jeden Bissen in wenigen Sekunden nach unten."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "trizeps",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Bizeps",
-            "Trizeps",
-            "Hinterer Deltamuskel"
-          ],
-          "r": 1,
-          "e": "Der Trizeps streckt den Ellenbogen, zum Beispiel beim Abstützen von einer Stuhllehne."
-        },
-        {
-          "typ": "mythos",
-          "k": "Medizin",
-          "f": "Knochen erneuern sich auch bei Erwachsenen ständig.",
-          "fakt": true,
-          "e": "Spezielle Zellen bauen altes Knochengewebe ab, andere bauen neues auf. So passt sich der Knochen an Belastungen an."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie schwer ist der Kopf eines Erwachsenen ungefähr?",
-          "a": "4 bis 6 Kilogramm",
-          "e": "Die Nackenmuskeln halten ihn im Gleichgewicht. Wenn Sie den Kopf nach vorn neigen, müssen sie deutlich mehr arbeiten."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "latissimus",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Trapezmuskel",
-            "Rückenstrecker",
-            "Latissimus"
-          ],
-          "r": 2,
-          "e": "Der Latissimus zieht den Arm nach unten und hinten, zum Beispiel beim Rudern oder beim Klimmzug."
-        }
-      ]
-    },
-    {
       "von": "2026-12-31",
       "bis": "2026-12-31",
       "kicker": "Quiz des Tages",
@@ -747,6 +485,268 @@
           ],
           "r": 2,
           "e": "Der gerade Bauchmuskel beugt den Rumpf nach vorn und hilft, das Becken zu stabilisieren."
+        }
+      ]
+    },
+    {
+      "von": "2027-01-01",
+      "bis": "2027-01-01",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Was bewegt Ihre Augen, wenn Sie nach links oder rechts schauen?",
+          "o": [
+            "Der Sehnerv",
+            "Kleine Muskeln",
+            "Die Linse"
+          ],
+          "r": 1,
+          "e": "An jedem Augapfel setzen sechs davon an. Das Gehirn stimmt beide Seiten so ab, dass die Augen gemeinsam in eine Richtung blicken."
+        },
+        {
+          "k": "Medizin",
+          "f": "An welcher dieser Stellen spüren Sie feine Berührungen am genauesten?",
+          "o": [
+            "Am Rücken",
+            "An der Wade",
+            "An den Fingerkuppen"
+          ],
+          "r": 2,
+          "e": "Dort liegen besonders viele Tastsensoren dicht beieinander. Am Rücken und an der Wade sind es deutlich weniger."
+        },
+        {
+          "k": "Training",
+          "f": "Warum schlägt das Herz beim Sport schneller?",
+          "o": [
+            "Die Muskeln brauchen mehr Sauerstoff",
+            "Das Blut fließt dann rückwärts",
+            "Die Lunge pausiert kurz"
+          ],
+          "r": 0,
+          "e": "Das Blut bringt den Sauerstoff zu den arbeitenden Muskeln. Nach der Belastung sinkt der Puls wieder."
+        },
+        {
+          "k": "Medizin",
+          "f": "Was federt beim Gehen Ihre Schritte ab?",
+          "o": [
+            "Die Kniescheibe",
+            "Das Fußgewölbe",
+            "Das Wadenbein"
+          ],
+          "r": 1,
+          "e": "Knochen, Bänder und Muskeln spannen es wie einen Bogen. Unter Last gibt es etwas nach und richtet sich danach wieder auf."
+        },
+        {
+          "k": "Medizin",
+          "f": "Ein kleiner Clip am Finger zeigt den Puls an. Was misst er meist außerdem?",
+          "o": [
+            "Den Blutzucker",
+            "Die Körpertemperatur",
+            "Die Sauerstoffsättigung im Blut"
+          ],
+          "r": 2,
+          "e": "Das Gerät heißt Pulsoximeter. Es durchleuchtet den Finger mit Licht, ganz ohne Nadel.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Welche Muskelfasern halten bei Belastung besonders lange durch?",
+          "o": [
+            "Die langsamen, roten",
+            "Die schnellen, hellen",
+            "Beide genau gleich lange"
+          ],
+          "r": 0,
+          "e": "Sie sind gut durchblutet und arbeiten vor allem mit Sauerstoff. Die hellen Fasern sind kräftiger, ermüden aber früher.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wo liegt die Bauchspeicheldrüse?",
+          "o": [
+            "Über dem Zwerchfell",
+            "Hinter dem Magen",
+            "Unter der Harnblase"
+          ],
+          "r": 1,
+          "e": "Sie liegt quer im Oberbauch. Ihre Verdauungssäfte gibt sie in den Dünndarm ab, ihre Hormone ins Blut.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt der Knochenvorsprung, den Sie seitlich an der Hüfte tasten können?",
+          "o": [
+            "Trochanter major",
+            "Olecranon",
+            "Acromion"
+          ],
+          "r": 0,
+          "e": "Der große Rollhügel gehört zum Oberschenkelknochen. Dort setzen wichtige Gesäßmuskeln an.",
+          "stufe": 3
+        }
+      ],
+      "quizPhysio": [
+        {
+          "k": "Medizin",
+          "f": "Was bewegt Ihre Augen, wenn Sie nach links oder rechts schauen?",
+          "o": [
+            "Der Sehnerv",
+            "Kleine Muskeln",
+            "Die Linse"
+          ],
+          "r": 1,
+          "e": "An jedem Augapfel setzen sechs davon an. Das Gehirn stimmt beide Seiten so ab, dass die Augen gemeinsam in eine Richtung blicken."
+        },
+        {
+          "k": "Medizin",
+          "f": "An welcher dieser Stellen spüren Sie feine Berührungen am genauesten?",
+          "o": [
+            "Am Rücken",
+            "An der Wade",
+            "An den Fingerkuppen"
+          ],
+          "r": 2,
+          "e": "Dort liegen besonders viele Tastsensoren dicht beieinander. Am Rücken und an der Wade sind es deutlich weniger."
+        },
+        {
+          "k": "Medizin",
+          "f": "Was schützt eine kleine Schürfwunde, während darunter neue Haut entsteht?",
+          "o": [
+            "Der Talg",
+            "Das Fettgewebe",
+            "Der Schorf"
+          ],
+          "r": 2,
+          "e": "Er besteht vor allem aus getrocknetem Blut und Wundsekret. Ist die neue Haut fertig, fällt er von selbst ab."
+        },
+        {
+          "k": "Medizin",
+          "f": "Was federt beim Gehen Ihre Schritte ab?",
+          "o": [
+            "Die Kniescheibe",
+            "Das Fußgewölbe",
+            "Das Wadenbein"
+          ],
+          "r": 1,
+          "e": "Knochen, Bänder und Muskeln spannen es wie einen Bogen. Unter Last gibt es etwas nach und richtet sich danach wieder auf."
+        },
+        {
+          "k": "Medizin",
+          "f": "Ein kleiner Clip am Finger zeigt den Puls an. Was misst er meist außerdem?",
+          "o": [
+            "Den Blutzucker",
+            "Die Körpertemperatur",
+            "Die Sauerstoffsättigung im Blut"
+          ],
+          "r": 2,
+          "e": "Das Gerät heißt Pulsoximeter. Es durchleuchtet den Finger mit Licht, ganz ohne Nadel.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welche Schlagader ist die größte des Körpers?",
+          "o": [
+            "Die Aorta",
+            "Die Halsschlagader",
+            "Die Oberschenkelarterie"
+          ],
+          "r": 0,
+          "e": "Sie entspringt direkt an der linken Herzkammer. Von ihr zweigen die Arterien für den ganzen Körper ab.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wo liegt die Bauchspeicheldrüse?",
+          "o": [
+            "Über dem Zwerchfell",
+            "Hinter dem Magen",
+            "Unter der Harnblase"
+          ],
+          "r": 1,
+          "e": "Sie liegt quer im Oberbauch. Ihre Verdauungssäfte gibt sie in den Dünndarm ab, ihre Hormone ins Blut.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt der Knochenvorsprung, den Sie seitlich an der Hüfte tasten können?",
+          "o": [
+            "Trochanter major",
+            "Olecranon",
+            "Acromion"
+          ],
+          "r": 0,
+          "e": "Der große Rollhügel gehört zum Oberschenkelknochen. Dort setzen wichtige Gesäßmuskeln an.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2027-01-01",
+      "bis": "2027-01-01",
+      "kicker": "Mitmachen",
+      "title": "Mitmachen",
+      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
+      "sec": 24,
+      "lime": false,
+      "mitmachen": [
+        {
+          "typ": "mythos",
+          "k": "Medizin",
+          "f": "Beim Niesen bleibt das Herz stehen.",
+          "fakt": false,
+          "e": "Der Druck im Brustkorb ändert sich kurz, dadurch kann sich der Rhythmus leicht verschieben. Das Herz schlägt aber weiter."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie viele Knochen hat ein Fuß normalerweise?",
+          "a": "26 Knochen",
+          "e": "Sieben Fußwurzelknochen, fünf Mittelfußknochen und 14 Zehenknochen. Viele Bänder und Muskeln halten sie zusammen."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "rueckenstrecker",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Latissimus",
+            "Rückenstrecker",
+            "Trapezmuskel"
+          ],
+          "r": 1,
+          "e": "Der Rückenstrecker verläuft entlang der Wirbelsäule. Er richtet den Oberkörper auf und hält ihn aufrecht."
+        },
+        {
+          "typ": "mythos",
+          "k": "Medizin",
+          "f": "Gähnen kann ansteckend sein.",
+          "fakt": true,
+          "e": "Viele Menschen gähnen mit, wenn sie es bei anderen sehen oder hören. Warum das so ist, ist noch nicht vollständig geklärt."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie viel Urin bildet ein Erwachsener am Tag ungefähr?",
+          "a": "1 bis 2 Liter",
+          "e": "Die Nieren filtern viel mehr Flüssigkeit, holen aber den größten Teil zurück ins Blut. Die Menge hängt auch vom Trinken ab."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "schienbeinmuskel",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Wadenmuskel",
+            "Quadrizeps",
+            "Vorderer Schienbeinmuskel"
+          ],
+          "r": 2,
+          "e": "Er hebt den Fuß beim Gehen an, damit die Zehen nicht am Boden hängen bleiben."
         }
       ]
     }
