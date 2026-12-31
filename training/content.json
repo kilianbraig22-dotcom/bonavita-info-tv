@@ -108,11 +108,11 @@
   ],
   "aktionen": [
     {
-      "von": "2026-12-30",
-      "bis": "2027-01-01",
+      "von": "2026-12-31",
+      "bis": "2027-01-02",
       "kicker": "Wetter-Tipp",
-      "title": "Schnee zum Jahreswechsel möglich",
-      "text": "Feste Schuhe mit griffiger Sohle, kleine Schritte und etwas mehr Zeit helfen auf rutschigen Wegen. Nutzen Sie Handläufe und lassen Sie möglichst eine Hand frei.",
+      "title": "Schneeregen und glatte Wege möglich",
+      "text": "Gehen Sie auf nassen oder glatten Wegen langsam und mit kleinen Schritten. Schuhe mit griffiger Sohle geben Halt. Planen Sie etwas mehr Zeit ein.",
       "sec": 12
     },
     {
