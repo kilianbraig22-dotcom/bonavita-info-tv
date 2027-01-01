@@ -227,268 +227,6 @@
       ]
     },
     {
-      "von": "2026-12-31",
-      "bis": "2026-12-31",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Welches Organ sammelt den Urin, bis Sie zur Toilette gehen?",
-          "o": [
-            "Die Harnblase",
-            "Die Nieren",
-            "Der Dickdarm"
-          ],
-          "r": 0,
-          "e": "Sie ist ein dehnbarer Hohlmuskel. Sensoren in ihrer Wand melden dem Gehirn, wenn sie sich füllt."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie viele Knochenglieder hat der Daumen?",
-          "o": [
-            "Eins",
-            "Drei",
-            "Zwei"
-          ],
-          "r": 2,
-          "e": "Die übrigen Finger haben jeweils drei Glieder. Trotzdem ist der Daumen besonders beweglich und greift allen anderen gegenüber."
-        },
-        {
-          "k": "Training",
-          "f": "Sie halten eine schwere Hantel. Wo sitzen die kräftigsten Muskeln, die dabei die Finger beugen?",
-          "o": [
-            "In den Fingern",
-            "Am Unterarm",
-            "Am Oberarm"
-          ],
-          "r": 1,
-          "e": "Ihre langen Sehnen ziehen über das Handgelenk bis zu den Fingern. In den Fingern selbst liegen keine Skelettmuskeln."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißen die weichen Stellen am Schädel eines Babys?",
-          "o": [
-            "Fontanellen",
-            "Nebenhöhlen",
-            "Schläfen"
-          ],
-          "r": 0,
-          "e": "Dort sind die Schädelknochen noch nicht zusammengewachsen. So kann der Kopf mit dem Gehirn mitwachsen."
-        },
-        {
-          "k": "Medizin",
-          "f": "Was entzieht der Dickdarm dem Nahrungsrest vor allem?",
-          "o": [
-            "Eiweiß",
-            "Fett",
-            "Wasser"
-          ],
-          "r": 2,
-          "e": "Dadurch wird der Darminhalt fester. Die meisten Nährstoffe hat der Körper vorher schon im Dünndarm aufgenommen.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Was nimmt in den Muskeln durch regelmäßiges Ausdauertraining zu?",
-          "o": [
-            "Die Zahl der Sehnen",
-            "Die Zahl feiner Blutgefäße",
-            "Die Zahl der Gelenke"
-          ],
-          "r": 1,
-          "e": "So gelangt mehr Sauerstoff zu den Muskelfasern. Auch das Herz passt sich an und pumpt pro Schlag mehr Blut.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welche Knochen überkreuzen sich, wenn Sie die Handfläche nach unten drehen?",
-          "o": [
-            "Elle und Speiche",
-            "Oberarmknochen und Elle",
-            "Speiche und Oberarmknochen"
-          ],
-          "r": 0,
-          "e": "Beide liegen im Unterarm. Zeigt die Handfläche nach oben, liegen sie wieder nebeneinander.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt der längste Muskel des Menschen in der Fachsprache?",
-          "o": [
-            "Musculus gracilis",
-            "Musculus rectus femoris",
-            "Musculus sartorius"
-          ],
-          "r": 2,
-          "e": "Der Schneidermuskel zieht schräg über den Oberschenkel, vom Becken bis zur Innenseite des Schienbeins. Er hilft beim Schneidersitz.",
-          "stufe": 3
-        }
-      ],
-      "quizPhysio": [
-        {
-          "k": "Medizin",
-          "f": "Welches Organ sammelt den Urin, bis Sie zur Toilette gehen?",
-          "o": [
-            "Die Harnblase",
-            "Die Nieren",
-            "Der Dickdarm"
-          ],
-          "r": 0,
-          "e": "Sie ist ein dehnbarer Hohlmuskel. Sensoren in ihrer Wand melden dem Gehirn, wenn sie sich füllt."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie viele Knochenglieder hat der Daumen?",
-          "o": [
-            "Eins",
-            "Drei",
-            "Zwei"
-          ],
-          "r": 2,
-          "e": "Die übrigen Finger haben jeweils drei Glieder. Trotzdem ist der Daumen besonders beweglich und greift allen anderen gegenüber."
-        },
-        {
-          "k": "Medizin",
-          "f": "Was erscheint auf einem Röntgenbild normalerweise besonders hell?",
-          "o": [
-            "Muskeln",
-            "Knochen",
-            "Luft in der Lunge"
-          ],
-          "r": 1,
-          "e": "Sie enthalten viel Kalzium und lassen weniger Strahlung durch. Luft erscheint dagegen dunkel."
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißen die weichen Stellen am Schädel eines Babys?",
-          "o": [
-            "Fontanellen",
-            "Nebenhöhlen",
-            "Schläfen"
-          ],
-          "r": 0,
-          "e": "Dort sind die Schädelknochen noch nicht zusammengewachsen. So kann der Kopf mit dem Gehirn mitwachsen."
-        },
-        {
-          "k": "Medizin",
-          "f": "Was entzieht der Dickdarm dem Nahrungsrest vor allem?",
-          "o": [
-            "Eiweiß",
-            "Fett",
-            "Wasser"
-          ],
-          "r": 2,
-          "e": "Dadurch wird der Darminhalt fester. Die meisten Nährstoffe hat der Körper vorher schon im Dünndarm aufgenommen.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welche Aufgabe hat das Trommelfell?",
-          "o": [
-            "Es bildet Ohrenschmalz",
-            "Es steuert das Gleichgewicht",
-            "Es leitet Schwingungen weiter"
-          ],
-          "r": 2,
-          "e": "Schall bringt die dünne Haut zum Schwingen. Drei winzige Knöchelchen übertragen das weiter ins Innenohr.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welche Knochen überkreuzen sich, wenn Sie die Handfläche nach unten drehen?",
-          "o": [
-            "Elle und Speiche",
-            "Oberarmknochen und Elle",
-            "Speiche und Oberarmknochen"
-          ],
-          "r": 0,
-          "e": "Beide liegen im Unterarm. Zeigt die Handfläche nach oben, liegen sie wieder nebeneinander.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt der längste Muskel des Menschen in der Fachsprache?",
-          "o": [
-            "Musculus gracilis",
-            "Musculus rectus femoris",
-            "Musculus sartorius"
-          ],
-          "r": 2,
-          "e": "Der Schneidermuskel zieht schräg über den Oberschenkel, vom Becken bis zur Innenseite des Schienbeins. Er hilft beim Schneidersitz.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
-      "von": "2026-12-31",
-      "bis": "2026-12-31",
-      "kicker": "Mitmachen",
-      "title": "Mitmachen",
-      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
-      "sec": 24,
-      "lime": false,
-      "mitmachen": [
-        {
-          "typ": "mythos",
-          "k": "Medizin",
-          "f": "Die Zunge ist der stärkste Muskel des Körpers.",
-          "fakt": false,
-          "e": "Sie besteht aus mehreren Muskeln und ist vor allem sehr beweglich. Mehr Kraft entwickeln große Muskeln wie die an Gesäß und Oberschenkel."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie lang ist das Rückenmark eines Erwachsenen ungefähr?",
-          "a": "etwa 45 Zentimeter",
-          "e": "Es ist kürzer als die Wirbelsäule und endet meist auf Höhe der oberen Lendenwirbel. Darunter verlaufen nur noch Nervenwurzeln."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "deltamuskel",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Deltamuskel",
-            "Großer Brustmuskel",
-            "Trapezmuskel"
-          ],
-          "r": 0,
-          "e": "Der Deltamuskel liegt wie eine Kappe über der Schulter und hebt den Arm, zum Beispiel beim Griff ins Regal."
-        },
-        {
-          "typ": "mythos",
-          "k": "Medizin",
-          "f": "Mit nur einer gesunden Niere kann ein Mensch leben.",
-          "fakt": true,
-          "e": "Eine gesunde Niere kann die Arbeit der zweiten weitgehend mit übernehmen. Deshalb ist auch eine Lebendspende möglich."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie lange braucht die Oberhaut ungefähr, um sich zu erneuern?",
-          "a": "etwa 4 Wochen",
-          "e": "In der Tiefe entstehen laufend neue Zellen. Sie wandern nach oben, verhornen und werden als feine Schüppchen abgestoßen."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "bauchmuskel",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Schräge Bauchmuskeln",
-            "Adduktoren",
-            "Gerader Bauchmuskel"
-          ],
-          "r": 2,
-          "e": "Der gerade Bauchmuskel beugt den Rumpf nach vorn und hilft, das Becken zu stabilisieren."
-        }
-      ]
-    },
-    {
       "von": "2027-01-01",
       "bis": "2027-01-01",
       "kicker": "Quiz des Tages",
@@ -747,6 +485,268 @@
           ],
           "r": 2,
           "e": "Er hebt den Fuß beim Gehen an, damit die Zehen nicht am Boden hängen bleiben."
+        }
+      ]
+    },
+    {
+      "von": "2027-01-02",
+      "bis": "2027-01-02",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Worüber gelangt die Atemluft vom Kehlkopf in Richtung Lunge?",
+          "o": [
+            "Über die Speiseröhre",
+            "Über die Luftröhre",
+            "Über die Ohrtrompete"
+          ],
+          "r": 1,
+          "e": "Knorpelspangen halten sie offen. Weiter unten teilt sie sich in die beiden Hauptbronchien."
+        },
+        {
+          "k": "Medizin",
+          "f": "Was ist die härteste Substanz im menschlichen Körper?",
+          "o": [
+            "Knochen",
+            "Fingernägel",
+            "Zahnschmelz"
+          ],
+          "r": 2,
+          "e": "Er besteht fast ganz aus Mineralstoffen. Anders als Knochen kann der Körper ihn nicht neu bilden."
+        },
+        {
+          "k": "Training",
+          "f": "Warum wird das Gesicht beim Sport oft rot?",
+          "o": [
+            "Die Haut wird stärker durchblutet",
+            "Die Haut bildet mehr Farbstoff",
+            "Das Blut wird dicker"
+          ],
+          "r": 0,
+          "e": "So gibt der Körper Wärme nach außen ab. Nach der Belastung geht die Rötung wieder zurück."
+        },
+        {
+          "k": "Medizin",
+          "f": "Was ist der Bauchnabel eigentlich?",
+          "o": [
+            "Eine Drüse",
+            "Eine Narbe",
+            "Ein Muskelansatz"
+          ],
+          "r": 1,
+          "e": "Hier war vor der Geburt die Nabelschnur angewachsen. Über sie kamen Sauerstoff und Nährstoffe zum Kind."
+        },
+        {
+          "k": "Training",
+          "f": "Beim Sport atmen Sie tief ein. Welche Muskeln helfen dem Zwerchfell dabei?",
+          "o": [
+            "Die Gesäßmuskeln",
+            "Die geraden Bauchmuskeln",
+            "Die äußeren Zwischenrippenmuskeln"
+          ],
+          "r": 2,
+          "e": "Sie heben die Rippen an und weiten so den Brustkorb. Die Bauchmuskeln helfen dagegen beim kräftigen Ausatmen.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welche Gehirnhälfte steuert vor allem die Bewegungen der rechten Hand?",
+          "o": [
+            "Die linke",
+            "Die rechte",
+            "Beide genau gleich"
+          ],
+          "r": 0,
+          "e": "Die meisten Nervenbahnen für Bewegungen kreuzen auf dem Weg zum Rückenmark auf die andere Seite.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Woraus entsteht das Bild bei einer Ultraschalluntersuchung?",
+          "o": [
+            "Aus Röntgenstrahlen",
+            "Aus Echos",
+            "Aus einem Magnetfeld"
+          ],
+          "r": 1,
+          "e": "Das Gerät sendet sehr hohe, unhörbare Töne aus. Gewebe werfen sie unterschiedlich zurück, daraus berechnet der Computer das Bild.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt das Fersenbein in der Fachsprache?",
+          "o": [
+            "Talus",
+            "Patella",
+            "Calcaneus"
+          ],
+          "r": 2,
+          "e": "Es ist der größte Knochen des Fußes. Darüber liegt das Sprungbein, der Talus. Hinten setzt die Achillessehne an.",
+          "stufe": 3
+        }
+      ],
+      "quizPhysio": [
+        {
+          "k": "Medizin",
+          "f": "Worüber gelangt die Atemluft vom Kehlkopf in Richtung Lunge?",
+          "o": [
+            "Über die Speiseröhre",
+            "Über die Luftröhre",
+            "Über die Ohrtrompete"
+          ],
+          "r": 1,
+          "e": "Knorpelspangen halten sie offen. Weiter unten teilt sie sich in die beiden Hauptbronchien."
+        },
+        {
+          "k": "Medizin",
+          "f": "Was ist die härteste Substanz im menschlichen Körper?",
+          "o": [
+            "Knochen",
+            "Fingernägel",
+            "Zahnschmelz"
+          ],
+          "r": 2,
+          "e": "Er besteht fast ganz aus Mineralstoffen. Anders als Knochen kann der Körper ihn nicht neu bilden."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wodurch entsteht das Magenknurren?",
+          "o": [
+            "Muskeln bewegen Luft und Flüssigkeit",
+            "Das Zwerchfell zittert",
+            "Die Magensäure verdunstet"
+          ],
+          "r": 0,
+          "e": "Auch ohne Nahrung ziehen sich Magen und Darm immer wieder zusammen. Ist wenig Inhalt da, hört man das Gluckern besser."
+        },
+        {
+          "k": "Medizin",
+          "f": "Was ist der Bauchnabel eigentlich?",
+          "o": [
+            "Eine Drüse",
+            "Eine Narbe",
+            "Ein Muskelansatz"
+          ],
+          "r": 1,
+          "e": "Hier war vor der Geburt die Nabelschnur angewachsen. Über sie kamen Sauerstoff und Nährstoffe zum Kind."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wodurch entsteht das typische „Bu-bumm“ beim Abhören des Herzens vor allem?",
+          "o": [
+            "Blut tropft in die Kammern",
+            "Das Herz stößt an die Rippen",
+            "Die Klappen schließen sich"
+          ],
+          "r": 2,
+          "e": "Beim ersten Ton schließen sich die Klappen zwischen Vorhöfen und Kammern, beim zweiten die Klappen zu den großen Schlagadern.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Welche Gehirnhälfte steuert vor allem die Bewegungen der rechten Hand?",
+          "o": [
+            "Die linke",
+            "Die rechte",
+            "Beide genau gleich"
+          ],
+          "r": 0,
+          "e": "Die meisten Nervenbahnen für Bewegungen kreuzen auf dem Weg zum Rückenmark auf die andere Seite.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Woraus entsteht das Bild bei einer Ultraschalluntersuchung?",
+          "o": [
+            "Aus Röntgenstrahlen",
+            "Aus Echos",
+            "Aus einem Magnetfeld"
+          ],
+          "r": 1,
+          "e": "Das Gerät sendet sehr hohe, unhörbare Töne aus. Gewebe werfen sie unterschiedlich zurück, daraus berechnet der Computer das Bild.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt das Fersenbein in der Fachsprache?",
+          "o": [
+            "Talus",
+            "Patella",
+            "Calcaneus"
+          ],
+          "r": 2,
+          "e": "Es ist der größte Knochen des Fußes. Darüber liegt das Sprungbein, der Talus. Hinten setzt die Achillessehne an.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2027-01-02",
+      "bis": "2027-01-02",
+      "kicker": "Mitmachen",
+      "title": "Mitmachen",
+      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
+      "sec": 24,
+      "lime": false,
+      "mitmachen": [
+        {
+          "typ": "mythos",
+          "k": "Medizin",
+          "f": "Verschluckter Kaugummi verklebt den Magen.",
+          "fakt": false,
+          "e": "Der Körper kann die Kaumasse zwar kaum verdauen. Ein einzelner Kaugummi wandert aber normal durch den Darm und wird ausgeschieden."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie viele Bandscheiben hat die Wirbelsäule normalerweise?",
+          "a": "23 Bandscheiben",
+          "e": "Sie liegen zwischen den Wirbelkörpern. Zwischen Schädel, erstem und zweitem Halswirbel gibt es keine."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "adduktoren",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Adduktoren",
+            "Quadrizeps",
+            "Beinbeuger"
+          ],
+          "r": 0,
+          "e": "Die Adduktoren ziehen das Bein zur Körpermitte und helfen, das Becken beim Gehen zu stabilisieren."
+        },
+        {
+          "typ": "mythos",
+          "k": "Medizin",
+          "f": "Frauenherzen schlagen in Ruhe im Schnitt etwas schneller als Männerherzen.",
+          "fakt": true,
+          "e": "Sie sind im Schnitt etwas kleiner und pumpen pro Schlag weniger Blut. Das gleichen sie mit mehr Schlägen aus."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie lange braucht ein Bissen ungefähr vom Schlucken bis in den Magen?",
+          "a": "etwa 5 bis 10 Sekunden",
+          "e": "Muskeln in der Wand der Speiseröhre schieben ihn nach unten. Flüssigkeit ist meist noch schneller dort."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "hinterer_deltamuskel",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Trizeps",
+            "Hinterer Deltamuskel",
+            "Latissimus"
+          ],
+          "r": 1,
+          "e": "Er zieht den Arm nach hinten und dreht ihn nach außen, zum Beispiel beim Rudern."
         }
       ]
     }

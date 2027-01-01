@@ -372,3 +372,19 @@
 2027-01-01 Mitmachen Mythos: Gähnen kann ansteckend sein.
 2027-01-01 Mitmachen Schätzen: Wie viel Urin bildet ein Erwachsener am Tag ungefähr?
 2027-01-01 Mitmachen Muskel: Vorderer Schienbeinmuskel
+2027-01-02 Medizin: Worüber gelangt die Atemluft vom Kehlkopf in Richtung Lunge?
+2027-01-02 Medizin: Was ist die härteste Substanz im menschlichen Körper?
+2027-01-02 Training: Warum wird das Gesicht beim Sport oft rot?
+2027-01-02 Medizin: Was ist der Bauchnabel eigentlich?
+2027-01-02 Training: Beim Sport atmen Sie tief ein. Welche Muskeln helfen dem Zwerchfell dabei?
+2027-01-02 Medizin: Welche Gehirnhälfte steuert vor allem die Bewegungen der rechten Hand?
+2027-01-02 Medizin: Woraus entsteht das Bild bei einer Ultraschalluntersuchung?
+2027-01-02 Medizin: Wie heißt das Fersenbein in der Fachsprache?
+2027-01-02 Medizin: Wodurch entsteht das Magenknurren? (Wartebereich)
+2027-01-02 Medizin: Wodurch entsteht das typische „Bu-bumm“ beim Abhören des Herzens vor allem? (Wartebereich)
+2027-01-02 Mitmachen Mythos: Verschluckter Kaugummi verklebt den Magen.
+2027-01-02 Mitmachen Schätzen: Wie viele Bandscheiben hat die Wirbelsäule normalerweise?
+2027-01-02 Mitmachen Muskel: Adduktoren
+2027-01-02 Mitmachen Mythos: Frauenherzen schlagen in Ruhe im Schnitt etwas schneller als Männerherzen.
+2027-01-02 Mitmachen Schätzen: Wie lange braucht ein Bissen ungefähr vom Schlucken bis in den Magen?
+2027-01-02 Mitmachen Muskel: Hinterer Deltamuskel
