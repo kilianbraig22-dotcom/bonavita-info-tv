@@ -108,11 +108,11 @@
   ],
   "aktionen": [
     {
-      "von": "2026-12-31",
-      "bis": "2027-01-02",
+      "von": "2027-01-01",
+      "bis": "2027-01-03",
       "kicker": "Wetter-Tipp",
-      "title": "Schneeregen und glatte Wege möglich",
-      "text": "Gehen Sie auf nassen oder glatten Wegen langsam und mit kleinen Schritten. Schuhe mit griffiger Sohle geben Halt. Planen Sie etwas mehr Zeit ein.",
+      "title": "Frost und glatte Wege möglich",
+      "text": "Nasse Wege können bei Frost glatt werden. Gehen Sie langsam, mit kleinen Schritten und griffigen Schuhen. Lassen Sie die Hände frei und planen Sie mehr Zeit ein.",
       "sec": 12
     },
     {
