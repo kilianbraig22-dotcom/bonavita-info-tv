@@ -108,11 +108,11 @@
   ],
   "aktionen": [
     {
-      "von": "2027-01-01",
-      "bis": "2027-01-03",
+      "von": "2027-01-02",
+      "bis": "2027-01-04",
       "kicker": "Wetter-Tipp",
-      "title": "Frost und glatte Wege möglich",
-      "text": "Nasse Wege können bei Frost glatt werden. Gehen Sie langsam, mit kleinen Schritten und griffigen Schuhen. Lassen Sie die Hände frei und planen Sie mehr Zeit ein.",
+      "title": "Frostige Tage: Vorsicht, Glätte möglich",
+      "text": "Gehen Sie auf glatten Wegen langsam, mit kleinen Schritten und griffigen Schuhen. Ziehen Sie sich warm in mehreren Schichten an und planen Sie etwas mehr Zeit ein.",
       "sec": 12
     },
     {
