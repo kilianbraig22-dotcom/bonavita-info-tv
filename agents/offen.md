@@ -5,6 +5,7 @@ Gemeinsame Liste von Prüf-Agent (trägt ein, kontrolliert) und Klär-Agent (kl�
 Format je Eintrag: `- JJJJ-MM-TT · Fundort · Beobachtung` (Klär-Agent ergänzt: Quelle, Commit, Änderung).
 
 ## Offen
+- 2027-01-02 · mitmachen.js, Muskelkarte auf der Mitmach-Folie (beide TVs) · Bei der Rückansicht liegt die Beschriftung „Rückseite“ auf den Füßen der Figur (Vorderansicht in Ordnung, dort endet die Figur höher). Lesbar, aber unsauber; Screenshot: 2.1., Aufgabe „Hinterer Deltamuskel“. Nicht selbst geändert, weil `mitmachen.js` nicht zu den Dateien des Prüf-Agenten gehört. Vorschlag: nur den Abstand der Beschriftung anpassen (`.mm .mmb small`, `bottom:-6px` → etwa `-34px`) und prüfen, dass sie nicht in den Schneehügel ragt.
 
 ## Zur Prüfung
 
