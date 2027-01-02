@@ -227,268 +227,6 @@
       ]
     },
     {
-      "von": "2027-01-01",
-      "bis": "2027-01-01",
-      "kicker": "Quiz des Tages",
-      "title": "Quiz des Tages",
-      "text": "Acht Fragen, je 10 Sekunden Zeit.",
-      "sec": 141,
-      "lime": false,
-      "quiz": [
-        {
-          "k": "Medizin",
-          "f": "Was bewegt Ihre Augen, wenn Sie nach links oder rechts schauen?",
-          "o": [
-            "Der Sehnerv",
-            "Kleine Muskeln",
-            "Die Linse"
-          ],
-          "r": 1,
-          "e": "An jedem Augapfel setzen sechs davon an. Das Gehirn stimmt beide Seiten so ab, dass die Augen gemeinsam in eine Richtung blicken."
-        },
-        {
-          "k": "Medizin",
-          "f": "An welcher dieser Stellen spüren Sie feine Berührungen am genauesten?",
-          "o": [
-            "Am Rücken",
-            "An der Wade",
-            "An den Fingerkuppen"
-          ],
-          "r": 2,
-          "e": "Dort liegen besonders viele Tastsensoren dicht beieinander. Am Rücken und an der Wade sind es deutlich weniger."
-        },
-        {
-          "k": "Training",
-          "f": "Warum schlägt das Herz beim Sport schneller?",
-          "o": [
-            "Die Muskeln brauchen mehr Sauerstoff",
-            "Das Blut fließt dann rückwärts",
-            "Die Lunge pausiert kurz"
-          ],
-          "r": 0,
-          "e": "Das Blut bringt den Sauerstoff zu den arbeitenden Muskeln. Nach der Belastung sinkt der Puls wieder."
-        },
-        {
-          "k": "Medizin",
-          "f": "Was federt beim Gehen Ihre Schritte ab?",
-          "o": [
-            "Die Kniescheibe",
-            "Das Fußgewölbe",
-            "Das Wadenbein"
-          ],
-          "r": 1,
-          "e": "Knochen, Bänder und Muskeln spannen es wie einen Bogen. Unter Last gibt es etwas nach und richtet sich danach wieder auf."
-        },
-        {
-          "k": "Medizin",
-          "f": "Ein kleiner Clip am Finger zeigt den Puls an. Was misst er meist außerdem?",
-          "o": [
-            "Den Blutzucker",
-            "Die Körpertemperatur",
-            "Die Sauerstoffsättigung im Blut"
-          ],
-          "r": 2,
-          "e": "Das Gerät heißt Pulsoximeter. Es durchleuchtet den Finger mit Licht, ganz ohne Nadel.",
-          "stufe": 2
-        },
-        {
-          "k": "Training",
-          "f": "Welche Muskelfasern halten bei Belastung besonders lange durch?",
-          "o": [
-            "Die langsamen, roten",
-            "Die schnellen, hellen",
-            "Beide genau gleich lange"
-          ],
-          "r": 0,
-          "e": "Sie sind gut durchblutet und arbeiten vor allem mit Sauerstoff. Die hellen Fasern sind kräftiger, ermüden aber früher.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wo liegt die Bauchspeicheldrüse?",
-          "o": [
-            "Über dem Zwerchfell",
-            "Hinter dem Magen",
-            "Unter der Harnblase"
-          ],
-          "r": 1,
-          "e": "Sie liegt quer im Oberbauch. Ihre Verdauungssäfte gibt sie in den Dünndarm ab, ihre Hormone ins Blut.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt der Knochenvorsprung, den Sie seitlich an der Hüfte tasten können?",
-          "o": [
-            "Trochanter major",
-            "Olecranon",
-            "Acromion"
-          ],
-          "r": 0,
-          "e": "Der große Rollhügel gehört zum Oberschenkelknochen. Dort setzen wichtige Gesäßmuskeln an.",
-          "stufe": 3
-        }
-      ],
-      "quizPhysio": [
-        {
-          "k": "Medizin",
-          "f": "Was bewegt Ihre Augen, wenn Sie nach links oder rechts schauen?",
-          "o": [
-            "Der Sehnerv",
-            "Kleine Muskeln",
-            "Die Linse"
-          ],
-          "r": 1,
-          "e": "An jedem Augapfel setzen sechs davon an. Das Gehirn stimmt beide Seiten so ab, dass die Augen gemeinsam in eine Richtung blicken."
-        },
-        {
-          "k": "Medizin",
-          "f": "An welcher dieser Stellen spüren Sie feine Berührungen am genauesten?",
-          "o": [
-            "Am Rücken",
-            "An der Wade",
-            "An den Fingerkuppen"
-          ],
-          "r": 2,
-          "e": "Dort liegen besonders viele Tastsensoren dicht beieinander. Am Rücken und an der Wade sind es deutlich weniger."
-        },
-        {
-          "k": "Medizin",
-          "f": "Was schützt eine kleine Schürfwunde, während darunter neue Haut entsteht?",
-          "o": [
-            "Der Talg",
-            "Das Fettgewebe",
-            "Der Schorf"
-          ],
-          "r": 2,
-          "e": "Er besteht vor allem aus getrocknetem Blut und Wundsekret. Ist die neue Haut fertig, fällt er von selbst ab."
-        },
-        {
-          "k": "Medizin",
-          "f": "Was federt beim Gehen Ihre Schritte ab?",
-          "o": [
-            "Die Kniescheibe",
-            "Das Fußgewölbe",
-            "Das Wadenbein"
-          ],
-          "r": 1,
-          "e": "Knochen, Bänder und Muskeln spannen es wie einen Bogen. Unter Last gibt es etwas nach und richtet sich danach wieder auf."
-        },
-        {
-          "k": "Medizin",
-          "f": "Ein kleiner Clip am Finger zeigt den Puls an. Was misst er meist außerdem?",
-          "o": [
-            "Den Blutzucker",
-            "Die Körpertemperatur",
-            "Die Sauerstoffsättigung im Blut"
-          ],
-          "r": 2,
-          "e": "Das Gerät heißt Pulsoximeter. Es durchleuchtet den Finger mit Licht, ganz ohne Nadel.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Welche Schlagader ist die größte des Körpers?",
-          "o": [
-            "Die Aorta",
-            "Die Halsschlagader",
-            "Die Oberschenkelarterie"
-          ],
-          "r": 0,
-          "e": "Sie entspringt direkt an der linken Herzkammer. Von ihr zweigen die Arterien für den ganzen Körper ab.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wo liegt die Bauchspeicheldrüse?",
-          "o": [
-            "Über dem Zwerchfell",
-            "Hinter dem Magen",
-            "Unter der Harnblase"
-          ],
-          "r": 1,
-          "e": "Sie liegt quer im Oberbauch. Ihre Verdauungssäfte gibt sie in den Dünndarm ab, ihre Hormone ins Blut.",
-          "stufe": 2
-        },
-        {
-          "k": "Medizin",
-          "f": "Wie heißt der Knochenvorsprung, den Sie seitlich an der Hüfte tasten können?",
-          "o": [
-            "Trochanter major",
-            "Olecranon",
-            "Acromion"
-          ],
-          "r": 0,
-          "e": "Der große Rollhügel gehört zum Oberschenkelknochen. Dort setzen wichtige Gesäßmuskeln an.",
-          "stufe": 3
-        }
-      ]
-    },
-    {
-      "von": "2027-01-01",
-      "bis": "2027-01-01",
-      "kicker": "Mitmachen",
-      "title": "Mitmachen",
-      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
-      "sec": 24,
-      "lime": false,
-      "mitmachen": [
-        {
-          "typ": "mythos",
-          "k": "Medizin",
-          "f": "Beim Niesen bleibt das Herz stehen.",
-          "fakt": false,
-          "e": "Der Druck im Brustkorb ändert sich kurz, dadurch kann sich der Rhythmus leicht verschieben. Das Herz schlägt aber weiter."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie viele Knochen hat ein Fuß normalerweise?",
-          "a": "26 Knochen",
-          "e": "Sieben Fußwurzelknochen, fünf Mittelfußknochen und 14 Zehenknochen. Viele Bänder und Muskeln halten sie zusammen."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "rueckenstrecker",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Latissimus",
-            "Rückenstrecker",
-            "Trapezmuskel"
-          ],
-          "r": 1,
-          "e": "Der Rückenstrecker verläuft entlang der Wirbelsäule. Er richtet den Oberkörper auf und hält ihn aufrecht."
-        },
-        {
-          "typ": "mythos",
-          "k": "Medizin",
-          "f": "Gähnen kann ansteckend sein.",
-          "fakt": true,
-          "e": "Viele Menschen gähnen mit, wenn sie es bei anderen sehen oder hören. Warum das so ist, ist noch nicht vollständig geklärt."
-        },
-        {
-          "typ": "schaetzen",
-          "k": "Medizin",
-          "f": "Wie viel Urin bildet ein Erwachsener am Tag ungefähr?",
-          "a": "1 bis 2 Liter",
-          "e": "Die Nieren filtern viel mehr Flüssigkeit, holen aber den größten Teil zurück ins Blut. Die Menge hängt auch vom Trinken ab."
-        },
-        {
-          "typ": "muskel",
-          "k": "Medizin",
-          "m": "schienbeinmuskel",
-          "f": "Welcher Muskel ist rot markiert?",
-          "o": [
-            "Wadenmuskel",
-            "Quadrizeps",
-            "Vorderer Schienbeinmuskel"
-          ],
-          "r": 2,
-          "e": "Er hebt den Fuß beim Gehen an, damit die Zehen nicht am Boden hängen bleiben."
-        }
-      ]
-    },
-    {
       "von": "2027-01-02",
       "bis": "2027-01-02",
       "kicker": "Quiz des Tages",
@@ -747,6 +485,268 @@
           ],
           "r": 1,
           "e": "Er zieht den Arm nach hinten und dreht ihn nach außen, zum Beispiel beim Rudern."
+        }
+      ]
+    },
+    {
+      "von": "2027-01-03",
+      "bis": "2027-01-03",
+      "kicker": "Quiz des Tages",
+      "title": "Quiz des Tages",
+      "text": "Acht Fragen, je 10 Sekunden Zeit.",
+      "sec": 141,
+      "lime": false,
+      "quiz": [
+        {
+          "k": "Medizin",
+          "f": "Warum ist der linke Lungenflügel etwas kleiner als der rechte?",
+          "o": [
+            "Die Leber drückt von unten",
+            "Das Herz braucht dort Platz",
+            "Links gibt es weniger Rippen"
+          ],
+          "r": 1,
+          "e": "Das Herz liegt zwischen den Lungenflügeln und ragt etwas nach links. Deshalb hat die linke Lunge meist zwei Lappen, die rechte drei."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wo befinden sich die Gaumenmandeln?",
+          "o": [
+            "Hinten im Mund, links und rechts",
+            "Unter der Zunge",
+            "Vorn am Hals unter der Haut"
+          ],
+          "r": 0,
+          "e": "Sie gehören zum Abwehrsystem und kommen früh mit Krankheitserregern in Kontakt, die über Mund und Nase eindringen."
+        },
+        {
+          "k": "Training",
+          "f": "Warum atmen Sie nach einem Sprint noch eine Weile schwer?",
+          "o": [
+            "Die Lunge ist noch überfüllt",
+            "Das Blut fließt langsamer",
+            "Der Sauerstoffbedarf ist noch erhöht"
+          ],
+          "r": 2,
+          "e": "Der Körper füllt seine schnellen Energiespeicher wieder auf und baut Laktat ab. Dafür braucht er vorübergehend mehr Sauerstoff als in Ruhe."
+        },
+        {
+          "k": "Medizin",
+          "f": "Warum werden Haare mit den Jahren grau?",
+          "o": [
+            "Es wird weniger Farbstoff gebildet",
+            "Die Haare trocknen aus",
+            "Die Kopfhaut wird dünner"
+          ],
+          "r": 0,
+          "e": "In den Haarwurzeln bilden Zellen den Farbstoff Melanin. Lässt das nach, wachsen die Haare grau oder weiß nach."
+        },
+        {
+          "k": "Medizin",
+          "f": "Ein leichter Schlag mit dem Hämmerchen, und der Unterschenkel schnellt vor. Was wurde getroffen?",
+          "o": [
+            "Die Vorderkante des Schienbeins",
+            "Die Sehne unter der Kniescheibe",
+            "Der Wadenmuskel"
+          ],
+          "r": 1,
+          "e": "Der kurze Zug dehnt den Oberschenkelmuskel. Das Rückenmark antwortet sofort und lässt ihn zucken, ganz ohne Nachdenken.",
+          "stufe": 2
+        },
+        {
+          "k": "Training",
+          "f": "Wie reagieren Knochen auf regelmäßiges Krafttraining?",
+          "o": [
+            "Sie werden länger",
+            "Sie verändern sich nicht",
+            "Sie werden eher stabiler"
+          ],
+          "r": 2,
+          "e": "Knochen sind lebendes Gewebe. Zug und Druck der Muskeln regen sie dazu an, Substanz zu erhalten oder aufzubauen.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Warum können Lymphknoten am Hals bei einer Erkältung anschwellen?",
+          "o": [
+            "Dort vermehren sich Abwehrzellen",
+            "Dort sammelt sich Schleim",
+            "Dort staut sich Blut"
+          ],
+          "r": 0,
+          "e": "Lymphknoten filtern die Gewebsflüssigkeit. Treffen dort Krankheitserreger ein, läuft die Abwehr auf Hochtouren.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt der zweite Halswirbel, um dessen Zapfen sich der Kopf dreht?",
+          "o": [
+            "Sakrum",
+            "Axis",
+            "Sternum"
+          ],
+          "r": 1,
+          "e": "Sein Zapfen, der Dens, ragt in den obersten Halswirbel, den Atlas. Ein großer Teil der Kopfdrehung findet zwischen diesen beiden statt.",
+          "stufe": 3
+        }
+      ],
+      "quizPhysio": [
+        {
+          "k": "Medizin",
+          "f": "Warum ist der linke Lungenflügel etwas kleiner als der rechte?",
+          "o": [
+            "Die Leber drückt von unten",
+            "Das Herz braucht dort Platz",
+            "Links gibt es weniger Rippen"
+          ],
+          "r": 1,
+          "e": "Das Herz liegt zwischen den Lungenflügeln und ragt etwas nach links. Deshalb hat die linke Lunge meist zwei Lappen, die rechte drei."
+        },
+        {
+          "k": "Medizin",
+          "f": "Wo befinden sich die Gaumenmandeln?",
+          "o": [
+            "Hinten im Mund, links und rechts",
+            "Unter der Zunge",
+            "Vorn am Hals unter der Haut"
+          ],
+          "r": 0,
+          "e": "Sie gehören zum Abwehrsystem und kommen früh mit Krankheitserregern in Kontakt, die über Mund und Nase eindringen."
+        },
+        {
+          "k": "Medizin",
+          "f": "Was ist der Adamsapfel?",
+          "o": [
+            "Ein kleiner Knochen",
+            "Eine Drüse",
+            "Ein Knorpel am Kehlkopf"
+          ],
+          "r": 2,
+          "e": "Es ist der vordere Teil des Schildknorpels. Bei Männern steht er meist stärker hervor, weil der Kehlkopf in der Pubertät mehr wächst."
+        },
+        {
+          "k": "Medizin",
+          "f": "Warum werden Haare mit den Jahren grau?",
+          "o": [
+            "Es wird weniger Farbstoff gebildet",
+            "Die Haare trocknen aus",
+            "Die Kopfhaut wird dünner"
+          ],
+          "r": 0,
+          "e": "In den Haarwurzeln bilden Zellen den Farbstoff Melanin. Lässt das nach, wachsen die Haare grau oder weiß nach."
+        },
+        {
+          "k": "Medizin",
+          "f": "Ein leichter Schlag mit dem Hämmerchen, und der Unterschenkel schnellt vor. Was wurde getroffen?",
+          "o": [
+            "Die Vorderkante des Schienbeins",
+            "Die Sehne unter der Kniescheibe",
+            "Der Wadenmuskel"
+          ],
+          "r": 1,
+          "e": "Der kurze Zug dehnt den Oberschenkelmuskel. Das Rückenmark antwortet sofort und lässt ihn zucken, ganz ohne Nachdenken.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Woher bekommt der Herzmuskel selbst sein Blut?",
+          "o": [
+            "Direkt aus den Herzkammern",
+            "Aus den Lungenvenen",
+            "Aus den Kranzgefäßen"
+          ],
+          "r": 2,
+          "e": "Sie zweigen am Anfang der Hauptschlagader ab und liegen wie ein Kranz um das Herz.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Warum können Lymphknoten am Hals bei einer Erkältung anschwellen?",
+          "o": [
+            "Dort vermehren sich Abwehrzellen",
+            "Dort sammelt sich Schleim",
+            "Dort staut sich Blut"
+          ],
+          "r": 0,
+          "e": "Lymphknoten filtern die Gewebsflüssigkeit. Treffen dort Krankheitserreger ein, läuft die Abwehr auf Hochtouren.",
+          "stufe": 2
+        },
+        {
+          "k": "Medizin",
+          "f": "Wie heißt der zweite Halswirbel, um dessen Zapfen sich der Kopf dreht?",
+          "o": [
+            "Sakrum",
+            "Axis",
+            "Sternum"
+          ],
+          "r": 1,
+          "e": "Sein Zapfen, der Dens, ragt in den obersten Halswirbel, den Atlas. Ein großer Teil der Kopfdrehung findet zwischen diesen beiden statt.",
+          "stufe": 3
+        }
+      ]
+    },
+    {
+      "von": "2027-01-03",
+      "bis": "2027-01-03",
+      "kicker": "Mitmachen",
+      "title": "Mitmachen",
+      "text": "Mythos oder Fakt, Schätzfrage und Muskel-Rätsel.",
+      "sec": 24,
+      "lime": false,
+      "mitmachen": [
+        {
+          "typ": "mythos",
+          "k": "Medizin",
+          "f": "Im Schlaf schaltet das Gehirn ab.",
+          "fakt": false,
+          "e": "Es bleibt die ganze Nacht aktiv, steuert zum Beispiel die Atmung und festigt Erinnerungen. In Traumphasen arbeitet es sogar besonders rege."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie viel wiegt die Leber eines Erwachsenen ungefähr?",
+          "a": "etwa 1,5 Kilogramm",
+          "e": "Damit ist sie die größte Drüse des Körpers. Sie verarbeitet Nährstoffe und hilft beim Abbau vieler Stoffe."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "gesaessmuskel",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Rückenstrecker",
+            "Beinbeuger",
+            "Großer Gesäßmuskel"
+          ],
+          "r": 2,
+          "e": "Er streckt die Hüfte, zum Beispiel beim Aufstehen und Treppensteigen."
+        },
+        {
+          "typ": "mythos",
+          "k": "Medizin",
+          "f": "Muskeln können nur ziehen, nicht schieben.",
+          "fakt": true,
+          "e": "Ein Muskel erzeugt Kraft, indem er sich zusammenzieht. Für die Gegenbewegung braucht es meist einen anderen Muskel auf der anderen Seite."
+        },
+        {
+          "typ": "schaetzen",
+          "k": "Medizin",
+          "f": "Wie lang ist eine Niere bei Erwachsenen ungefähr?",
+          "a": "etwa 10 bis 12 cm",
+          "e": "Nieren sind bohnenförmig und liegen links und rechts der Wirbelsäule, teils geschützt von den unteren Rippen."
+        },
+        {
+          "typ": "muskel",
+          "k": "Medizin",
+          "m": "bizeps",
+          "f": "Welcher Muskel ist rot markiert?",
+          "o": [
+            "Bizeps",
+            "Deltamuskel",
+            "Trizeps"
+          ],
+          "r": 0,
+          "e": "Er beugt den Ellenbogen und dreht die Handfläche nach oben, zum Beispiel beim Eindrehen einer Schraube."
         }
       ]
     }

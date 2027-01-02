@@ -388,3 +388,19 @@
 2027-01-02 Mitmachen Mythos: Frauenherzen schlagen in Ruhe im Schnitt etwas schneller als Männerherzen.
 2027-01-02 Mitmachen Schätzen: Wie lange braucht ein Bissen ungefähr vom Schlucken bis in den Magen?
 2027-01-02 Mitmachen Muskel: Hinterer Deltamuskel
+2027-01-03 Medizin: Warum ist der linke Lungenflügel etwas kleiner als der rechte?
+2027-01-03 Medizin: Wo befinden sich die Gaumenmandeln?
+2027-01-03 Training: Warum atmen Sie nach einem Sprint noch eine Weile schwer?
+2027-01-03 Medizin: Warum werden Haare mit den Jahren grau?
+2027-01-03 Medizin: Ein leichter Schlag mit dem Hämmerchen, und der Unterschenkel schnellt vor. Was wurde getroffen?
+2027-01-03 Training: Wie reagieren Knochen auf regelmäßiges Krafttraining?
+2027-01-03 Medizin: Warum können Lymphknoten am Hals bei einer Erkältung anschwellen?
+2027-01-03 Medizin: Wie heißt der zweite Halswirbel, um dessen Zapfen sich der Kopf dreht?
+2027-01-03 Medizin: Was ist der Adamsapfel? (Wartebereich)
+2027-01-03 Medizin: Woher bekommt der Herzmuskel selbst sein Blut? (Wartebereich)
+2027-01-03 Mitmachen Mythos: Im Schlaf schaltet das Gehirn ab.
+2027-01-03 Mitmachen Schätzen: Wie viel wiegt die Leber eines Erwachsenen ungefähr?
+2027-01-03 Mitmachen Muskel: Großer Gesäßmuskel
+2027-01-03 Mitmachen Mythos: Muskeln können nur ziehen, nicht schieben.
+2027-01-03 Mitmachen Schätzen: Wie lang ist eine Niere bei Erwachsenen ungefähr?
+2027-01-03 Mitmachen Muskel: Bizeps
